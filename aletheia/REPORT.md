@@ -204,7 +204,7 @@ At that point, as the proposal requires, the answer was **"undetermined"**, not 
 
 **The model knows the protocol**: asked about it, the model ranks it first. The model's 20 top random sequences all have a true objective of 0.69–0.75, the trivial X(P)-type plateau.
 
-**Cross-entropy-method search** over whole sequences (population 20 000, 30 iterations, 3 seeds) did not find the protocol at length 5. That holds with the learned model as the scorer and *also with the exact simulator as the scorer* (0 of 6 runs; 600 000 evaluations each). CEM_L8_LINE The objective is deceptive: a needle (1.0) inside a wide plateau (0.75) that partial protocols do not climb. Beam search and CEM fail on the landscape itself, not because of model error.
+**Cross-entropy-method search** over whole sequences (population 20 000, 30 iterations, 3 seeds) did not find the protocol at length 5. That holds with the learned model as the scorer and *also with the exact simulator as the scorer* (0 of 6 runs; 600 000 evaluations each). At length 8, where about 1.3 million coherent relabel solutions exist (one sequence in 3 × 10⁷), 0 of 6 runs found one either. The objective is deceptive: a needle (1.0) inside a wide plateau (0.75) that partial protocols do not climb. Beam search and CEM fail on the landscape itself, not because of model error.
 
 ### 3.4 Search organised by predictive state recovers the protocol
 
