@@ -247,35 +247,407 @@
   "rssm_seed2->rssm_seed1": 0.8214994320059984
  },
  "invariants": {
-  "conserving_actions": [
-   "S",
-   "WAIT"
-  ],
-  "joint_ratio": 0.03339474142979494,
-  "per_action_ratio": {
-   "Y90": 1.2569695573931257,
-   "S": 0.03258366154262319,
-   "RX": 1.2689468792845617,
-   "WAIT": 0.03421922209794302
+  "rssm_seed0": {
+   "fixed_threshold_rule": {
+    "threshold": 0.05,
+    "selected": [
+     "S",
+     "WAIT"
+    ],
+    "ratio": 0.03339474142979494
+   },
+   "leave_one_out_ratios": {
+    "WAIT": 0.131006287012529,
+    "RX": 0.5907423352395869,
+    "S": 0.6388131426054251,
+    "Y90": 0.47237862196060754
+   },
+   "non_conserving_action": "WAIT",
+   "conserving_actions": [
+    "Y90",
+    "S",
+    "RX"
+   ],
+   "joint_ratio": 0.131006287012529,
+   "contrast_next_best_over_best": 3.605770629278508,
+   "per_action_ratio": {
+    "Y90": 0.11928827677120461,
+    "S": 0.10037891360025586,
+    "RX": 0.16502685212615475,
+    "WAIT": 1.1518108215653187
+   },
+   "corr_with_true_purity": -0.9855340112009868,
+   "Q_eigenvalues": [
+    -0.22311582276739927,
+    -0.22034119085786452,
+    -0.20874287893635532
+   ],
+   "ranked_subsets": [
+    {
+     "actions": [
+      "S",
+      "WAIT"
+     ],
+     "ratio": 0.03339474142979494
+    },
+    {
+     "actions": [
+      "Y90",
+      "S"
+     ],
+     "ratio": 0.10981061170254373
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "RX"
+     ],
+     "ratio": 0.131006287012529
+    },
+    {
+     "actions": [
+      "S",
+      "RX"
+     ],
+     "ratio": 0.13581325781434267
+    },
+    {
+     "actions": [
+      "Y90",
+      "RX"
+     ],
+     "ratio": 0.14331158401087055
+    },
+    {
+     "actions": [
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.4674247878757813
+    },
+    {
+     "actions": [
+      "S",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.47237862196060754
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.5571941878916528
+    },
+    {
+     "actions": [
+      "Y90",
+      "WAIT"
+     ],
+     "ratio": 0.5877192371104102
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "WAIT"
+     ],
+     "ratio": 0.5907423352395869
+    },
+    {
+     "actions": [
+      "Y90",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.6388131426054251
+    }
+   ],
+   "orthogonality_defect_in_invariant_metric": {
+    "Y90": 0.016148389788114167,
+    "S": 0.023191140554958946
+   },
+   "lie_closure_dim": 3,
+   "lie_closure_trace": [
+    2,
+    3,
+    3
+   ],
+   "expected_lie_dim": 3,
+   "n_subsets_tested": 15
   },
-  "corr_with_true_purity": -0.3019499848782572,
-  "Q_eigenvalues": [
-   -0.020009337984998942,
-   -0.0006278331795483711,
-   -0.00015812786234919646
-  ],
-  "orthogonality_defect_in_invariant_metric": {
-   "Y90": 40.56855538083115,
-   "S": 3.253998058941115
+  "tomography": {
+   "fixed_threshold_rule": {
+    "threshold": 0.05,
+    "selected": [
+     "Y90",
+     "S",
+     "RX"
+    ],
+    "ratio": 0.046565170394831004
+   },
+   "leave_one_out_ratios": {
+    "WAIT": 0.046565170394831004,
+    "RX": 0.5828222884886568,
+    "S": 0.6206956431796545,
+    "Y90": 0.46840881473119095
+   },
+   "non_conserving_action": "WAIT",
+   "conserving_actions": [
+    "Y90",
+    "S",
+    "RX"
+   ],
+   "joint_ratio": 0.046565170394831004,
+   "contrast_next_best_over_best": 10.05920972176206,
+   "per_action_ratio": {
+    "Y90": 0.05096787800696987,
+    "S": 0.048606578829395876,
+    "RX": 0.03938442134438071,
+    "WAIT": 1.1286613033623163
+   },
+   "corr_with_true_purity": 0.9993662270728295,
+   "Q_eigenvalues": [
+    0.20824165354157784,
+    0.2208674444195698,
+    0.22138255025248757
+   ],
+   "ranked_subsets": [
+    {
+     "actions": [
+      "S",
+      "WAIT"
+     ],
+     "ratio": 0.006742052908869943
+    },
+    {
+     "actions": [
+      "S",
+      "RX"
+     ],
+     "ratio": 0.04366562657698029
+    },
+    {
+     "actions": [
+      "Y90",
+      "RX"
+     ],
+     "ratio": 0.04516575855913464
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "RX"
+     ],
+     "ratio": 0.046565170394831004
+    },
+    {
+     "actions": [
+      "Y90",
+      "S"
+     ],
+     "ratio": 0.049591777527746427
+    },
+    {
+     "actions": [
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.46660752281871004
+    },
+    {
+     "actions": [
+      "S",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.46840881473119095
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.5396799930477321
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "WAIT"
+     ],
+     "ratio": 0.5828222884886568
+    },
+    {
+     "actions": [
+      "Y90",
+      "WAIT"
+     ],
+     "ratio": 0.5907301749641415
+    },
+    {
+     "actions": [
+      "Y90",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.6206956431796545
+    }
+   ],
+   "orthogonality_defect_in_invariant_metric": {
+    "Y90": 0.014898583709140765,
+    "S": 0.012353541357520457
+   },
+   "lie_closure_dim": 3,
+   "lie_closure_trace": [
+    2,
+    3,
+    3
+   ],
+   "expected_lie_dim": 3,
+   "n_subsets_tested": 15
   },
-  "lie_closure_dim": 3,
-  "lie_closure_trace": [
-   2,
-   3,
-   3
-  ],
-  "expected_lie_dim": 3,
-  "n_subsets_tested": 15
+  "truth": {
+   "fixed_threshold_rule": {
+    "threshold": 0.05,
+    "selected": [
+     "Y90",
+     "S",
+     "RX"
+    ],
+    "ratio": 0.04532428616817893
+   },
+   "leave_one_out_ratios": {
+    "WAIT": 0.04532428616817893,
+    "RX": 0.5816198933039353,
+    "S": 0.6196976149897945,
+    "Y90": 0.46920971158491603
+   },
+   "non_conserving_action": "WAIT",
+   "conserving_actions": [
+    "Y90",
+    "S",
+    "RX"
+   ],
+   "joint_ratio": 0.04532428616817893,
+   "contrast_next_best_over_best": 10.35228022883539,
+   "per_action_ratio": {
+    "Y90": 0.043299285999650015,
+    "S": 0.0476378084674001,
+    "RX": 0.044998364729117474,
+    "WAIT": 1.1264448550222972
+   },
+   "corr_with_true_purity": 0.9998929377033349,
+   "Q_eigenvalues": [
+    0.21053128836766105,
+    0.2229584509529296,
+    0.22376356030689953
+   ],
+   "ranked_subsets": [
+    {
+     "actions": [
+      "S",
+      "WAIT"
+     ],
+     "ratio": 0.005452356483504945
+    },
+    {
+     "actions": [
+      "Y90",
+      "RX"
+     ],
+     "ratio": 0.04399558684051596
+    },
+    {
+     "actions": [
+      "Y90",
+      "S"
+     ],
+     "ratio": 0.045259997130169705
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "RX"
+     ],
+     "ratio": 0.04532428616817893
+    },
+    {
+     "actions": [
+      "S",
+      "RX"
+     ],
+     "ratio": 0.04617499558889369
+    },
+    {
+     "actions": [
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.46739135419205796
+    },
+    {
+     "actions": [
+      "S",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.46920971158491603
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.5387009519310092
+    },
+    {
+     "actions": [
+      "Y90",
+      "S",
+      "WAIT"
+     ],
+     "ratio": 0.5816198933039353
+    },
+    {
+     "actions": [
+      "Y90",
+      "WAIT"
+     ],
+     "ratio": 0.5913814612491538
+    },
+    {
+     "actions": [
+      "Y90",
+      "RX",
+      "WAIT"
+     ],
+     "ratio": 0.6196976149897945
+    }
+   ],
+   "orthogonality_defect_in_invariant_metric": {
+    "Y90": 0.01306737855881469,
+    "S": 0.012446743358108189
+   },
+   "lie_closure_dim": 3,
+   "lie_closure_trace": [
+    2,
+    3,
+    3
+   ],
+   "expected_lie_dim": 3,
+   "n_subsets_tested": 15
+  }
  },
  "psr_to_bloch_affine_R2": 0.9950692265265956
 }
