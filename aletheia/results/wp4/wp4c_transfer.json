@@ -1,0 +1,34 @@
+{
+ "budgets": {
+  "50": {
+   "transfer_from_A_seed0": {
+    "test_id": 0.02525494591059041,
+    "test_long": 0.07733579549191982,
+    "trainable_params": 6838
+   },
+   "scratch_seed0": {
+    "test_id": 0.06483343647047768,
+    "test_long": 0.11374113956757104,
+    "trainable_params": 108742
+   },
+   "transfer_from_A_seed1": {
+    "test_id": 0.026602898502163908,
+    "test_long": 0.05634408968374138,
+    "trainable_params": 6838
+   },
+   "scratch_seed1": {
+    "test_id": 0.059610218770432155,
+    "test_long": 0.10905275076187959,
+    "trainable_params": 108742
+   },
+   "tomography": {
+    "test_id": 0.0016960793739181357,
+    "test_long": 0.003045752901652654
+   },
+   "random_frozen_core": {
+    "test_id": 0.09114662133550988,
+    "test_long": 0.3138570928756501
+   }
+  }
+ }
+}

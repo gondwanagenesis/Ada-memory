@@ -227,6 +227,104 @@ def lie_closure_dim(gens, tol=0.05, max_iter=4):
     return int((sv / sv[0] > tol).sum()), dims
 
 
+def invariant_analysis(P, m, hist, tests):
+    """(c) conserved quadratic form and (d) Lie closure, from predictions only."""
+    # ---- (c) invariants from model predictions only --------------------
+    k_dim = P.d - 1 if P.n == 1 else min(P.d - 1, 15)
+    Pi_ref = psr_matrix(m, hist, tests)
+    mu = Pi_ref.mean(0)
+    U, S, Vt = np.linalg.svd(Pi_ref - mu, full_matrices=False)
+    proj = Vt[:k_dim].T
+
+    def coords(types, params, lengths):
+        Pi = psr_matrix(m, (types, params, lengths), tests)
+        return (Pi - mu) @ proj
+
+    inv = {}
+    if P.n == 1:
+        h2 = P.sample_sequences(250, (0, 8), np.random.default_rng(21))
+        y0 = coords(*h2)
+        pairs = {}
+        for t, gname in enumerate(P.gate_names):
+            ht, hp, hl = h2
+            nt, npar = ht.clone(), hp.clone()
+            nt = torch.cat([nt, torch.zeros(len(hl), 1, dtype=torch.long)], 1)
+            npar = torch.cat([npar, torch.zeros(len(hl), 1)], 1)
+            prm = np.zeros(len(hl))
+            if gname in P.continuous:
+                lo, hi = P.continuous[gname][2]
+                prm = np.random.default_rng(t).uniform(lo, hi, len(hl))
+            for i in range(len(hl)):
+                nt[i, int(hl[i])] = t
+                npar[i, int(hl[i])] = prm[i]
+            y1 = coords(nt, npar, hl + 1)
+            pairs[gname] = (y0, y1)
+        subsets = find_invariant(pairs, P.gate_names)
+        # (i) pre-specified rule: largest action set with conservation ratio < 0.05
+        fixed = None
+        for r in range(len(P.gate_names), 1, -1):
+            cands = [s for s in subsets if len(s["actions"]) == r and s["ratio"] < 0.05]
+            if cands:
+                fixed = min(cands, key=lambda s: s["ratio"])
+                break
+        # (ii) threshold-free leave-one-out contrast: which single action, when
+        # removed, leaves the remaining actions with a shared conserved form?
+        full = len(P.gate_names)
+        loo = {next(a for a in P.gate_names if a not in s["actions"]): s for s in subsets if len(s["actions"]) == full - 1}
+        excluded = min(loo, key=lambda a: loo[a]["ratio"])
+        others = sorted(loo[a]["ratio"] for a in loo if a != excluded)
+        best = loo[excluded]
+        st = P.simulate(*h2)
+        purity_true = (st[torch.arange(len(h2[2])), h2[2]][:, 1:] ** 2).sum(-1).numpy()
+        w = best["w"]
+        q = quad_features(y0)[0] @ w
+        corr = float(np.corrcoef(q, purity_true)[0, 1])
+        Q, b = quadric_from_w(w, k_dim)
+        inv = {
+            "fixed_threshold_rule": {"threshold": 0.05, "selected": fixed["actions"] if fixed else None,
+                                     "ratio": fixed["ratio"] if fixed else None},
+            "leave_one_out_ratios": {a: loo[a]["ratio"] for a in loo},
+            "non_conserving_action": excluded,
+            "conserving_actions": best["actions"], "joint_ratio": best["ratio"],
+            "contrast_next_best_over_best": others[0] / best["ratio"],
+            "per_action_ratio": per_action_ratio(pairs, w),
+            "corr_with_true_purity": corr,
+            "Q_eigenvalues": np.linalg.eigvalsh(Q).tolist(),
+            "ranked_subsets": [{"actions": s["actions"], "ratio": s["ratio"]} for s in sorted(subsets, key=lambda s: s["ratio"]) if len(s["actions"]) >= 2],
+        }
+        # ---- (d) controllability in the metric defined by the invariant ----
+        sgn = np.sign(np.linalg.eigvalsh(Q).mean())
+        Qp = sgn * Q
+        if (np.linalg.eigvalsh(Qp) > 0).all():
+            center = -0.5 * np.linalg.solve(Qp, sgn * b)
+            Wm = sla.sqrtm(Qp).real
+            gens, orth = [], {}
+            for gname, (a0, a1) in pairs.items():
+                if gname not in best["actions"] or gname in P.continuous:
+                    continue
+                X0 = (a0 - center) @ Wm.T
+                X1 = (a1 - center) @ Wm.T
+                Mfit, *_ = np.linalg.lstsq(np.c_[X0, np.ones(len(X0))], X1, rcond=None)
+                Mlin = Mfit[:-1].T
+                orth[gname] = float(np.linalg.norm(Mlin.T @ Mlin - np.eye(k_dim)) / np.sqrt(k_dim))
+                L = sla.logm(Mlin)
+                if np.iscomplexobj(L) and np.abs(L.imag).max() > 1e-6:
+                    continue
+                L = np.real(L)
+                gens.append(0.5 * (L - L.T))
+            dim, trace = lie_closure_dim(gens) if gens else (0, [])
+            inv["orthogonality_defect_in_invariant_metric"] = orth
+            inv["lie_closure_dim"] = dim
+            inv["lie_closure_trace"] = trace
+            inv["expected_lie_dim"] = 3
+        else:
+            inv["note"] = "invariant quadratic form is indefinite; no metric"
+        inv["n_subsets_tested"] = len(subsets)
+        print("invariant:", {k: v for k, v in inv.items() if k not in ("Q_eigenvalues", "ranked_subsets")})
+    return inv, coords
+
+
+
 # ------------------------------------------------------------------ main ----
 def main():
     ap = argparse.ArgumentParser()
@@ -297,86 +395,16 @@ def main():
     res["cross_model_affine_R2"] = aff
     print(json.dumps(geo, indent=1))
 
-    # ---- (c) invariants from model predictions only --------------------
-    ref = next((n for n in names if n.startswith("rssm")), names[0])
-    m = models[ref]
-    k_dim = P.d - 1 if P.n == 1 else min(P.d - 1, 15)
-    Pi_ref = psr_matrix(m, hist, tests)
-    mu = Pi_ref.mean(0)
-    U, S, Vt = np.linalg.svd(Pi_ref - mu, full_matrices=False)
-    proj = Vt[:k_dim].T
-
-    def coords(types, params, lengths):
-        Pi = psr_matrix(m, (types, params, lengths), tests)
-        return (Pi - mu) @ proj
-
-    inv = {}
+    # ---- (c)+(d) invariants and controllability --------------------------
+    res["invariants"] = {}
+    coords = None
     if P.n == 1:
-        h2 = P.sample_sequences(250, (0, 8), np.random.default_rng(21))
-        y0 = coords(*h2)
-        pairs = {}
-        for t, gname in enumerate(P.gate_names):
-            ht, hp, hl = h2
-            nt, npar = ht.clone(), hp.clone()
-            nt = torch.cat([nt, torch.zeros(len(hl), 1, dtype=torch.long)], 1)
-            npar = torch.cat([npar, torch.zeros(len(hl), 1)], 1)
-            prm = np.zeros(len(hl))
-            if gname in P.continuous:
-                lo, hi = P.continuous[gname][2]
-                prm = np.random.default_rng(t).uniform(lo, hi, len(hl))
-            for i in range(len(hl)):
-                nt[i, int(hl[i])] = t
-                npar[i, int(hl[i])] = prm[i]
-            y1 = coords(nt, npar, hl + 1)
-            pairs[gname] = (y0, y1)
-        subsets = find_invariant(pairs, P.gate_names)
-        best = None
-        for r in range(len(P.gate_names), 0, -1):
-            cands = [s for s in subsets if len(s["actions"]) == r and s["ratio"] < 0.05]
-            if cands:
-                best = min(cands, key=lambda s: s["ratio"])
-                break
-        if best is not None:
-            w = best["w"]
-            ratios = per_action_ratio(pairs, w)
-            # validate against true purity |r|^2
-            st = P.simulate(*h2)
-            purity_true = (st[torch.arange(len(h2[2])), h2[2]][:, 1:] ** 2).sum(-1).numpy()
-            q = quad_features(y0)[0] @ w
-            corr = float(np.corrcoef(q, purity_true)[0, 1])
-            Q, b = quadric_from_w(w, k_dim)
-            inv = {"conserving_actions": best["actions"], "joint_ratio": best["ratio"],
-                   "per_action_ratio": ratios, "corr_with_true_purity": corr,
-                   "Q_eigenvalues": np.linalg.eigvalsh(Q).tolist()}
-            # ---- (d) controllability in the metric defined by the invariant ----
-            ev, evec = np.linalg.eigh(Q)
-            sgn = np.sign(ev.mean())
-            Qp = sgn * Q
-            if (np.linalg.eigvalsh(Qp) > 0).all():
-                center = -0.5 * np.linalg.solve(Qp, sgn * b)
-                Wm = sla.sqrtm(Qp).real
-                gens, orth = [], {}
-                for gname, (a0, a1) in pairs.items():
-                    X0 = (a0 - center) @ Wm.T
-                    X1 = (a1 - center) @ Wm.T
-                    if gname in P.continuous:
-                        continue
-                    Mfit, *_ = np.linalg.lstsq(np.c_[X0, np.ones(len(X0))], X1, rcond=None)
-                    Mlin = Mfit[:-1].T
-                    orth[gname] = float(np.linalg.norm(Mlin.T @ Mlin - np.eye(k_dim)))
-                    L = sla.logm(Mlin)
-                    if np.iscomplexobj(L) and np.abs(L.imag).max() > 1e-6:
-                        continue
-                    L = np.real(L)
-                    gens.append(0.5 * (L - L.T))
-                dim, trace = lie_closure_dim(gens) if gens else (0, [])
-                inv["orthogonality_defect_in_invariant_metric"] = orth
-                inv["lie_closure_dim"] = dim
-                inv["lie_closure_trace"] = trace
-                inv["expected_lie_dim"] = 3
-        inv["n_subsets_tested"] = len(subsets)
-        res["invariants"] = inv
-        print("invariant:", {k: v for k, v in inv.items() if k != "Q_eigenvalues"})
+        for ref in [n for n in ("rssm_seed0", "tomography", "truth") if n in models]:
+            print("invariant analysis with predictor:", ref)
+            inv, c = invariant_analysis(P, models[ref], hist, tests)
+            res["invariants"][ref] = inv
+            if ref == "rssm_seed0":
+                coords = c
 
     # ---- figure: PSR spectra -------------------------------------------
     fig, ax = plt.subplots(figsize=(5.2, 3.4))
