@@ -281,9 +281,9 @@ footer{background:var(--hero);color:#d5e8ec}
 <ul class="two">
 <li><b>Simulation only.</b> The noise models are Markovian snapshots. They omit drift and leakage, and include no crosstalk beyond platform C's ZZ term.</li>
 <li><b>Known systems.</b> Rank, invariants and controllability were validated where the right answer is known. That is necessary but not sufficient for claims about unknown physics, and it is not evidence for a universal geometry.</li>
-<li><b>WP1 P2</b> passes only after a post-hoc correction.</li>
+<li><b>Post-hoc analyses</b> are labelled where they appear: the WP1 P2 correction, the two-qubit rank rule, and the gauge-fixed WP4b re-analysis.</li>
 <li><b>WP3's minimality proof</b> holds for this alphabet and these test programs only; a different gate set changes the minimal length.</li>
-<li><b>WP4b</b> used 8 datasets, so sensitivity is reported per dataset, not as a curve.</li>
+<li><b>WP4b</b> used 8 datasets, so sensitivity is reported per dataset, not as a curve. Its pre-registered test is anti-conservative because of gauge freedom, and the bias toward zero is unresolved.</li>
 <li><b>Not done:</b> persistent topology, description-length model selection, a symbolic theory engine, the language interface (the proposal freezes the core first), and WP5 (needs a laboratory partner).</li>
 <li><b>Model size:</b> 0.1–0.4 M parameters, the bottom of the proposal's 0.1–5 M range.</li>
 </ul>
@@ -328,7 +328,7 @@ const SC=[
 ["WP1 circuit benchmark","met","Met (sim)","All ideal values exact. Under two noise models, 4 of 5 pre-registered tests passed as run; P2 failed because of a disclosed bug and passes when corrected post hoc. No hardware."],
 ["WP2 predictive model","met","Met","Held-out likelihood, calibration and extrapolation reported. Beats classical baselines; does not match tomography; weak on unseen parameters."],
 ["WP3 inverse search","met","Met","Exact search proves 5 steps minimal. The learned model, never shown an exchange, recovers the protocol when search is organised by predictive state; beam search and CEM fail on a deceptive objective."],
-["WP4 geometry and transfer","met","Met (1 qubit)","Rank, coordinates, invariant and controllability recovered across seeds; transfer helps at small budgets; blinded test 0 false positives, 1/5 detected."],
+["WP4 geometry and transfer","split","Met on 1 qubit","One qubit: rank, coordinates, invariant and controllability recovered across seeds. Two qubits: spectrum tracked but not truncated. Transfer helps at small budgets. Blinded test: 0 false positives, 1/5 detected. Information-chosen experiments: about 11× fewer shots."],
 ["WP5 new-physics tests","none","Not run","Needs a laboratory partner; only the literature check was done."]];
 $('#score').innerHTML=SC.map(r=>`<div class="row"><h4>${r[0]}</h4><span class="st ${r[1]}">${r[2]}</span><p>${r[3]}</p></div>`).join('');
 

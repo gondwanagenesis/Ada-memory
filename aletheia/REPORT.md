@@ -13,7 +13,7 @@ experimental archive or language model was used. Numbers come from
 | **WP1** circuit benchmark | Reproduce the six-qubit protocol and the inverse control, with controls, pre-registration, a noise model and CIs | **Met in simulation.** All ideal values match exactly. Under two IBM noise models, 4 of 5 pre-registered tests passed as run. One (P2) failed because of an implementation bug; the bug is disclosed and the corrected re-run passes post hoc. No hardware was used. |
 | **WP2** predictive model | Report held-out likelihood, calibration and extrapolation against tomography and classical baselines | **Met.** A 0.1 M-parameter latent model is within about 2×10⁻⁴ nats/shot of the true generating distribution in distribution and beats every classical finite-state baseline. It does **not** match tomography with the correct gate set (tomography is essentially exact by construction on one qubit) and extrapolates worse to unseen control parameters. On two qubits it beats a polished tomography fit in distribution (0.0012 vs 0.0093), which itself did not reach its estimation floor, but loses on unseen parameters. |
 | **WP3** inverse search | Withhold the branch-swap family; check whether the model recovers an equivalent protocol | **Met, with a caveat on method.** Exact search over a 50-action alphabet proves the minimal length is 5; every minimal solution is Violaris's protocol, and a second, label-keeping class appears from length 8. The learned model, never shown an exchange, scores the protocol at 0.99, above all 200 000 random sequences. Searching inside the model organised by predictive state recovers 9 minimal solutions, all verified exactly on fresh programs. Beam search and CEM fail, even with a perfect simulator, because the objective is deceptive. |
-| **WP4** geometry and transfer | Latent dimension, invariants, controllability and noise sensitivity across seeds; independent probes; second platform | **Met on one qubit, not on two.** All models recover predictive-state rank 4, latents are affine images of the Bloch ball (R² up to 0.99), purity is rediscovered as the invariant broken only by idle, and the Lie closure has dimension 3. Transfer to a second platform helps with little data and hurts with more. On two qubits, the learned models match the first 16 singular values of the predictive state but show no cutoff after them. A blinded injection test had 0/3 false positives and detected 1/5 injected anomalies (the strongest). |
+| **WP4** geometry and transfer | Latent dimension, invariants, controllability and noise sensitivity across seeds; independent probes; second platform | **Met on one qubit, not on two.** All models recover predictive-state rank 4, latents are affine images of the Bloch ball (R² up to 0.99), purity is rediscovered as the invariant broken only by idle, and the Lie closure has dimension 3. Transfer to a second platform helps with little data and hurts with more. On two qubits, the learned models match the first 16 singular values of the predictive state but show no cutoff after them. A blinded injection test had 0/3 false positives and detected 1/5 injected anomalies (the strongest). Choosing experiments by information cut the standard error by 3.4× (about 11× in shots). It also exposed an anti-conservative gauge flaw in the H₂ test, which was fixed and calibrated. |
 | WP5 new-physics tests | Conditional on 1–4; needs a laboratory partner | **Not run.** Only the literature check was done (§6). |
 
 What this pilot **does not** show:
@@ -112,7 +112,7 @@ Test splits:
 
 | platform A (one qubit) | id | long | param |
 |---|---|---|---|
-| tomography (75 params) | 0.0000 | 0.0000 | 0.0000 |
+| tomography (75 params) | 1×10⁻⁵ | 1×10⁻⁵ | 1×10⁻⁵ |
 | RSSM, 3 seeds | 0.0002–0.0003 | 0.003–0.008 | 0.057–0.067 |
 | RSSM ensemble | 0.0002 | 0.0024 | 0.048 |
 | JEPA-style, 2 seeds | 0.0005–0.0006 | 0.004 | 0.097–0.107 |
@@ -121,7 +121,7 @@ Test splits:
 
 | platform B (one qubit) | id | long | param |
 |---|---|---|---|
-| tomography (63 params) | 0.0000 | 0.0000 | 0.0000 |
+| tomography (63 params) | ≤ 1×10⁻⁵ | ≤ 1×10⁻⁵ | ≤ 1×10⁻⁵ |
 | RSSM, 3 seeds | 0.0003–0.0007 | 0.003–0.011 | 0.094–0.103 |
 | JEPA-style | 0.0005 | 0.003 | 0.109 |
 | best classical FSM (K = 32) | 0.0023 | 0.0072 | 0.132 |
@@ -237,7 +237,7 @@ One caveat on "withheld": none of the 30 000 random training sequences happened 
 
 ### 4.1 Predictive-state geometry (platforms A and B)
 
-**Predictive-state rank.** For 600 histories × 240 test sequences, the SVD of the matrix of future outcome probabilities has a largest gap after singular value 4 for every model (3 RSSM seeds, 1–2 JEPA seeds, tomography) and for the truth. This is the qubit's operational dimension: 1 + 3 Bloch coordinates. The RSSM spectrum matches the truth's first four singular values to three decimals (A: 1, 0.263, 0.234, 0.216). Its 5th singular value (0.007) sits *below* the 50-shot empirical noise floor (0.012), so the model has not memorised shot noise.
+**Predictive-state rank.** For 300 histories × 120 test sequences (each read out in every measurement context), the SVD of the matrix of future outcome probabilities has a largest gap after singular value 4 for every model (3 RSSM seeds, 1–2 JEPA seeds, tomography) and for the truth. This is the qubit's operational dimension: 1 + 3 Bloch coordinates. The RSSM spectrum matches the truth's first four singular values to three decimals (A: 1, 0.263, 0.234, 0.216). Its 5th singular value (0.007) sits *below* the 50-shot empirical noise floor (0.012), so the model has not memorised shot noise.
 
 **Coordinates.**
 - Learned latents are affine images of the Bloch ball. The predictive-state coordinates map affinely onto the true Bloch vector with R² = 0.998.
@@ -293,7 +293,7 @@ Invariant and Lie-closure analyses were run for one qubit only.
 - 1/5 anomalies detected: the strongest. The sensitivity floor at this data size (8000 sequences × 50 shots) is |ε| ≈ 0.02.
 - The CIs cover the truth 8/8 times.
 - The model-agnostic test detected nothing, so the learned model's likelihood alone is a much weaker anomaly detector than the specified alternative.
-- All five non-zero estimates are shrunk toward 0 (chance probability about 1/32). This hints at a small attenuation bias that a larger study should check.
+- All five non-zero estimates are shrunk toward 0 (chance probability about 1/32). A post-hoc check (§4.4) did not explain this; the bias is unresolved.
 
 ### 4.4 Information-driven experiment design
 
@@ -370,9 +370,9 @@ Cells are excess NLL in distribution for two seeds.
 
 - **Simulation only.** Noise models are Markovian snapshots and omit drift, leakage and crosstalk, beyond the ZZ term in platform C.
 - **Platforms are small and known.** Rank, invariants and Lie closure were validated where the right answer is known. That is necessary but not sufficient for claims about unknown physics.
-- **WP1 P2** is a post-hoc correction (D1).
+- **Post-hoc analyses**, each labelled where it appears: the WP1 P2 correction (D1), the rank rule that excludes the trivial component (§4.2), and the gauge-fixed WP4b re-analysis (§4.4).
 - **WP3:** the exhaustive result is exact, but only for the specified alphabet and the 8 + 30 test programs. A different gate set changes the minimal length.
-- **WP4b:** only 8 datasets, so detection power is reported per dataset, not as a curve. The hint of attenuation bias is not tested.
+- **WP4b:** only 8 datasets, so detection power is reported per dataset, not as a curve. Its pre-registered test is anti-conservative because of the gauge freedom (§4.4); the strict decision rule kept it free of false positives. The bias toward zero is unresolved.
 - **Not done:** persistent-topology measures; description-length model selection; a symbolic-regression theory engine; the language interface (the proposal freezes the core first); WP5.
 - Model sizes (0.1–0.4 M parameters) are at the bottom of the proposal's 0.1–5 M range.
 
@@ -388,4 +388,4 @@ Cells are excess NLL in distribution for two seeds.
 1. **Hardware.** Run WP1 on a real device with a fresh pre-registration that includes the corrected dephased control and the single-branch control.
 2. **Learned representation.** Before scaling the model, make the action encoder parameter-equivariant, so that WAIT(τ₁+τ₂) = WAIT(τ₁)∘WAIT(τ₂). This addresses WP2's extrapolation weakness and should close much of the gap to tomography.
 3. **WP3.** Make predictive-state search (§3.4) the default inverse navigator. Next tests: longer protocols (the length-8+ label-keeping class) and alphabets where exact search is infeasible.
-4. **New physics.** Keep the parametric H₂ test as the primary detector. The learned model's likelihood alone is too weak, but it is useful as an informative prior for designing experiments.
+4. **New physics.** Keep a specified parametric alternative as the primary detector, but fit it gauge-fixed and calibrate it by parametric bootstrap. Choose experiments by information, which gave about 11× in shots here. The learned model's likelihood alone is too weak a detector.
