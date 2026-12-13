@@ -294,7 +294,26 @@ Selecting experiments by information cut the standard error by **3.4×** at a fi
 
 **Consequence for WP4b.** The pre-registered WP4b test used the unrestricted H₂, so its LR is anti-conservative. Its decision rule (p < 10⁻³ in both halves, same sign) is strict enough that no false positive occurred. A post-hoc re-analysis with the gauge-fixed fit is reported below and labelled as such.
 
-WP4B_POSTHOC
+**Post-hoc WP4b re-analysis with the gauge-fixed H₂** (`scripts/wp4b_posthoc_gauge.py`, `results/wp4b/posthoc_gauge_fixed.json`). This was run after unblinding; it is not pre-registered. Same eight datasets and same decision rule.
+
+| data set | true ε | pre-registered estimate | gauge-fixed estimate [95 % CI] | call | CI covers truth |
+|---|---|---|---|---|---|
+| D1 | -0.0031 | -0.0023 | -0.0023 [-0.0096, +0.0050] | no | yes |
+| D2 | -0.0043 | -0.0017 | -0.0017 [-0.0095, +0.0061] | no | yes |
+| D3 | +0.0000 | -0.0035 | -0.0035 [-0.0110, +0.0040] | no | yes |
+| D4 | -0.0097 | -0.0038 | -0.0038 [-0.0117, +0.0040] | no | yes |
+| D5 | +0.0061 | +0.0057 | +0.0059 [-0.0011, +0.0128] | no | yes |
+| D6 | +0.0000 | -0.0007 | -0.0007 [-0.0084, +0.0070] | no | yes |
+| D7 | +0.0000 | -0.0031 | -0.0033 [-0.0109, +0.0044] | no | yes |
+| D8 | +0.0798 | +0.0723 | +0.0681 [+0.0604, +0.0758] | yes | **no** |
+
+- **Decisions:** the same as the pre-registered analysis. 0 false positives; 1/5 detected (D8).
+- **Full-prefix data:** here the gauge freedom hardly matters. Estimates change by less than 0.0002 except for D8, which moves from 0.072 to 0.068. Its narrower CI then **misses the truth**, so coverage drops to 7/8.
+- **Shrinkage toward zero:** all five non-zero estimates are still shrunk toward 0, so gauge freedom is not the cause.
+- **SPAM explanation ruled out:** fitting H₀ to D8's discovery half gives a state-preparation length of 0.977 (true 0.98) and a Z-readout contrast of 0.474 (true 0.46). That frame mismatch is about 3 %, and in the direction that would *inflate* ε.
+
+The cause of the shrinkage is **unresolved**. A parametric bootstrap of the ε estimator at several true values is the next check before any sensitivity claim.
+
 
 ### 4.5 Transfer to a second platform (A → B)
 

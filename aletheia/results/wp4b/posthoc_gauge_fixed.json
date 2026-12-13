@@ -1,0 +1,227 @@
+{
+ "note": "post-hoc sensitivity analysis, not pre-registered; same data and decision rule as WP4b",
+ "rows": [
+  {
+   "dataset": "D1",
+   "eps_true": -0.0030782816226970757,
+   "preregistered_eps_combined": -0.0023022396333473054,
+   "preregistered_call": false,
+   "discovery": {
+    "eps_hat": -0.0023559816430760673,
+    "se": 0.00499933206759798,
+    "LR": 0.2221693340688944,
+    "p_LR": 0.6373919427388743,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": -0.0022311261524411282,
+    "se": 0.005603324227031204,
+    "LR": 0.15854831086471677,
+    "p_LR": 0.6904965832783161,
+    "n_identified": 63
+   },
+   "call": false,
+   "eps_combined": -0.002300643423757711,
+   "ci95": [
+    -0.009612212571294373,
+    0.005010925723778951
+   ],
+   "covered": true
+  },
+  {
+   "dataset": "D2",
+   "eps_true": -0.004261043790677719,
+   "preregistered_eps_combined": -0.0017426544556565819,
+   "preregistered_call": false,
+   "discovery": {
+    "eps_hat": 0.0019095185911945877,
+    "se": 0.005653555953115467,
+    "LR": 0.11409407155588269,
+    "p_LR": 0.7355303847722336,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": -0.005305893999484142,
+    "se": 0.005588620880095369,
+    "LR": 0.9013726208359003,
+    "p_LR": 0.34241392752751554,
+    "n_identified": 63
+   },
+   "call": false,
+   "eps_combined": -0.0017398627035244722,
+   "ci95": [
+    -0.009529903933974971,
+    0.006050178526926027
+   ],
+   "covered": true
+  },
+  {
+   "dataset": "D3",
+   "eps_true": 0.0,
+   "preregistered_eps_combined": -0.003502328738195045,
+   "preregistered_call": false,
+   "discovery": {
+    "eps_hat": -0.006186820455930569,
+    "se": 0.005393461141093747,
+    "LR": 1.3172306651249528,
+    "p_LR": 0.25108966509302655,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": -0.0007419050688157055,
+    "se": 0.00542104418284206,
+    "LR": 0.018735697958618402,
+    "p_LR": 0.891126907884208,
+    "n_identified": 63
+   },
+   "call": false,
+   "eps_combined": -0.003478250253934207,
+   "ci95": [
+    -0.010972246975573816,
+    0.004015746467705401
+   ],
+   "covered": true
+  },
+  {
+   "dataset": "D4",
+   "eps_true": -0.009699407459234498,
+   "preregistered_eps_combined": -0.0038286363776037845,
+   "preregistered_call": false,
+   "discovery": {
+    "eps_hat": 0.00017608386253370294,
+    "se": 0.005663901699858999,
+    "LR": 0.0009709135629236698,
+    "p_LR": 0.9751423497636443,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": -0.0077895551745166,
+    "se": 0.005615848301791102,
+    "LR": 1.9232287090271711,
+    "p_LR": 0.16550116596571363,
+    "n_identified": 63
+   },
+   "call": false,
+   "eps_combined": -0.003840669836858545,
+   "ci95": [
+    -0.011656925011112478,
+    0.003975585337395389
+   ],
+   "covered": true
+  },
+  {
+   "dataset": "D5",
+   "eps_true": 0.006072944136830802,
+   "preregistered_eps_combined": 0.0057321393314822885,
+   "preregistered_call": false,
+   "discovery": {
+    "eps_hat": 0.003303375534200317,
+    "se": 0.005026182665848398,
+    "LR": 0.4317904496565461,
+    "p_LR": 0.5111117071921754,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": 0.008432610547387922,
+    "se": 0.005019992370267375,
+    "LR": 2.8210801715031266,
+    "p_LR": 0.09303377602875873,
+    "n_identified": 63
+   },
+   "call": false,
+   "eps_combined": 0.005871153593807233,
+   "ci95": [
+    -0.0010904865645294647,
+    0.01283279375214393
+   ],
+   "covered": true
+  },
+  {
+   "dataset": "D6",
+   "eps_true": 0.0,
+   "preregistered_eps_combined": -0.0007018212764801105,
+   "preregistered_call": false,
+   "discovery": {
+    "eps_hat": -0.0037194539055443055,
+    "se": 0.005852783657605612,
+    "LR": 0.40392803587019444,
+    "p_LR": 0.5250675962191684,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": 0.0017377979930243636,
+    "se": 0.005260500160352599,
+    "LR": 0.10913600167259574,
+    "p_LR": 0.7411299376313172,
+    "n_identified": 63
+   },
+   "call": false,
+   "eps_combined": -0.0007008069735231646,
+   "ci95": [
+    -0.008369163018832795,
+    0.006967549071786466
+   ],
+   "covered": true
+  },
+  {
+   "dataset": "D7",
+   "eps_true": 0.0,
+   "preregistered_eps_combined": -0.0030547110336574847,
+   "preregistered_call": false,
+   "discovery": {
+    "eps_hat": 0.002207774931334486,
+    "se": 0.005433716865624307,
+    "LR": 0.1651377216912806,
+    "p_LR": 0.6844697242950117,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": -0.009118408757856841,
+    "se": 0.0056266574880503425,
+    "LR": 2.6298953252844512,
+    "p_LR": 0.10486862684966118,
+    "n_identified": 63
+   },
+   "call": false,
+   "eps_combined": -0.003257799535154358,
+   "ci95": [
+    -0.010918750066061685,
+    0.0044031509957529694
+   ],
+   "covered": true
+  },
+  {
+   "dataset": "D8",
+   "eps_true": 0.07980046265801477,
+   "preregistered_eps_combined": 0.07230541706605514,
+   "preregistered_call": true,
+   "discovery": {
+    "eps_hat": 0.0702600206679487,
+    "se": 0.005558676491768442,
+    "LR": 160.25340695353225,
+    "p_LR": 9.960525128471862e-37,
+    "n_identified": 63
+   },
+   "replication": {
+    "eps_hat": 0.06588655206948786,
+    "se": 0.005537122926885723,
+    "LR": 140.84786769235507,
+    "p_LR": 1.737034861374588e-32,
+    "n_identified": 63
+   },
+   "call": true,
+   "eps_combined": 0.06806479094806776,
+   "ci95": [
+    0.06037583775589428,
+    0.07575374414024125
+   ],
+   "covered": false
+  }
+ ],
+ "false_positives": 0,
+ "detected": 1,
+ "n_anomalous": 5,
+ "coverage": 0.875,
+ "shrunk_toward_zero": 5,
+ "same_sign_as_truth": 5.0
+}
