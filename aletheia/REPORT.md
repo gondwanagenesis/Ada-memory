@@ -261,7 +261,40 @@ Invariant and Lie-closure analyses were run for one qubit only.
 
 ### 4.4 Information-driven experiment design
 
-WP4D_SECTION
+This follows the proposal's experiment selector, but is unblinded and separate from WP4b.
+
+**Method.**
+1. Fit H₀ on 1500 pilot sequences.
+2. Score 30 000 candidate sequences by their Fisher information about ε at ε = 0.
+3. Run the 2000 most informative ("designed") and 2000 random sequences on the true platform, with 50 shots per context and only the final prefix measured.
+4. Fit and test at ε ∈ {0, 0.01, 0.03}, then add 6 fresh ε = 0 replicates per design for calibration.
+
+The designed sequences are longer (6.7 vs 4.5 steps) and spend more time idle (7.9 vs 2.8 time units in total). That is where a precession proportional to τ shows up.
+
+**A flaw found in the H₂ test.** The tomography model has an exact 12-dimensional gauge freedom (the single-qubit affine group): H₀'s likelihood is flat along it. The nonlinear term is written in the model's own frame, so an unrestricted H₂ fit can move along those directions and gain likelihood that has nothing to do with ε. A gauge-fixed fit lets the H₀ parameters move only in the 63 directions the data identify.
+
+| null calibration (ε = 0, 6 replicates) | random design | designed |
+|---|---|---|
+| unrestricted H₂: mean LR (χ²₁ ⇒ 1) | **5.97** | 2.07 |
+| unrestricted H₂: fraction with LR > 3.84 (nominal 5 %) | **67 %** | 17 % |
+| gauge-fixed H₂: mean LR | 0.73 | 0.26 |
+| gauge-fixed H₂: fraction with LR > 3.84 | 0 % | 0 % |
+
+Re-polishing H₀ from H₂'s nuisance parameters did not change the inflated LRs. Non-convergence is ruled out; the extra freedom is the cause.
+
+**Design gain (gauge-fixed fits).**
+
+| true ε | random: estimate ± SE (LR) | designed: estimate ± SE (LR) |
+|---|---|---|
+| 0 | 0.018 ± 0.011 (2.9) | 0.002 ± 0.003 (0.5) |
+| 0.01 | −0.008 ± 0.011 (0.5) | **0.0083 ± 0.0032 (6.7)** |
+| 0.03 | 0.019 ± 0.011 (3.0) | **0.0301 ± 0.0033 (85)** |
+
+Selecting experiments by information cut the standard error by **3.4×** at a fixed shot budget, equivalent to about **11× more shots**. Mean Fisher information per sequence was 69 vs 6.4. The designed experiment detects ε = 0.01 and 0.03; the random one detects neither.
+
+**Consequence for WP4b.** The pre-registered WP4b test used the unrestricted H₂, so its LR is anti-conservative. Its decision rule (p < 10⁻³ in both halves, same sign) is strict enough that no false positive occurred. A post-hoc re-analysis with the gauge-fixed fit is reported below and labelled as such.
+
+WP4B_POSTHOC
 
 ### 4.5 Transfer to a second platform (A → B)
 

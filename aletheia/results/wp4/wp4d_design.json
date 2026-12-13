@@ -1,0 +1,206 @@
+{
+ "pool": 30000,
+ "n_design": 2000,
+ "shots_per_context": 50,
+ "mean_fisher_random": 6.414986380930897,
+ "mean_fisher_designed": 69.20812960021422,
+ "random_design_profile": {
+  "mean_length": 4.5395,
+  "mean_total_wait": 2.802305508125562,
+  "frac_actions_wait": 0.20101332745897124
+ },
+ "designed_profile": {
+  "mean_length": 6.6865,
+  "mean_total_wait": 7.9215480393391635,
+  "frac_actions_wait": 0.32730127869587977
+ },
+ "null_calibration": [
+  {
+   "rep": 0,
+   "design": "random",
+   "eps_hat": -0.011657118124576182,
+   "LR": 4.506589587894268,
+   "eps_hat_gauge_fixed": -0.012965299351411445,
+   "se_gauge_fixed": 0.010879218094065043,
+   "LR_gauge_fixed": 1.4182792050414719
+  },
+  {
+   "rep": 0,
+   "design": "designed",
+   "eps_hat": -0.0020516626563137803,
+   "LR": 0.39707534248009324,
+   "eps_hat_gauge_fixed": -0.0020511450810234456,
+   "se_gauge_fixed": 0.0032554407106665916,
+   "LR_gauge_fixed": 0.39687321067322046
+  },
+  {
+   "rep": 1,
+   "design": "random",
+   "eps_hat": 0.00852100071264781,
+   "LR": 18.15054519585101,
+   "eps_hat_gauge_fixed": 0.011670027994589351,
+   "se_gauge_fixed": 0.011251171175686678,
+   "LR_gauge_fixed": 1.0762366355629638
+  },
+  {
+   "rep": 1,
+   "design": "designed",
+   "eps_hat": -3.989037078828229e-05,
+   "LR": 0.00014847831334918737,
+   "eps_hat_gauge_fixed": -3.988695351605698e-05,
+   "se_gauge_fixed": 0.0032955502314107434,
+   "LR_gauge_fixed": 0.00014845002442598343
+  },
+  {
+   "rep": 2,
+   "design": "random",
+   "eps_hat": -0.0034892250745797125,
+   "LR": 0.09386997699039057,
+   "eps_hat_gauge_fixed": -0.0034653242192434408,
+   "se_gauge_fixed": 0.011380639152857077,
+   "LR_gauge_fixed": 0.09269381646299735
+  },
+  {
+   "rep": 2,
+   "design": "designed",
+   "eps_hat": 0.00013980887200827172,
+   "LR": 0.001754810567945242,
+   "eps_hat_gauge_fixed": 0.0001396403524821963,
+   "se_gauge_fixed": 0.0033374671277617575,
+   "LR_gauge_fixed": 0.0017532693454995751
+  },
+  {
+   "rep": 3,
+   "design": "random",
+   "eps_hat": -0.007084255636724845,
+   "LR": 4.1519222357310355,
+   "eps_hat_gauge_fixed": -0.007583692310683152,
+   "se_gauge_fixed": 0.011134343215336127,
+   "LR_gauge_fixed": 0.46383913030149415
+  },
+  {
+   "rep": 3,
+   "design": "designed",
+   "eps_hat": 0.0005532327381603799,
+   "LR": 0.029855001310352236,
+   "eps_hat_gauge_fixed": 0.0005526181765275015,
+   "se_gauge_fixed": 0.003200986261476295,
+   "LR_gauge_fixed": 0.029803898243699223
+  },
+  {
+   "rep": 4,
+   "design": "random",
+   "eps_hat": -0.00022401012781357872,
+   "LR": 0.00041459116619080305,
+   "eps_hat_gauge_fixed": -0.0002024854204529946,
+   "se_gauge_fixed": 0.011019512289649973,
+   "LR_gauge_fixed": 0.0003385069430805743
+  },
+  {
+   "rep": 4,
+   "design": "designed",
+   "eps_hat": 0.0008048695125515762,
+   "LR": 0.059741648263297975,
+   "eps_hat_gauge_fixed": 0.0008040597412027285,
+   "se_gauge_fixed": 0.003292129024073655,
+   "LR_gauge_fixed": 0.05965011124499142
+  },
+  {
+   "rep": 5,
+   "design": "random",
+   "eps_hat": 0.022062561982616136,
+   "LR": 8.928004573099315,
+   "eps_hat_gauge_fixed": 0.01228044110560046,
+   "se_gauge_fixed": 0.010702233926621412,
+   "LR_gauge_fixed": 1.3182473872439004
+  },
+  {
+   "rep": 5,
+   "design": "designed",
+   "eps_hat": 0.004333321174814002,
+   "LR": 11.923856354493182,
+   "eps_hat_gauge_fixed": 0.003329842336877497,
+   "se_gauge_fixed": 0.003220777005362354,
+   "LR_gauge_fixed": 1.0689100247691385
+  }
+ ],
+ "null_LR_mean_random": 5.971891026788701,
+ "null_LR_frac_gt_3.84_random": 0.6666666666666666,
+ "null_LR_gauge_fixed_mean_random": 0.7282724469259847,
+ "null_LR_gauge_fixed_frac_gt_3.84_random": 0.0,
+ "null_LR_mean_designed": 2.0687386059047035,
+ "null_LR_frac_gt_3.84_designed": 0.16666666666666666,
+ "null_LR_gauge_fixed_mean_designed": 0.2595231607168292,
+ "null_LR_gauge_fixed_frac_gt_3.84_designed": 0.0,
+ "note_alternating_refits": "An earlier run re-polished H0 from H2's nuisance parameters (3 alternations); the LR did not change (8.83 and 5.64 for the first two null fits), so H0 non-convergence is not the cause of large null LRs.",
+ "runs": [
+  {
+   "eps_true": 0.0,
+   "design": "random",
+   "eps_hat": 0.016338962809330386,
+   "se": 0.005825112333782151,
+   "LR": 8.83131577144377,
+   "eps_hat_gauge_fixed": 0.018315618539673516,
+   "se_gauge_fixed": 0.01080754868574124,
+   "LR_gauge_fixed": 2.870391386502888,
+   "n_identified_directions": 63
+  },
+  {
+   "eps_true": 0.0,
+   "design": "designed",
+   "eps_hat": 0.002828708448494854,
+   "se": 0.0011927944215902023,
+   "LR": 5.644982286554296,
+   "eps_hat_gauge_fixed": 0.002189119268958897,
+   "se_gauge_fixed": 0.0032535770803003355,
+   "LR_gauge_fixed": 0.4527783835073933,
+   "n_identified_directions": 63
+  },
+  {
+   "eps_true": 0.01,
+   "design": "random",
+   "eps_hat": -0.013441289628788301,
+   "se": 0.005164111729838432,
+   "LR": 7.664634607499465,
+   "eps_hat_gauge_fixed": -0.008312409665400854,
+   "se_gauge_fixed": 0.01132677372352867,
+   "LR_gauge_fixed": 0.5381568590528332,
+   "n_identified_directions": 63
+  },
+  {
+   "eps_true": 0.01,
+   "design": "designed",
+   "eps_hat": 0.009018377117344455,
+   "se": 0.0035500574102693785,
+   "LR": 12.9604240047629,
+   "eps_hat_gauge_fixed": 0.008271782956576108,
+   "se_gauge_fixed": 0.0032066620789647465,
+   "LR_gauge_fixed": 6.6590983383357525,
+   "n_identified_directions": 63
+  },
+  {
+   "eps_true": 0.03,
+   "design": "random",
+   "eps_hat": 0.010434212028040148,
+   "se": 0.007372455457534927,
+   "LR": 6.896720095130149,
+   "eps_hat_gauge_fixed": 0.0188919508714329,
+   "se_gauge_fixed": 0.010915339994433174,
+   "LR_gauge_fixed": 2.9982883210177533,
+   "n_identified_directions": 63
+  },
+  {
+   "eps_true": 0.03,
+   "design": "designed",
+   "eps_hat": 0.034544457675140736,
+   "se": 0.00653186037386391,
+   "LR": 97.30788732535439,
+   "eps_hat_gauge_fixed": 0.030095373460161605,
+   "se_gauge_fixed": 0.0032734995014484076,
+   "LR_gauge_fixed": 84.95713050005725,
+   "n_identified_directions": 63
+  }
+ ],
+ "se_ratio_random_over_designed": 3.3953718664232677,
+ "equivalent_shot_multiplier": 11.528550111298625
+}
