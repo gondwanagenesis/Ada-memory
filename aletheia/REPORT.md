@@ -11,9 +11,9 @@ experimental archive or language model was used. Numbers come from
 | work package | proposal's gate | outcome |
 |---|---|---|
 | **WP1** circuit benchmark | Reproduce the six-qubit protocol and the inverse control, with controls, pre-registration, a noise model and CIs | **Met in simulation.** All ideal values match exactly. Under two IBM noise models, 4 of 5 pre-registered tests passed as run. One (P2) failed because of an implementation bug; the bug is disclosed and the corrected re-run passes post hoc. No hardware was used. |
-| **WP2** predictive model | Report held-out likelihood, calibration and extrapolation against tomography and classical baselines | **Met.** A 0.1 M-parameter latent model is within about 2×10⁻⁴ nats/shot of the true generating distribution in distribution and beats every classical finite-state baseline. It does **not** match tomography with the correct gate set (tomography is essentially exact by construction on one qubit) and extrapolates worse to unseen control parameters. On two qubits it beats a tomography fit that sat in a poor optimum. *(platform C polish: see §2)* |
+| **WP2** predictive model | Report held-out likelihood, calibration and extrapolation against tomography and classical baselines | **Met.** A 0.1 M-parameter latent model is within about 2×10⁻⁴ nats/shot of the true generating distribution in distribution and beats every classical finite-state baseline. It does **not** match tomography with the correct gate set (tomography is essentially exact by construction on one qubit) and extrapolates worse to unseen control parameters. On two qubits it beats a polished tomography fit in distribution (0.0012 vs 0.0093), which itself did not reach its estimation floor, but loses on unseen parameters. |
 | **WP3** inverse search | Withhold the branch-swap family; check whether the model recovers an equivalent protocol | **Split result.** Exact search over a 50-action alphabet *derives* the protocol (minimal length 5, every minimal solution in the "relabel" class) and also finds a second class that keeps branch labels, from length 8. The search guided by the learned model **did not** find it at lengths 1–8, and must report "undetermined". *(diagnostic of why: §3.3)* |
-| **WP4** geometry and transfer | Latent dimension, invariants, controllability and noise sensitivity across seeds; independent probes; second platform | **Met for the one-qubit platforms.** All models recover predictive-state rank 4, latents are affine images of the Bloch ball (R² up to 0.99), purity is rediscovered as the invariant broken only by idle, and the Lie closure has dimension 3. Transfer to a second platform helps with little data and hurts with more. A blinded injection test had 0/3 false positives and detected 1/5 injected anomalies (the strongest). |
+| **WP4** geometry and transfer | Latent dimension, invariants, controllability and noise sensitivity across seeds; independent probes; second platform | **Met on one qubit, not on two.** All models recover predictive-state rank 4, latents are affine images of the Bloch ball (R² up to 0.99), purity is rediscovered as the invariant broken only by idle, and the Lie closure has dimension 3. Transfer to a second platform helps with little data and hurts with more. On two qubits, the learned models match the first 16 singular values of the predictive state but show no cutoff after them. A blinded injection test had 0/3 false positives and detected 1/5 injected anomalies (the strongest). |
 | WP5 new-physics tests | Conditional on 1–4; needs a laboratory partner | **Not run.** Only the literature check was done (§6). |
 
 What this pilot **does not** show:
@@ -127,7 +127,16 @@ Test splits:
 | best classical FSM (K = 32) | 0.0023 | 0.0072 | 0.132 |
 | marginal lookup | 0.120 | 0.094 | 0.111 |
 
-PLATFORM_C_TABLE
+| platform C (two qubits, 9 contexts) | id | long | param |
+|---|---|---|---|
+| tomography, Adam only (2367 params) | 0.021 | 0.070 | 0.025 |
+| tomography, Adam + full-batch L-BFGS | 0.0093 | **0.046** | **0.011** |
+| RSSM, 3 seeds (0.12 M params) | 0.0016–0.0019 | 0.066–0.096 | 0.037–0.045 |
+| RSSM ensemble | **0.0012** | 0.049 | 0.032 |
+| best classical FSM (K = 64, 274 k params) | 0.050 | 0.132 | 0.072 |
+| marginal lookup | 0.236 | 0.264 | 0.224 |
+
+On two qubits the polished tomography fit still sits at 0.009, not at its estimation floor (about 10⁻⁴ here). That points to a local optimum or a small structural mismatch in the fit, which is not resolved. Against that fit, the learned model is 8× better in distribution but worse on unseen parameters. The two are level on longer sequences.
 
 **Reading.**
 - The learned models beat every classical finite-state model in and out of distribution, at about 5× fewer parameters than the best of them.
@@ -209,9 +218,24 @@ WP3B_SECTION
 
 In words: from outcome counts alone, the model rediscovers that gates are rotations preserving a quadratic form (purity), that idling breaks it, and that the gates generate the full rotation group. That is controllability.
 
-PLATFORM_C_GEOMETRY
+### 4.2 Two qubits (platform C): the spectrum is tracked but not truncated
 
-### 4.2 Blinded anomaly injection (H₀ vs H₂)
+The true predictive-state matrix of the two-qubit platform has rank 16, and the 50-shot data show the cutoff: σ₁₆/σ₁ = 0.043, then σ₁₇/σ₁ = 0.015 at the shot-noise floor. The learned models reproduce the first 16 normalised singular values to within about 0.005 (e.g. 0.303 vs 0.306, 0.035 vs 0.041). After that they have **no cutoff**: σ₁₇…σ₂₄ ≈ 0.03–0.02, above the noise floor. The models therefore carry spurious extra predictive dimensions, which is consistent with their weaker extrapolation to longer two-qubit sequences.
+
+| predictive-state rank | rssm (3 seeds) | tomography | truth | raw data |
+|---|---|---|---|---|
+| largest gap (pre-specified) | 1 | 1 | 16 | 1 |
+| largest gap excluding the first, trivial component (post hoc) | 7 | 16 | 16 | 16 |
+
+The pre-specified largest-gap rule worked on one qubit but breaks on two qubits, where the first component dominates. The post-hoc rule recovers 16 from tomography, the truth and the raw data, but 7 from the learned models: their largest remaining gap is a real but secondary one at 7→8 that the truth also has.
+
+Other two-qubit measures:
+- Probes from the 32-d latent to the 15-d true state reach linear R² 0.72–0.74 and kNN R² 0.94–0.95. The relation is nonlinear, unlike on one qubit.
+- Linear CKA across seeds is 0.82–0.95.
+
+Invariant and Lie-closure analyses were run for one qubit only.
+
+### 4.3 Blinded anomaly injection (H₀ vs H₂)
 
 **Design.** This follows the proposal's safeguards:
 - **Injected term:** a state-dependent z-precession during idle, φ = ε·τ·⟨Z⟩, the generic form of Weinberg/Polchinski-type nonlinearity.
@@ -235,11 +259,11 @@ PLATFORM_C_GEOMETRY
 - The model-agnostic test detected nothing, so the learned model's likelihood alone is a much weaker anomaly detector than the specified alternative.
 - All five non-zero estimates are shrunk toward 0 (chance probability about 1/32). This hints at a small attenuation bias that a larger study should check.
 
-### 4.3 Information-driven experiment design
+### 4.4 Information-driven experiment design
 
 WP4D_SECTION
 
-### 4.4 Transfer to a second platform (A → B)
+### 4.5 Transfer to a second platform (A → B)
 
 The latent core trained on A (dynamics F and decoder D) was frozen. Only a new action encoder, initial state and per-context readout offsets were trained on small budgets from B, which shares no gates with A.
 

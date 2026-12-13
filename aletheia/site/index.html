@@ -169,7 +169,13 @@ footer{background:var(--hero);color:#d5e8ec}
 <div class="cols">
 <div>
 <h3>Two coupled qubits (platform C)</h3>
-<div id="wp2c"></div>
+<table class="stack"><thead><tr><th>Model</th><th class="n">In distribution</th><th class="n">Longer</th><th class="n">Unseen parameters</th></tr></thead><tbody>
+<tr><td>Learned (RSSM ensemble)</td><td class="n"><b>0.0012</b></td><td class="n">0.049</td><td class="n">0.032</td></tr>
+<tr><td>Tomography, polished (2367 params)</td><td class="n">0.0093</td><td class="n"><b>0.046</b></td><td class="n"><b>0.011</b></td></tr>
+<tr><td>Classical, K = 64</td><td class="n">0.050</td><td class="n">0.132</td><td class="n">0.072</td></tr>
+<tr><td>Marginal lookup</td><td class="n">0.236</td><td class="n">0.264</td><td class="n">0.224</td></tr>
+</tbody></table>
+<p class="note">Excess nats per shot. The two-qubit tomography fit stays at 0.009 even after full-batch L-BFGS, well above its estimation floor: either a local optimum or a small structural mismatch, unresolved.</p>
 </div>
 <div>
 <h3>Reading</h3>
@@ -214,7 +220,19 @@ footer{background:var(--hero);color:#d5e8ec}
 <div><b>dim 3</b><span>Lie closure of the conserving actions, which is so(3): full controllability</span></div>
 </div>
 <p>On the learned model, a fixed-threshold rule for picking conserving actions failed, because model error inflates every ratio. A leave-one-out contrast is robust: it picks WAIT on both platforms with a contrast of 3.5–3.6, against 10–14 for tomography and the truth. Across seeds and architectures, representations agree up to an affine map (linear CKA 0.61–0.97).</p>
-<div id="wp4c-geo"></div>
+<div class="cols">
+<div>
+<h3>Two qubits: the spectrum is tracked, but never cut off</h3>
+<div class="legend"><span style="--c:var(--ink)">Truth</span><span style="--c:var(--coral)">Learned (RSSM)</span><span style="--c:var(--s1)">Tomography</span><span style="--c:var(--mute)">Raw data, 50 shots</span></div>
+<svg id="spec" width="100%" height="300" style="display:block" role="img" aria-label="Normalised singular values of the two-qubit predictive-state matrix, log scale, for truth, learned model, tomography and raw data."></svg>
+<p class="note">σₖ/σ₁, log scale. The truth is exactly 0 beyond index 16 and is drawn at the axis.</p>
+</div>
+<div>
+<h3>What the spectrum says</h3>
+<p>The true two-qubit predictive state has rank 16, and the raw data show the cutoff: σ₁₇ falls to the shot-noise floor of 0.015. The learned model reproduces the first 16 values to within about 0.005 but continues at 0.02–0.03, so it carries spurious predictive dimensions. That fits its weaker extrapolation on longer two-qubit sequences.</p>
+<p>The pre-specified largest-gap rule, which recovered rank 4 on one qubit, returns 1 on two qubits for every fitted model. A post-hoc rule that ignores the trivial first component gives 16 for tomography, the truth and the data, but 7 for the learned models. Linear probes to the true state fall to R² 0.72–0.74; kNN probes reach 0.94–0.95.</p>
+</div>
+</div>
 <div class="cols">
 <div>
 <h3>Blinded injection of a state-dependent term</h3>
@@ -332,6 +350,26 @@ $('#blind').innerHTML=B.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><t
 const X=[[50,0.0260,0.0622],[200,0.0130,0.0334],[1000,0.0102,0.0058]];
 const xm=0.07;
 $('#xfer').innerHTML=`<div class="bars">${X.map(r=>`<div class="br"><span>${r[0].toLocaleString('en')} sequences</span><div><div class="track" style="background-size:50% 100%"><div class="bar" style="width:${r[1]/xm*100}%" data-tip="${r[0]} sequences, transfer: ${r[1].toFixed(4)}"><i>${r[1].toFixed(3)}</i></div></div><div class="track" style="background-size:50% 100%"><div class="bar b2" style="width:${r[2]/xm*100}%" data-tip="${r[0]} sequences, from scratch: ${r[2].toFixed(4)}"><i>${r[2].toFixed(3)}</i></div></div></div></div>`).join('')}</div><div class="axis"><div></div><div><span>0</span><span>0.035</span><span>0.07</span></div></div>`;
+/* platform C spectra */
+{
+const SP={truth:[1.0,0.3056,0.2916,0.2241,0.196,0.1851,0.1678,0.0948,0.0848,0.0818,0.0743,0.0696,0.0606,0.0529,0.0469,0.0409,0,0,0,0,0,0,0,0],
+rssm:[1.0,0.3028,0.2874,0.218,0.1903,0.1799,0.163,0.0884,0.078,0.074,0.0685,0.0638,0.053,0.0498,0.0403,0.0345,0.0319,0.0272,0.0256,0.0225,0.0217,0.0209,0.0197,0.0188],
+tomo:[1.0,0.295,0.2748,0.1974,0.1728,0.1608,0.1458,0.0754,0.0581,0.0522,0.0493,0.0383,0.0251,0.0208,0.0198,0.0103,0.0049,0.0047,0.0043,0.0041,0.0039,0.0034,0.0032,0.0031],
+raw:[1.0,0.3059,0.2915,0.2245,0.1966,0.1859,0.1681,0.0953,0.0857,0.0829,0.0751,0.0704,0.0618,0.0545,0.0486,0.0429,0.0153,0.0151,0.0151,0.015,0.015,0.0149,0.0149,0.0149]};
+const SER=[["raw","var(--mute)","Raw data",1],["tomo","var(--s1)","Tomography"],["truth","var(--ink)","Truth"],["rssm","var(--coral)","Learned (RSSM)"]];
+const svg=document.getElementById('spec');
+const draw=()=>{const W=svg.clientWidth,H=300,l=46,r=12,t=10,b=34,lo=-3;
+const X=i=>l+(i)*(W-l-r)/23,Y=v=>t+(Math.log10(Math.max(v,10**lo)))/lo*(H-t-b);
+let g='';for(let e=0;e>=lo;e--){g+=`<line x1="${l}" x2="${W-r}" y1="${Y(10**e)}" y2="${Y(10**e)}" stroke="var(--grid)"/><text x="${l-6}" y="${Y(10**e)+4}" text-anchor="end" font-size="12" fill="var(--mute)">10${sup(e)}</text>`}
+for(const i of [1,4,8,12,16,20,24])g+=`<text x="${X(i-1)}" y="${H-b+18}" text-anchor="middle" font-size="12" fill="var(--mute)">${i}</text>`;
+g+=`<text x="${(l+W-r)/2}" y="${H-2}" text-anchor="middle" font-size="12" fill="var(--mute)">singular value index</text>`;
+g+=`<line x1="${X(15)}" x2="${X(15)}" y1="${t}" y2="${H-b}" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${X(15)+5}" y="${t+12}" font-size="12" fill="var(--mute)">d = 16</text>`;
+for(const [k,c,n,dash] of SER){const pts=SP[k].map((v,i)=>`${X(i)},${Y(v)}`).join(' ');
+g+=`<polyline points="${pts}" fill="none" stroke="${c}" stroke-width="2" ${dash?'stroke-dasharray="3 3"':''} stroke-linejoin="round" stroke-linecap="round"/>`;
+g+=SP[k].map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="6" fill="transparent" data-tip="${n}, σ${i+1}/σ1 = ${v?v.toFixed(4):'0 (exact)'}"/>`).join('')}
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g};
+const roSpec=new ResizeObserver(draw);roSpec.observe(svg);
+}
 }
 </script>
 </body>
