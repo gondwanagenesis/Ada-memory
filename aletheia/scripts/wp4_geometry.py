@@ -363,6 +363,10 @@ def main():
         ratios = s[:-1] / np.maximum(s[1:], 1e-16)
         gap_rank[name] = int(np.argmax(ratios[:20]) + 1)
     res["psr_rank_by_largest_gap"] = gap_rank
+    # added after platform C: ignore the trivial first (normalisation) component
+    res["psr_rank_largest_gap_excluding_first_POSTHOC"] = {
+        name: int(np.argmax((np.array(s)[1:-1] / np.maximum(np.array(s)[2:], 1e-16))[:20]) + 2) for name, s in
+        list(spectra.items()) + [("raw_data_50shots", res["psr_spectrum_empirical_50shots"])]}
     print("PSR rank (largest spectral gap):", gap_rank)
 
     # ---- (b) latent geometry ---------------------------------------------

@@ -649,5 +649,15 @@
    "n_subsets_tested": 15
   }
  },
- "psr_to_bloch_affine_R2": 0.9950692265265956
+ "psr_to_bloch_affine_R2": 0.9950692265265956,
+ "psr_rank_largest_gap_excluding_first_POSTHOC": {
+  "jepa_seed0": 4,
+  "rssm_seed0": 4,
+  "rssm_seed1": 4,
+  "rssm_seed2": 4,
+  "tomography": 4,
+  "truth": 4,
+  "raw_data_50shots": 4
+ },
+ "psr_rank_note": "psr_rank_by_largest_gap was the pre-specified rule; on two qubits the trivial first (normalisation) component dominates it. The excluding-first rule was added after seeing platform C."
 }
