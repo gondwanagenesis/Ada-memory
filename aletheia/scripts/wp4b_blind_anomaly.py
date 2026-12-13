@@ -158,9 +158,9 @@ def wald_se(h2, d):
     return float(torch.sqrt(cov[idx, idx].clamp(min=0)))
 
 
-def analyse(rssm_steps=2500):
+def analyse(rssm_steps=2500, only=None, tag="all"):
     calls = {}
-    for i in range(N_DATASETS):
+    for i in (only if only is not None else range(N_DATASETS)):
         name = f"D{i+1}"
         halves = torch.load(OUT / f"{name}.pt")
         row = {}
@@ -199,7 +199,7 @@ def analyse(rssm_steps=2500):
         calls[name] = row
         print(name, "parametric call:", row["call_parametric"], "agnostic call:", row["call_agnostic"],
               f"eps={comb:.2e}±{1.96*comb_se:.1e}", f"agnostic gain={diff.mean():.3f} p={p_one:.1e}", flush=True)
-        (OUT / "calls.json").write_text(json.dumps(calls, indent=1))
+        (OUT / f"calls_{tag}.json").write_text(json.dumps(calls, indent=1))
     return calls
 
 
@@ -208,7 +208,10 @@ def unblind():
     digest = hashlib.sha256(blob).hexdigest()
     committed = (OUT / "key_sha256.txt").read_text().strip()
     key = json.loads(blob)
-    calls = json.loads((OUT / "calls.json").read_text())
+    calls = {}
+    for f in sorted(OUT.glob("calls_*.json")):
+        calls.update(json.loads(f.read_text()))
+    (OUT / "calls.json").write_text(json.dumps(calls, indent=1))
     rows = []
     for name, eps in key.items():
         if name.startswith("_"):
@@ -238,12 +241,14 @@ if __name__ == "__main__":
     ap.add_argument("--analyse", action="store_true")
     ap.add_argument("--unblind", action="store_true")
     ap.add_argument("--threads", type=int, default=2)
+    ap.add_argument("--only", default=None, help="comma-separated dataset numbers, e.g. 1,2")
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
     OUT.mkdir(parents=True, exist_ok=True)
     if a.generate:
         generate()
     if a.analyse:
-        analyse()
+        only = [int(x) - 1 for x in a.only.split(",")] if a.only else None
+        analyse(only=only, tag=a.only.replace(",", "-") if a.only else "all")
     if a.unblind:
         unblind()

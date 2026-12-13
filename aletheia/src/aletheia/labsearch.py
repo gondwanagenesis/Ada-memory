@@ -80,7 +80,7 @@ class Lab:
 
     # ------------------------------------------------------------------
     def apply(self, states: np.ndarray, flags: np.ndarray, k: int):
-        """states (B, P, 2) int, flags (B,) bool -> new arrays for action k."""
+        """states (B, P, 2) int, flags (B, P) bool -> new arrays for action k."""
         name, qs = self.alphabet[k]
         s = states.copy()
         f = flags.copy()
@@ -98,8 +98,9 @@ class Lab:
         elif name == "UNRUN":
             s = self.iperm[self._pidx, s]
         elif name in ("MEAS", "RESET"):
+            # decoherence is per observer program: (B, P) flags
             bit = bitmask(qs[0])
-            differ = ((s[..., 0] ^ s[..., 1]) & bit).astype(bool).any(-1)
+            differ = ((s[..., 0] ^ s[..., 1]) & bit).astype(bool)
             f = f | differ
             if name == "RESET":
                 s = s & ~bit
@@ -108,7 +109,7 @@ class Lab:
     def inverse_apply(self, states: np.ndarray, k: int):
         name, qs = self.alphabet[k]
         if name in ("X", "CX", "SWAP"):
-            return self.apply(states, np.zeros(len(states), bool), k)[0]
+            return self.apply(states, np.zeros(states.shape[:2], bool), k)[0]
         if name == "RUN":
             return self.iperm[self._pidx, states]
         if name == "UNRUN":
@@ -170,7 +171,7 @@ def unique_rows(states: np.ndarray, flags: np.ndarray | None = None):
     B = len(states)
     flat = states.reshape(B, -1).astype(np.uint8)
     if flags is not None:
-        flat = np.concatenate([flat, flags[:, None].astype(np.uint8)], 1)
+        flat = np.concatenate([flat, flags.reshape(B, -1).astype(np.uint8)], 1)
     view = np.ascontiguousarray(flat).view(np.dtype((np.void, flat.shape[1])))
     _, first, inv = np.unique(view, return_index=True, return_inverse=True)
     return first, inv.reshape(-1)

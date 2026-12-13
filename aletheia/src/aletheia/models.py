@@ -358,6 +358,22 @@ def train(model, data, steps=3000, batch=256, lr=2e-3, seed=0, val=None, log_eve
     return hist
 
 
+def lbfgs_polish(model, data, iters=300, chunk=None):
+    """Full-batch L-BFGS refinement (exact maximum likelihood) for small
+    structured models such as AffineTomography."""
+    opt = torch.optim.LBFGS(list(model.parameters()), lr=1.0, max_iter=iters, history_size=50,
+                            line_search_fn="strong_wolfe", tolerance_grad=1e-11, tolerance_change=1e-15)
+
+    def closure():
+        opt.zero_grad()
+        loss = nll(model.logp(data["types"], data["params"], data["lengths"]), data["counts"], data["mask"])
+        loss.backward()
+        return loss
+
+    opt.step(closure)
+    return model
+
+
 def n_params(model) -> int:
     return sum(p.numel() for p in model.parameters()) if isinstance(model, nn.Module) else 0
 
