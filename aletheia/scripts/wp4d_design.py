@@ -20,7 +20,7 @@ import torch
 from torch.func import functional_call, jvp
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from wp4b_blind_anomaly import NonlinearTomography, fit_h0_h2, total_loglik, wald_se  # noqa: E402
+from wp4b_blind_anomaly import NonlinearTomography, fit_h0_h2, lbfgs, total_loglik, wald_se  # noqa: E402
 
 from aletheia import models as Mo  # noqa: E402
 from aletheia.platforms import platform_A  # noqa: E402
@@ -51,6 +51,31 @@ def fisher_scores(h2, types, params, lengths, shots):
     p = p[torch.arange(len(idx)), idx]       # (B, C, O)
     dp = dp[torch.arange(len(idx)), idx]
     return (shots * (dp**2 / p.clamp(min=1e-9)).sum((1, 2))).numpy()
+
+
+def fit_alternating(d, rounds=3):
+    """fit_h0_h2 plus alternating re-polishes: H0 is restarted from H2's
+    nuisance parameters (eps dropped) and H2 from the better H0, so that the
+    likelihood ratio is not inflated by H0 stopping in a worse basin."""
+    h0, h2 = fit_h0_h2(d)
+    P = platform_A()
+    for _ in range(rounds):
+        l0, l2 = total_loglik(h0, d), total_loglik(h2, d)
+        c0 = Mo.AffineTomography(P)
+        c0.load_state_dict({k: v for k, v in h2.state_dict().items() if k != "eps"}, strict=False)
+        lbfgs(c0, d)
+        improved = False
+        if total_loglik(c0, d) > l0 + 1e-6:
+            h0, improved = c0, True
+            c2 = NonlinearTomography(P, h0.state_dict())
+            lbfgs(c2, d)
+            if total_loglik(c2, d) > l2:
+                h2 = c2
+        if not improved:
+            break
+    if total_loglik(h2, d) < total_loglik(h0, d):     # H2 nests H0
+        h2 = NonlinearTomography(P, h0.state_dict())
+    return h0, h2
 
 
 def run_design(P, types, params, lengths, shots, rng):
@@ -99,10 +124,28 @@ def main():
             ix = torch.as_tensor(ix.copy())
             d = run_design(P, ty[ix], pa[ix], le[ix], shots, rng)
             a0, a2 = fit_h0_h2(d)
+            lr_single = 2 * (total_loglik(a2, d) - total_loglik(a0, d))
+            a0, a2 = fit_alternating(d)
             lr = 2 * (total_loglik(a2, d) - total_loglik(a0, d))
             se = wald_se(a2, d)
-            rows.append({"eps_true": eps, "design": name, "eps_hat": float(a2.eps), "se": se, "LR": lr})
+            rows.append({"eps_true": eps, "design": name, "eps_hat": float(a2.eps), "se": se, "LR": lr,
+                         "LR_single_pass_fit": lr_single})
             print(rows[-1], flush=True)
+    # 4. null calibration: fresh eps = 0 data sets on each design
+    calib = []
+    for rep in range(6):
+        for name, ix in (("random", rnd), ("designed", top)):
+            ix = torch.as_tensor(ix.copy())
+            d = run_design(P0, ty[ix], pa[ix], le[ix], shots, rng)
+            a0, a2 = fit_alternating(d)
+            calib.append({"rep": rep, "design": name, "eps_hat": float(a2.eps),
+                          "LR": 2 * (total_loglik(a2, d) - total_loglik(a0, d))})
+            print("null", calib[-1], flush=True)
+    res["null_calibration"] = calib
+    for name in ("random", "designed"):
+        lrs = np.array([c["LR"] for c in calib if c["design"] == name])
+        res[f"null_LR_mean_{name}"] = float(lrs.mean())      # chi2_1 => 1
+        res[f"null_frac_LR_gt_3.84_{name}"] = float((lrs > 3.84).mean())
     res["runs"] = rows
     se_r = np.mean([r["se"] for r in rows if r["design"] == "random"])
     se_d = np.mean([r["se"] for r in rows if r["design"] == "designed"])
