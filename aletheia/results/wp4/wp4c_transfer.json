@@ -59,6 +59,36 @@
     "test_id": 0.07556363373230346,
     "test_long": 0.2203960947752317
    }
+  },
+  "1000": {
+   "transfer_from_A_seed0": {
+    "test_id": 0.007531376736754192,
+    "test_long": 0.028273000433008844,
+    "trainable_params": 6838
+   },
+   "scratch_seed0": {
+    "test_id": 0.005030992524264644,
+    "test_long": 0.038791225440004684,
+    "trainable_params": 108742
+   },
+   "transfer_from_A_seed1": {
+    "test_id": 0.0129071216737916,
+    "test_long": 0.04255916907634272,
+    "trainable_params": 6838
+   },
+   "scratch_seed1": {
+    "test_id": 0.006597490835453801,
+    "test_long": 0.050878002712283044,
+    "trainable_params": 108742
+   },
+   "tomography": {
+    "test_id": 3.0435722548682875e-05,
+    "test_long": 9.793909324895544e-05
+   },
+   "random_frozen_core": {
+    "test_id": 0.07214212915816143,
+    "test_long": 0.22265680251928888
+   }
   }
  }
 }
