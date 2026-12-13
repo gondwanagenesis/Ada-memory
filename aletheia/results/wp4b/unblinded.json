@@ -1,0 +1,115 @@
+{
+ "key_hash_matches_commitment": true,
+ "rows": [
+  {
+   "dataset": "D3",
+   "eps_true": 0.0,
+   "eps_combined": -0.003502328738195045,
+   "ci95": [
+    -0.010993691931749388,
+    0.003989034455359298
+   ],
+   "covered": true,
+   "call_parametric": false,
+   "call_agnostic": false,
+   "truth_anomalous": false
+  },
+  {
+   "dataset": "D6",
+   "eps_true": 0.0,
+   "eps_combined": -0.0007018212764801105,
+   "ci95": [
+    -0.008368904016319442,
+    0.00696526146335922
+   ],
+   "covered": true,
+   "call_parametric": false,
+   "call_agnostic": false,
+   "truth_anomalous": false
+  },
+  {
+   "dataset": "D7",
+   "eps_true": 0.0,
+   "eps_combined": -0.0030547110336574847,
+   "ci95": [
+    -0.010846665965198609,
+    0.004737243897883639
+   ],
+   "covered": true,
+   "call_parametric": false,
+   "call_agnostic": false,
+   "truth_anomalous": false
+  },
+  {
+   "dataset": "D1",
+   "eps_true": -0.0030782816226970757,
+   "eps_combined": -0.0023022396333473054,
+   "ci95": [
+    -0.009612270548660165,
+    0.0050077912819655535
+   ],
+   "covered": true,
+   "call_parametric": false,
+   "call_agnostic": false,
+   "truth_anomalous": true
+  },
+  {
+   "dataset": "D2",
+   "eps_true": -0.004261043790677719,
+   "eps_combined": -0.0017426544556565819,
+   "ci95": [
+    -0.009530792064083318,
+    0.006045483152770155
+   ],
+   "covered": true,
+   "call_parametric": false,
+   "call_agnostic": false,
+   "truth_anomalous": true
+  },
+  {
+   "dataset": "D5",
+   "eps_true": 0.006072944136830802,
+   "eps_combined": 0.0057321393314822885,
+   "ci95": [
+    -0.0014193016479019764,
+    0.012883580310866553
+   ],
+   "covered": true,
+   "call_parametric": false,
+   "call_agnostic": false,
+   "truth_anomalous": true
+  },
+  {
+   "dataset": "D4",
+   "eps_true": -0.009699407459234498,
+   "eps_combined": -0.0038286363776037845,
+   "ci95": [
+    -0.011653821879745084,
+    0.003996549124537514
+   ],
+   "covered": true,
+   "call_parametric": false,
+   "call_agnostic": false,
+   "truth_anomalous": true
+  },
+  {
+   "dataset": "D8",
+   "eps_true": 0.07980046265801477,
+   "eps_combined": 0.07230541706605514,
+   "ci95": [
+    0.06374343455513405,
+    0.08086739957697624
+   ],
+   "covered": true,
+   "call_parametric": true,
+   "call_agnostic": false,
+   "truth_anomalous": true
+  }
+ ],
+ "false_positives_parametric": 0,
+ "false_positives_agnostic": 0,
+ "detected_parametric": 1,
+ "detected_agnostic": 0,
+ "n_anomalous": 5,
+ "ci_coverage": 1.0
+}
