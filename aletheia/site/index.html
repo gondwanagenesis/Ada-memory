@@ -238,7 +238,7 @@ footer{background:var(--hero);color:#d5e8ec}
 <h3>Blinded injection of a state-dependent term</h3>
 <p>Injected term: a z-precession during idle, φ = ε·τ·⟨Z⟩. The key was sealed with a SHA-256 commitment before analysis, and the hash matched at unblinding. Detection required a likelihood-ratio test on both discovery and replication halves, Bonferroni-corrected.</p>
 <table class="stack"><thead><tr><th>Data set</th><th class="n">True ε</th><th class="n">Estimate [95 % CI]</th><th>Call</th></tr></thead><tbody id="blind"></tbody></table>
-<p class="note">CIs covered the truth 8/8 times. A model-agnostic test on the learned model's likelihood detected nothing. All five non-zero estimates are shrunk toward 0 (chance about 1/32), a possible attenuation bias.</p>
+<p class="note">CIs covered the truth 8/8 times. A model-agnostic test on the learned model's likelihood detected nothing. All five non-zero estimates are shrunk toward 0 (chance about 1/32): an unresolved estimator bias, see below.</p>
 </div>
 <div>
 <h3>Transfer of the learned core to a second platform</h3>
@@ -252,7 +252,7 @@ footer{background:var(--hero);color:#d5e8ec}
 <p class="note">Gauge-fixed likelihood-ratio statistic (LR) for each true ε, on a log(1 + LR) scale; 3.84 is the 5 % threshold, drawn dashed. The designed experiment detects ε = 0.01 and 0.03; the random one detects neither.</p>
 <h3>A flaw this exposed in the H₂ test</h3>
 <p>The tomography model can be re-expressed in other coordinate frames (a 12-dimensional gauge freedom). The nonlinear term is written in the model's own frame, so an unrestricted fit can exploit the frame choice. On fresh ε = 0 data, the unrestricted test crossed the 5 % line in <b>67 %</b> of random-design replicates. Restricting the fit to the 63 identified directions brought that to <b>0 %</b> (mean LR 0.73). WP4b's strict pre-registered rule, p &lt; 10⁻³ in both halves, kept it free of false positives. A labelled post-hoc re-analysis is below.</p>
-<div id="posthoc"></div>
+<p><b>Post hoc, not pre-registered:</b> I re-ran WP4b with the gauge-fixed fit and the same decision rule. The decisions are unchanged: no false positives, 1 of 5 detected. On WP4b's full-prefix data the estimates barely move. Shrinkage toward zero persists (5 of 5), and the strongest case, D8, gives 0.068 [0.060, 0.076] against a true 0.080, so its interval now misses. A SPAM-frame explanation was checked and ruled out. The bias is unresolved, and a parametric bootstrap should come before any sensitivity claim.</p>
 </div>
 </div>
 </div></section>
