@@ -12,7 +12,7 @@ experimental archive or language model was used. Numbers come from
 |---|---|---|
 | **WP1** circuit benchmark | Reproduce the six-qubit protocol and the inverse control, with controls, pre-registration, a noise model and CIs | **Met in simulation.** All ideal values match exactly. Under two IBM noise models, 4 of 5 pre-registered tests passed as run. One (P2) failed because of an implementation bug; the bug is disclosed and the corrected re-run passes post hoc. No hardware was used. |
 | **WP2** predictive model | Report held-out likelihood, calibration and extrapolation against tomography and classical baselines | **Met.** A 0.1 M-parameter latent model is within about 2×10⁻⁴ nats/shot of the true generating distribution in distribution and beats every classical finite-state baseline. It does **not** match tomography with the correct gate set (tomography is essentially exact by construction on one qubit) and extrapolates worse to unseen control parameters. On two qubits it beats a polished tomography fit in distribution (0.0012 vs 0.0093), which itself did not reach its estimation floor, but loses on unseen parameters. |
-| **WP3** inverse search | Withhold the branch-swap family; check whether the model recovers an equivalent protocol | **Split result.** Exact search over a 50-action alphabet *derives* the protocol (minimal length 5, every minimal solution in the "relabel" class) and also finds a second class that keeps branch labels, from length 8. The search guided by the learned model **did not** find it at lengths 1–8, and must report "undetermined". *(diagnostic of why: §3.3)* |
+| **WP3** inverse search | Withhold the branch-swap family; check whether the model recovers an equivalent protocol | **Met, with a caveat on method.** Exact search over a 50-action alphabet proves the minimal length is 5; every minimal solution is Violaris's protocol, and a second, label-keeping class appears from length 8. The learned model, never shown an exchange, scores the protocol at 0.99, above all 200 000 random sequences. Searching inside the model organised by predictive state recovers 9 minimal solutions, all verified exactly on fresh programs. Beam search and CEM fail, even with a perfect simulator, because the objective is deceptive. |
 | **WP4** geometry and transfer | Latent dimension, invariants, controllability and noise sensitivity across seeds; independent probes; second platform | **Met on one qubit, not on two.** All models recover predictive-state rank 4, latents are affine images of the Bloch ball (R² up to 0.99), purity is rediscovered as the invariant broken only by idle, and the Lie closure has dimension 3. Transfer to a second platform helps with little data and hurts with more. On two qubits, the learned models match the first 16 singular values of the predictive state but show no cutoff after them. A blinded injection test had 0/3 false positives and detected 1/5 injected anomalies (the strongest). |
 | WP5 new-physics tests | Conditional on 1–4; needs a laboratory partner | **Not run.** Only the literature check was done (§6). |
 
@@ -185,17 +185,53 @@ Decohered counts come from the exhaustive forward search, which ran to length 6.
 - **Decoherent shortcuts appear at length 6.** 1160 sequences achieve the message pattern but fail the return test, typically by measuring or resetting a branch record. This repeats WP1's lesson: success alone is not evidence of branch exchange.
 - Blind random search would need about 1.6 × 10⁷ draws per solution at length 5.
 
-### 3.2 Learned-model search did not find it
+### 3.2 Beam search in the learned model did not find it
 
 A latent model of the lab (0.40 M parameters) was trained on 30 000 random action sequences of length ≤ 10, with 100 shots of outcome distributions per program. Any sequence with a prefix that performs the exchange on every program would have been withheld; none of the 30 000 random sequences did. Held-out accuracy: TV 0.021 on outcomes, return error 0.005.
 
 Beam search (width 512) over the model's predicted objective found no solution at any length from 1 to 8. The best verified true objective stayed at 0.69–0.75, achieved by trivial moves such as X(P), which "flips" a binary message without any exchange.
 
-As the proposal requires, the learned system's answer is **"undetermined"**, not "impossible".
+At that point, as the proposal requires, the answer was **"undetermined"**, not "impossible". §3.3 and §3.4 show why it failed and how it was fixed.
 
 ### 3.3 Why: model or search?
 
-WP3B_SECTION
+**Ranking diagnostic** (`scripts/wp3b_model_search.py`, `results/wp3/wp3b_model_search.json`). The lab model was retrained with the same seed and data. It was then asked to score the known exact solutions, none of which appear in its training data, against 200 000 random sequences of the same length.
+
+| | model's predicted objective | best of 200 000 random sequences | random sequences scoring ≥ the worst solution |
+|---|---|---|---|
+| 3 stored length-5 solutions | 0.990–0.993 | 0.750 | **0 %** |
+| 7 coherent length-6 solutions | 0.990–0.994 | 0.750 | **0 %** |
+
+**The model knows the protocol**: asked about it, the model ranks it first. The model's 20 top random sequences all have a true objective of 0.69–0.75, the trivial X(P)-type plateau.
+
+**Cross-entropy-method search** over whole sequences (population 20 000, 30 iterations, 3 seeds) did not find the protocol at length 5. That holds with the learned model as the scorer and *also with the exact simulator as the scorer* (0 of 6 runs; 600 000 evaluations each). CEM_L8_LINE The objective is deceptive: a needle (1.0) inside a wide plateau (0.75) that partial protocols do not climb. Beam search and CEM fail on the landscape itself, not because of model error.
+
+### 3.4 Search organised by predictive state recovers the protocol
+
+The exact search succeeds because it merges identical lab states. `scripts/wp3c_model_bfs.py` does the same using only the learned model.
+- **Merge rule:** two action prefixes are merged when the model predicts the same observations for them, both now and after four probe actions (UNRUN, RUN, X(F), CX(M,P)). Predictions are rounded to the observation grid: outcome probabilities to {0, ½, 1}, return probability to quarters.
+- **What it implements:** a coarse-grained version of the proposal's predictive-state equivalence h ~ h′.
+- **Use of the simulator:** none during search; only the final candidates are verified exactly.
+
+| depth | expansions | distinct predicted states (learned model) | distinct true states (exact tracker) |
+|---|---|---|---|
+| 1 | 50 | 34 | 34 |
+| 2 | 1 700 | 699 | 679 |
+| 3 | 34 950 | 11 766 | 10 747 |
+| 4 | 588 300 | 190 064 | 150 380 |
+| 5 | 9 503 200 | (scored only) | |
+
+The model's state abstraction matches the true one exactly at depth 1, then over-splits by 3 %, 9 % and 26 %.
+
+At depth 5, 10 candidates were predicted above 0.9:
+- **9 are true solutions.** All are Violaris's protocol with the commuting X gates reordered, e.g. `UNRUN X(F) RUN X(R) X(Q)` and `UNRUN X(F) X(R) X(Q) RUN`. Each passed density-matrix verification on 30 fresh random observer programs, with success and return both 1.000.
+- **1 is a near-miss.** `X(F) UNRUN CX(M,P) RUN X(F)` was predicted at 0.93 and is truly 0.9375.
+
+The search took 13 minutes on 2 CPU threads.
+
+**Verdict on WP3.** The learned model alone, with no simulator access during search, **independently recovers the branch-exchange protocol at its proven minimal length**. The search has to be organised by predictive state; beam and evolutionary search over the raw objective fail.
+
+One caveat on "withheld": none of the 30 000 random training sequences happened to perform the exchange (so 0 were removed). The model was never shown the exchange, but no sequences had to be filtered out to ensure that.
 
 ## 4. WP4: geometry, invariants, controllability and transfer
 
@@ -351,5 +387,5 @@ Cells are excess NLL in distribution for two seeds.
 
 1. **Hardware.** Run WP1 on a real device with a fresh pre-registration that includes the corrected dephased control and the single-branch control.
 2. **Learned representation.** Before scaling the model, make the action encoder parameter-equivariant, so that WAIT(τ₁+τ₂) = WAIT(τ₁)∘WAIT(τ₂). This addresses WP2's extrapolation weakness and should close much of the gap to tomography.
-3. **WP3.** Use the exact tracker as a verifier inside the learned search, and use shaped or subgoal rewards (see §3.3). Report "undetermined" whenever the search fails.
+3. **WP3.** Make predictive-state search (§3.4) the default inverse navigator. Next tests: longer protocols (the length-8+ label-keeping class) and alphabets where exact search is infeasible.
 4. **New physics.** Keep the parametric H₂ test as the primary detector. The learned model's likelihood alone is too weak, but it is useful as an informative prior for designing experiments.

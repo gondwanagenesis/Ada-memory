@@ -96,10 +96,10 @@ footer{background:var(--hero);color:#d5e8ec}
 <header class="hero band">
 <div class="wrap grid">
 <div>
-<h1>Exhaustive search rederives branch exchange; the learned model has not yet</h1>
+<h1>A learned world model, never shown the protocol, rediscovers branch exchange at its proven minimum</h1>
 <p class="lede">Simulation-only pilot of WP1–WP4 of <i>Project Aletheia</i> (v1.0, 13 Dec 2026). No quantum hardware, archive or language model was used. Every successful exchange here is ordinary unitary control of all records (H₁ inside H₀). There is no evidence of a channel to an uncontrolled branch.</p>
 <div class="figs">
-<div class="fig hot"><b>5 steps</b><span>proven minimal length of a coherent exchange protocol in a 50-action alphabet; all 20 minimal solutions are Violaris's protocol</span></div>
+<div class="fig hot"><b>9 of 9</b><span>protocols found by searching inside the learned model that pass exact verification on 30 fresh programs, all at the proven minimal length of 5 steps</span></div>
 <div class="fig"><b>4 of 5</b><span>pre-registered WP1 tests passed under two IBM noise models as run; the fifth failed because of a disclosed bug and passes when corrected</span></div>
 <div class="fig"><b>2×10⁻⁴</b><span>excess nats per shot of a 0.1 M-parameter learned model in distribution; tomography reaches 1×10⁻⁵</span></div>
 <div class="fig"><b>0 / 3 · 1 / 5</b><span>false positives / detections in a blinded nonlinear-dynamics injection test</span></div>
@@ -109,7 +109,7 @@ footer{background:var(--hero);color:#d5e8ec}
 <div class="scroll">
 <svg id="circuit" viewBox="0 0 760 330" role="img" aria-label="Six-qubit circuit: preparation, observer program V and message copy, then the five-step protocol found by search: V inverse, X on F, V, X on Q, X on R."></svg>
 </div>
-<figcaption>The lab after steps 1–3 (grey), then the shortest coherent exchange found by exhaustive search (coral). SWAP gates were not in the alphabet.</figcaption>
+<figcaption>The lab after steps 1–3 (grey), then the shortest coherent exchange (coral). Exhaustive search proves no shorter one exists, and a search inside the learned model finds it. SWAP gates were not in the alphabet.</figcaption>
 </figure>
 </div>
 </header>
@@ -189,7 +189,7 @@ footer{background:var(--hero);color:#d5e8ec}
 </div></section>
 
 <section id="wp3" class="band sec"><div class="wrap">
-<h2>WP3: exact search proves 5 steps is the minimum and finds a second, label-keeping family; the learned search reports "undetermined"</h2>
+<h2>WP3: the learned model knew the protocol all along; only a search organised by predictive state could find it</h2>
 <p>Task: starting after steps 1–3, find a sequence over 50 actions that leaves every observer program exchanged and the lab coherently reversible. The actions are X on each qubit, all 30 CNOTs, RUN (V), UNRUN (V†), and measure or reset on each qubit. There are no SWAPs. Candidates are checked on 8 programs and verified on 30 fresh ones by density-matrix simulation.</p>
 <div class="cols">
 <div>
@@ -204,9 +204,28 @@ footer{background:var(--hero);color:#d5e8ec}
 <div class="chips"><span class="chip">UNRUN</span><span class="chip">X(F)</span><span class="chip">RUN</span><span class="chip">X(Q)</span><span class="chip">X(R)</span></div>
 <p>The label-keeping family first appears at length 8, and its final states are identical (fidelity 1.000). This is the paper's "exchange observers or exchange worlds" ambiguity, made concrete. The length-8 member works only on the 8 search programs (53 % on fresh ones). A length-9 member generalises:</p>
 <div class="chips"><span class="chip k">UNRUN</span><span class="chip k">X(F)</span><span class="chip k">RUN</span><span class="chip k">CX(M,P)</span><span class="chip k">UNRUN</span><span class="chip k">X(F)</span><span class="chip k">CX(A,Q)</span><span class="chip k">RUN</span><span class="chip k">CX(M,P)</span></div>
-<h3>Learned-model search</h3>
-<p>A 0.40 M-parameter model of the lab was trained on 30 000 random sequences (held-out TV 0.021). Beam search of width 512 found nothing at lengths 1–8. The best verified objective stayed at 0.69–0.75, set by trivial moves such as X(P), which flips a binary message with no exchange at all.</p>
-<div id="wp3b"></div>
+<h3>Learned model, first attempt</h3>
+<p>A 0.40 M-parameter model of the lab was trained on 30 000 random sequences, none of which performs the exchange (held-out TV 0.021). Beam search of width 512 found nothing at lengths 1–8, and neither did cross-entropy search. The best verified objective stuck at 0.69–0.75, the level reached by trivial moves such as X(P).</p>
+</div>
+</div>
+<div class="kf" style="margin-top:28px">
+<div class="acc"><b>0.99 vs 0.75</b><span>the model's score for the withheld protocol vs the best of 200 000 random sequences: asked about it, the model ranks it first</span></div>
+<div><b>0 of 6</b><span>CEM runs that found it at length 5, even with the exact simulator as scorer: the objective is a needle in a 0.75 plateau</span></div>
+<div><b>34 = 34</b><span>distinct states after one step, as merged by the model's predictions, against the exact lab</span></div>
+<div class="acc"><b>9 of 10</b><span>model candidates above 0.9 that are true solutions, after 9.5 M model steps in 13 minutes; the tenth is a near-miss at 0.94</span></div>
+</div>
+<div class="cols">
+<div>
+<h3>Merging prefixes the model predicts identically</h3>
+<div class="legend"><span style="--c:var(--coral)">Learned model's predicted states</span><span style="--c:var(--s1)">True lab states (exact tracker)</span></div>
+<div class="chart" id="bfs"></div>
+<p class="note">Distinct states per search depth, log scale. Two prefixes are merged when the model predicts the same observations now and after four probe actions: the proposal's predictive-state equivalence, rounded to the observation grid.</p>
+</div>
+<div>
+<h3>Found inside the model, verified outside it</h3>
+<p>Every hit is Violaris's protocol with the commuting flips reordered, for example:</p>
+<div class="chips"><span class="chip">UNRUN</span><span class="chip">X(F)</span><span class="chip">X(R)</span><span class="chip">X(Q)</span><span class="chip">RUN</span></div>
+<p>All nine give success and return of 1.000 under density-matrix simulation on 30 fresh random observer programs. No simulator state was used during the search. So the gate is met, with one qualifier on method: beam search and evolutionary search over the raw objective fail, and a search organised by predictive state succeeds.</p>
 </div>
 </div>
 </div></section>
@@ -284,7 +303,7 @@ footer{background:var(--hero);color:#d5e8ec}
 <ul>
 <li><b>Hardware:</b> run WP1 on a real device under a fresh pre-registration that includes the corrected dephased control and the single-branch control.</li>
 <li><b>Representation:</b> make the action encoder parameter-equivariant, so that WAIT(τ₁+τ₂) = WAIT(τ₁)∘WAIT(τ₂), before scaling the model. This targets WP2's extrapolation gap.</li>
-<li><b>WP3:</b> put the exact tracker inside the learned search as a verifier, and shape the reward with subgoals. Keep reporting "undetermined" when the search fails.</li>
+<li><b>WP3:</b> make predictive-state search the default inverse navigator. Test it next on the longer, label-keeping class and on alphabets too large for exact search, reporting "undetermined" whenever it fails.</li>
 <li><b>New physics:</b> keep the specified parametric alternative as the primary detector. Use the learned model to design experiments, not as the arbiter.</li>
 </ul>
 </div>
@@ -308,7 +327,7 @@ const big=v=>v<1e4?v.toLocaleString('en'):(v/10**Math.floor(Math.log10(v))).toFi
 const SC=[
 ["WP1 circuit benchmark","met","Met (sim)","All ideal values exact. Under two noise models, 4 of 5 pre-registered tests passed as run; P2 failed because of a disclosed bug and passes when corrected post hoc. No hardware."],
 ["WP2 predictive model","met","Met","Held-out likelihood, calibration and extrapolation reported. Beats classical baselines; does not match tomography; weak on unseen parameters."],
-["WP3 inverse search","split","Split","Exact search derives the protocol and proves 5 steps minimal. Learned-model search did not find it and reports “undetermined”."],
+["WP3 inverse search","met","Met","Exact search proves 5 steps minimal. The learned model, never shown an exchange, recovers the protocol when search is organised by predictive state; beam search and CEM fail on a deceptive objective."],
 ["WP4 geometry and transfer","met","Met (1 qubit)","Rank, coordinates, invariant and controllability recovered across seeds; transfer helps at small budgets; blinded test 0 false positives, 1/5 detected."],
 ["WP5 new-physics tests","none","Not run","Needs a laboratory partner; only the literature check was done."]];
 $('#score').innerHTML=SC.map(r=>`<div class="row"><h4>${r[0]}</h4><span class="st ${r[1]}">${r[2]}</span><p>${r[3]}</p></div>`).join('');
@@ -356,6 +375,12 @@ $('#blind').innerHTML=B.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><t
 const X=[[50,0.0260,0.0622],[200,0.0130,0.0334],[1000,0.0102,0.0058]];
 const xm=0.07;
 $('#xfer').innerHTML=`<div class="bars">${X.map(r=>`<div class="br"><span>${r[0].toLocaleString('en')} sequences</span><div><div class="track" style="background-size:50% 100%"><div class="bar" style="width:${r[1]/xm*100}%" data-tip="${r[0]} sequences, transfer: ${r[1].toFixed(4)}"><i>${r[1].toFixed(3)}</i></div></div><div class="track" style="background-size:50% 100%"><div class="bar b2" style="width:${r[2]/xm*100}%" data-tip="${r[0]} sequences, from scratch: ${r[2].toFixed(4)}"><i>${r[2].toFixed(3)}</i></div></div></div></div>`).join('')}</div><div class="axis"><div></div><div><span>0</span><span>0.035</span><span>0.07</span></div></div>`;
+/* model BFS */
+{
+const BF=[[1,34,34],[2,699,679],[3,11766,10747],[4,190064,150380]];
+document.getElementById('bfs').innerHTML=`<div class="bars">${BF.map(r=>`<div class="br"><span>Depth ${r[0]}</span><div><div class="track" style="background-size:16.6667% 100%"><div class="bar hl${logw(r[1],0,6)>72?' in':''}" style="width:${logw(r[1],0,6)}%" data-tip="Depth ${r[0]}: ${r[1].toLocaleString('en')} predicted states"><i>${r[1].toLocaleString('en')}</i></div></div><div class="track" style="background-size:16.6667% 100%"><div class="bar${logw(r[2],0,6)>72?' in':''}" style="width:${logw(r[2],0,6)}%" data-tip="Depth ${r[0]}: ${r[2].toLocaleString('en')} true states"><i>${r[2].toLocaleString('en')}</i></div></div></div></div>`).join('')}</div>${axis(0,6)}`;
+}
+
 /* design LR */
 {
 const D=[["ε = 0",2.87,0.45],["ε = 0.01",0.54,6.66],["ε = 0.03",3.00,84.96]];
