@@ -1,0 +1,38 @@
+{
+ "probes": [
+  "UNRUN",
+  "RUN",
+  "X(F)",
+  "CX(M,P)"
+ ],
+ "layers": [
+  {
+   "depth": 1,
+   "expansions": 50,
+   "candidates_pred_gt_0.9": 0,
+   "verified_true_solutions": 0,
+   "false_positives_among_verified": 0,
+   "top": [],
+   "distinct_predictive_states": 34
+  },
+  {
+   "depth": 2,
+   "expansions": 1700,
+   "candidates_pred_gt_0.9": 0,
+   "verified_true_solutions": 0,
+   "false_positives_among_verified": 0,
+   "top": [],
+   "distinct_predictive_states": 699
+  },
+  {
+   "depth": 3,
+   "expansions": 34950,
+   "candidates_pred_gt_0.9": 0,
+   "verified_true_solutions": 0,
+   "false_positives_among_verified": 0,
+   "top": []
+  }
+ ],
+ "found": [],
+ "runtime_s": 4.272205114364624
+}
