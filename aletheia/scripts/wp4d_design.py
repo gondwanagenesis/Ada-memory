@@ -78,6 +78,61 @@ def fit_alternating(d, rounds=3):
     return h0, h2
 
 
+def fit_h2_gauge_fixed(h0, d):
+    """H2 fitted only along directions that the data constrain under H0.
+
+    The tomography model has exact gauge freedoms (H0's likelihood is flat
+    along them), but the nonlinear term is written in the model's own frame,
+    so an unrestricted H2 fit can move along gauge directions and gain
+    likelihood that has nothing to do with eps.  Here the H0 parameters may
+    move only in the span of the Hessian's well-determined eigenvectors at the
+    H0 optimum, which pins the frame to H0's.  Returns (eps_hat, se, loglik)."""
+    from torch.func import functional_call, hessian
+    names = [n for n, _ in h0.named_parameters()]
+    base = {n: p.detach() for n, p in h0.named_parameters()}
+    sizes = [base[n].numel() for n in names]
+    vec0 = torch.cat([base[n].reshape(-1) for n in names])
+
+    def unflat(vec):
+        out, i = {}, 0
+        for n, k in zip(names, sizes):
+            out[n] = vec[i:i + k].reshape(base[n].shape)
+            i += k
+        return out
+
+    args = (d["types"], d["params"], d["lengths"])
+    m = d["mask"][..., None, None].to(vec0.dtype)
+
+    def nll0(vec):
+        return -(d["counts"] * functional_call(h0, unflat(vec), args) * m).sum()
+
+    H = hessian(nll0)(vec0)
+    ev, U = torch.linalg.eigh(0.5 * (H + H.T))
+    N = U[:, ev > 1e-7 * ev.abs().max()]
+    h2 = NonlinearTomography(platform_A(), h0.state_dict())
+
+    def nll2(theta):
+        prm = unflat(vec0 + N @ theta[:-1])
+        prm["eps"] = theta[-1]
+        return -(d["counts"] * functional_call(h2, prm, args) * m).sum()
+
+    theta = torch.zeros(N.shape[1] + 1, requires_grad=True)
+    opt = torch.optim.LBFGS([theta], lr=1.0, max_iter=400, history_size=50, line_search_fn="strong_wolfe",
+                            tolerance_grad=1e-11, tolerance_change=1e-15)
+
+    def closure():
+        opt.zero_grad()
+        loss = nll2(theta) / (d["counts"] * m).sum()
+        loss.backward()
+        return loss
+
+    opt.step(closure)
+    th = theta.detach()
+    Hh = hessian(nll2)(th)
+    cov = torch.linalg.pinv(0.5 * (Hh + Hh.T))
+    return float(th[-1]), float(torch.sqrt(cov[-1, -1].clamp(min=0))), float(-nll2(th)), int(N.shape[1])
+
+
 def run_design(P, types, params, lengths, shots, rng):
     states = P.simulate(types, params, lengths)
     probs = P.probs(states)
@@ -124,12 +179,13 @@ def main():
             ix = torch.as_tensor(ix.copy())
             d = run_design(P, ty[ix], pa[ix], le[ix], shots, rng)
             a0, a2 = fit_h0_h2(d)
-            lr_single = 2 * (total_loglik(a2, d) - total_loglik(a0, d))
-            a0, a2 = fit_alternating(d)
-            lr = 2 * (total_loglik(a2, d) - total_loglik(a0, d))
+            l0 = total_loglik(a0, d)
+            lr = 2 * (total_loglik(a2, d) - l0)
             se = wald_se(a2, d)
+            e_gf, se_gf, l2_gf, k = fit_h2_gauge_fixed(a0, d)
             rows.append({"eps_true": eps, "design": name, "eps_hat": float(a2.eps), "se": se, "LR": lr,
-                         "LR_single_pass_fit": lr_single})
+                         "eps_hat_gauge_fixed": e_gf, "se_gauge_fixed": se_gf, "LR_gauge_fixed": 2 * (l2_gf - l0),
+                         "n_identified_directions": k})
             print(rows[-1], flush=True)
     # 4. null calibration: fresh eps = 0 data sets on each design
     calib = []
@@ -137,18 +193,24 @@ def main():
         for name, ix in (("random", rnd), ("designed", top)):
             ix = torch.as_tensor(ix.copy())
             d = run_design(P0, ty[ix], pa[ix], le[ix], shots, rng)
-            a0, a2 = fit_alternating(d)
-            calib.append({"rep": rep, "design": name, "eps_hat": float(a2.eps),
-                          "LR": 2 * (total_loglik(a2, d) - total_loglik(a0, d))})
+            a0, a2 = fit_h0_h2(d)
+            l0 = total_loglik(a0, d)
+            e_gf, se_gf, l2_gf, k = fit_h2_gauge_fixed(a0, d)
+            calib.append({"rep": rep, "design": name, "eps_hat": float(a2.eps), "LR": 2 * (total_loglik(a2, d) - l0),
+                          "eps_hat_gauge_fixed": e_gf, "se_gauge_fixed": se_gf, "LR_gauge_fixed": 2 * (l2_gf - l0)})
             print("null", calib[-1], flush=True)
     res["null_calibration"] = calib
     for name in ("random", "designed"):
-        lrs = np.array([c["LR"] for c in calib if c["design"] == name])
-        res[f"null_LR_mean_{name}"] = float(lrs.mean())      # chi2_1 => 1
-        res[f"null_frac_LR_gt_3.84_{name}"] = float((lrs > 3.84).mean())
+        for key in ("LR", "LR_gauge_fixed"):
+            lrs = np.array([c[key] for c in calib if c["design"] == name])
+            res[f"null_{key}_mean_{name}"] = float(lrs.mean())          # chi2_1 => 1
+            res[f"null_{key}_frac_gt_3.84_{name}"] = float((lrs > 3.84).mean())
+    res["note_alternating_refits"] = ("An earlier run re-polished H0 from H2's nuisance parameters (3 alternations); "
+                                      "the LR did not change (8.83 and 5.64 for the first two null fits), so H0 "
+                                      "non-convergence is not the cause of large null LRs.")
     res["runs"] = rows
-    se_r = np.mean([r["se"] for r in rows if r["design"] == "random"])
-    se_d = np.mean([r["se"] for r in rows if r["design"] == "designed"])
+    se_r = np.mean([r["se_gauge_fixed"] for r in rows if r["design"] == "random"])
+    se_d = np.mean([r["se_gauge_fixed"] for r in rows if r["design"] == "designed"])
     res["se_ratio_random_over_designed"] = float(se_r / se_d)
     res["equivalent_shot_multiplier"] = float((se_r / se_d) ** 2)
     (out / "wp4d_design.json").write_text(json.dumps(res, indent=1))

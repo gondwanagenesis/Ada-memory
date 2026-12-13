@@ -26,6 +26,11 @@ scripts/
   wp4_geometry.py         WP4  predictive-state rank, latent geometry, invariants, controllability
   wp4b_blind_anomaly.py   WP4b blinded injection of a state-dependent (nonlinear) term
   wp4c_transfer.py        WP4c transfer of learned geometry to a second platform
+  wp3b_model_search.py    WP3b why the learned search failed: ranking diagnostic + CEM search
+  wp4d_design.py          WP4d Fisher-information experiment design, null calibration, gauge-fixed H2
+  wp4b_posthoc_gauge.py   WP4b post-hoc (not pre-registered) re-analysis with the gauge-fixed H2
+  make_figures.py         summary figures in results/figures/
+site/index.html           the published results page (self-contained HTML)
 prereg/                   pre-registrations, committed before the corresponding runs
 results/                  JSON results and figures (model weights and datasets are git-ignored)
 tests/                    consistency tests (simulator vs Qiskit, tracker vs density matrix, ...)
@@ -42,11 +47,15 @@ python scripts/wp1_benchmark.py --correct-p2    # post-hoc correction, see resul
 for P in A B C; do python scripts/wp2_world_model.py --platform $P; done
 for P in A B C; do python scripts/wp2_world_model.py --platform $P --polish-tomography; done
 python scripts/wp3_inverse_search.py
+python scripts/wp3b_model_search.py             # needs results/wp3/wp3_results.json
 for P in A B C; do python scripts/wp4_geometry.py --platform $P; done
 python scripts/wp4c_transfer.py
 python scripts/wp4b_blind_anomaly.py --generate   # new hidden key (OS entropy)
 python scripts/wp4b_blind_anomaly.py --analyse
 python scripts/wp4b_blind_anomaly.py --unblind
+python scripts/wp4d_design.py
+python scripts/wp4b_posthoc_gauge.py              # post hoc, after unblinding
+python scripts/make_figures.py
 PYTHONPATH=src:scripts python -m pytest -q tests
 ```
 
