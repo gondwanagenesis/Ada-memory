@@ -79,3 +79,22 @@ $48/h is slightly below the national and Atlanta medians for project management 
 | Amateur radio license | **None yet.** Exams planned January 2027. Record the class and call sign only after the FCC grant appears in the Universal Licensing System. |
 | Operating experience | Do not claim any. Frame Austin as program and research lead; the Station Adviser supplies operating depth. |
 | Prior grants or project leadership | Unknown; request in the RFI (B6). |
+
+## 7. Is paying the coordinator normal at ARDC? (evidence, checked 2026-12-20)
+
+- **No published wage rates exist to compare against.** ARDC's 439 public award pages show amounts but not budgets. The six example proposals and budgets ARDC publishes (Utah State, Cal Poly, Voice of Idaho, ARISS, Oregon HamWAN, University of Arizona) show no hourly rates. Four of those budgets are equipment-only.
+- **Personnel is explicitly allowed.** ARDC's instructions list "Personnel… salaries and benefits… include an estimate of how much time", and say to "hire professionals if you don't have adequate experience on your volunteer team" and not to charge 100% of salaries for people with other work.
+- **Who ARDC has paid** (10 of 53 deep-read award pages):
+  - open-source developers (OpenWebRX one-year developer, about €95,000; FreeDV DSP developers, part of $420,486; MMDVM full-time engineer; GNU Radio contractors);
+  - university researchers (Cal Poly's $51,945 award supports the PI and graduate students; Mines PhD; Leeds PhD studentship);
+  - **one community-education instructor:** SCDC 2022, "hire a part-time ham radio instructor", in a $36,048 award.
+- **What is unusual here** is the combination, not the rate:
+  - a paid coordinator, who is also the applicant;
+  - at a young makerspace;
+  - taking about 44% of the request.
+
+  The $48/h rate itself matches market data (BLS project-management median $49.19 national, $49.71 Atlanta).
+- **Options to make it read as more conventional:**
+  - (a) keep $48/h but show the deliverable-tied hours and board recusal (current draft);
+  - (b) use $40/h, near the social and community service manager median (≈ $38–39). This saves about $4,900 including employer costs, takes the share to about 39%, and reads conservative;
+  - (c) cap hours at 480 and shift 80 hours of research coding to a second paid contributor, which spreads pay across people.

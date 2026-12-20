@@ -99,3 +99,32 @@ All observations are logged publicly, including the ones explained away. The rec
 - **Director hours:** unchanged at 560. Research hours (WP3) rise from 170 to 190, offset by reductions in WP5 and WP7. Phase B is a software extension of the same orchestration code.
 - **Schedule:** Phase B runs M6–M12 in parallel with the RF replication. If Phase A slips, Phase B is reduced to the magnetic and optical channels only.
 - **Education:** advanced workshop 12 adds a "rediscover the inverse-square law" lab on the optical or acoustic channel. It is cheap, visual and excellent outreach.
+
+## 9. Expanded equipment menu (options beyond the budgeted set)
+
+The budgeted set (§3, about $2,480) covers conducted RF, near-field magnetic, optical and acoustic channels, with automated geometry, timing and artifact controls. These options widen the search. They are ranked by information value per dollar. Prices were seen 2026-12-20; re-quote before buying.
+
+| Option | Approx. cost | What it adds |
+|---|---:|---|
+| **KrakenSDR** (5-channel phase-coherent receiver, 24 MHz–1.7 GHz) | $499 (maker's site; power supply and antennas extra) | **Wave-superposition experiments**: interference, beamforming, direction finding and multipath, which are the classical, real version of "superposition". It is receive-only, pairs with the Pluto transmitters, and was used in an ARDC-funded education project |
+| **GPS-disciplined reference oscillator** ×2 (e.g., Leo Bodnar LBE-1420) | about $155 each (converted price) | Frequency and phase coherence between separated nodes; enables coherent multi-node experiments and precise latency and drift measurement |
+| **Structure-borne vibration channel** (bass "exciter" transducers plus geophones or piezo accelerometers) | about $120 | Sends information through walls, floors and tables. Doubles as the main artifact path to rule out in acoustic and magnetic experiments |
+| **Electric-field / capacitive channel** (plate electrodes, high-impedance preamps, shielding) | about $60 | Quasi-static electric coupling: a distinct near-field mechanism from magnetic induction |
+| **Conductive channel** (ground, water-tank or saline electrodes, isolation amplifier) | about $60 | Galvanic signaling through earth or water, as used underground and underwater. Strict galvanic isolation is required |
+| **Molecular / chemical channel** (low-concentration evaporating-liquid sprayer, fan, gas sensor, enclosure) | about $80 | Information carried by molecules, after Farsad, Guo & Eckford (2013), "Tabletop Molecular Communication", *PLoS ONE* 8(12): e82935, doi:10.1371/journal.pone.0082935. Genuinely unusual for an amateur radio lab, nonlinear and slow, with a real research literature. Needs ventilation, and no open flames |
+| **VLF/ELF natural-signal monitor** (large search coil plus low-noise preamp into the audio interface) | about $80 | Background monitoring of the environment (power-line harmonics, sferics, Schumann resonances). This is the baseline any "unexplained" low-frequency signal must be checked against. It also links to HamSCI-style citizen science |
+| **Analog Discovery 3** (USB scope, signal generator, logic analyzer) | $379 list | An extra instrument for the Sandbox bench and workshops; cheaper than a third Red Pitaya |
+
+**Adding everything above is about $1,600–1,800 plus tax**, which would put the Recommended request at about $69.5k. A lean pick, KrakenSDR plus both GPS oscillators plus the vibration channel, is about $930.
+
+**Still excluded, and why:**
+- Quantum optics: entangled-photon sources and single-photon detectors cost tens of thousands of dollars, and the no-communication theorem rules out signaling through entanglement alone.
+- High-voltage, high-power or radioactive sources, and Class 3B/4 lasers: safety and insurance.
+- Anything requiring unlicensed radiated power above Part 15 or amateur limits.
+
+**What actually improves the odds of finding something unexpected.** Measurement quality and breadth matter more than exotic hardware:
+- many actuator-to-sensor pairings the AI can combine;
+- common timing across nodes;
+- isolation and shielding;
+- continuous environmental logging;
+- planted-artifact tests that prove the system can tell real effects from coupling.
