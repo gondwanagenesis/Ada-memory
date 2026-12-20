@@ -6,7 +6,7 @@ Likelihood (L) and Impact (I) are rated H/M/L.
 
 | # | Risk | L | I | Mitigation | Owner | Trigger / contingency |
 |---|---|---|---|---|---|---|
-| R1 | **501(c)(3) recognition not confirmed** | M | H | Obtain the determination letter. Otherwise ask ARDC about pending status; otherwise arrange a fiscal sponsor (Atlanta Radio Club Inc. is a 501(c)(3); or a professional sponsor with its fee carried in indirect costs) | Board | No letter by 8 Jan → April cycle; no letter by 1 Mar → sponsor |
+| R1 | **501(c)(3) recognition not confirmed** | M | H | Obtain the determination letter. Otherwise ask ARDC about pending status; otherwise arrange a fiscal sponsor (Atlanta Radio Club Inc. is a 501(c)(3); or a professional sponsor with its fee carried in indirect costs) | Board | No letter by 8 Jan → choose path (b): submit stating 1023 pending, with a conditional-award request; pursue a sponsor in parallel |
 | R2 | **Landlord denies antennas** | M | M | Portable/indoor plan is the base case; HF via portable kit and park outings; remote-access demonstrations | Board / adviser | Denial → remove roof mount ($250) and the permanent HF antenna ($300) from the budget |
 | R3 | **Key-person dependence on Austin** | M | H | Continuity matrix (personnel plan §4); documented work packages; backup trustee; second maintainers | Director / board | Absence over 4 weeks → treasurer and lead instructor run the schedule; notify ARDC |
 | R4 | **Low workshop attendance** | M | M | Free sessions; recruit through open house, OWASP/2600/GT ARC channels and the library; accessible venue; review metrics at each milestone | Outreach coordinator | 2 sessions in a row under 60% fill → change timing, channel or venue |

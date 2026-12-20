@@ -7,7 +7,7 @@
 - reproducibility
 - that the closed-loop idea works on real hardware
 
-**Target.** Complete by **1 March 2027** for the April submission. A modest working demonstration beats an ambitious, unreliable one.
+**Target.** Complete by **2 January 2027**, with a second member's reproduction by 5 January, for the 14 January submission. Option B hardware is the fallback if Plutos cannot be borrowed in time. A modest working demonstration beats an ambitious, unreliable one.
 
 > **Rule:** never present simulated results as physical measurements. Any plot generated from simulation must be labeled "simulation" in its title and caption.
 

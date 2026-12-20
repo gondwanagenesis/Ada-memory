@@ -88,7 +88,7 @@ ARDC favors letters with *specific* commitments over general endorsements.
 >
 > Hello ARDC grants team,
 >
-> I'm writing on behalf of Sandbox, a member-run hackerspace in Atlanta's Little Five Points operated by Technology Empowerment Lab, Inc. We are preparing an application for the [April 1] cycle and would value a short conversation, or written feedback on two questions, before we finish it.
+> I'm writing on behalf of Sandbox, a member-run hackerspace in Atlanta's Little Five Points operated by Technology Empowerment Lab, Inc. We are preparing an application for the January 15 cycle and would value a short conversation, or written feedback on two questions, before we finish it.
 >
 > **The idea in brief.** A 12-month program that turns our existing decentralized-networking activity into a permanent pathway into amateur radio for programmers, sysadmins and makers:
 > 1. a free 12-session open curriculum: Reticulum and LoRa nodes, antennas, Linux gateways, open-source contribution, then a radio bridge into licensing and supervised operating;
@@ -189,3 +189,57 @@ ARDC favors letters with *specific* commitments over general endorsements.
 ## 7. Public-facing recruitment blurb (website and Mastodon, once approved)
 
 > **Sandbox Open Communications Lab: free workshops start [month].** Build a mesh-network node, learn how antennas really work, get your ham radio license, and run real experiments on our open SDR bench. No experience needed; all equipment provided. Accessible sessions at [venue]. Details and sign-up: [link]
+
+---
+
+## 8. Treasurer / board request (send Mon 21 Dec)
+
+> **Subject:** Need by Wed: IRS status + board vote for ARDC grant (Jan 15 deadline)
+>
+> Hi [treasurer / board],
+>
+> I'm preparing an ARDC grant application for the Sandbox Open Communications Lab: a workshop series, a community ham station and an open research bench, about $67k over 12 months. The deadline is **January 15**. I need three things from the board:
+>
+> 1. **IRS status.** Did TEL receive its 501(c)(3) determination letter? If yes, please send a PDF. If not, please send the Form 1023 filing date and Pay.gov receipt; the ledger shows the $600 fee on 7 Nov 2025. ARDC requires 501(c)(3) status or a fiscal sponsor, so this decides our path.
+> 2. **A board vote** on the attached resolution. I'm recused from the item on my own compensation.
+> 3. **A permission request to the landlord** for antennas and a cable route (draft attached), sent by an officer.
+>
+> Also useful, if you have them: bylaws, the current officer list, insurance limits, lease term and floor area.
+>
+> Thank you! [Austin]
+
+## 9. Board resolution template
+
+> **Resolution of the Board of Directors of Technology Empowerment Lab, Inc.**
+> Adopted on [date] by [meeting / unanimous written consent, per bylaws].
+>
+> RESOLVED, that the Corporation is authorized to apply to Amateur Radio Digital Communications (ARDC) for a grant of up to $[67,400], and to the ARRL Foundation for a grant of up to $[3,000], for the Sandbox Open Communications Lab initiative as described in the attached application drafts;
+>
+> RESOLVED, that [name, title] is authorized to sign and submit the applications and, if awarded, to execute the grant agreements on behalf of the Corporation;
+>
+> RESOLVED, that grant funds shall be held in a restricted fund (Open Collective project "Open Communications Lab") and spent only in accordance with the approved budget and the Corporation's approval thresholds;
+>
+> RESOLVED, that, contingent on award, the Corporation will engage [Austin full name] as Program Coordinator & Research Lead for up to 560 hours at $48 per hour. [Austin] disclosed his interest and did not participate in the deliberation or vote on this item. The Board considered BLS May 2025 wage data for comparable roles;
+>
+> RESOLVED, that the Corporation adopts the attached Conflict of Interest Policy [if not already adopted].
+>
+> Votes: For __ Against __ Abstain/Recused __. Secretary: ____________
+
+## 10. Landlord permission request (sent by an officer)
+
+> **Subject:** Request: small antennas and cable route for an educational radio station (3rd floor, 483 Moreland)
+>
+> Dear [landlord],
+>
+> Sandbox (Technology Empowerment Lab, Inc.) is setting up an educational amateur radio station on our third floor as part of a grant-funded community program. In line with our lease, we ask your written permission for:
+>
+> - one small VHF/UHF vertical antenna (about 5.6 ft) and one wire or vertical HF antenna, on a **non-penetrating** roof mount, or at another location you prefer;
+> - a coax cable route from the roof to our space through [existing penetration / window feedthrough], with surge protectors;
+> - bonding to the building ground, verified by a licensed electrician at our expense;
+> - occasional roof access for installation and maintenance, on notice.
+>
+> We will carry liability insurance covering the installation, avoid any structural changes, and remove everything at the end of our lease. If rooftop placement isn't possible, we would appreciate permission for a window-mounted antenna instead.
+>
+> A short signed reply (letter or email) is all we need for our application, ideally by **January 8**.
+>
+> Thank you, [officer name, title]

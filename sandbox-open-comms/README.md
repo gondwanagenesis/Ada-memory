@@ -7,7 +7,7 @@ Working files for Sandbox Atlanta's (Technology Empowerment Lab, Inc.) proposal 
 | Item | Status |
 |---|---|
 | Recommended ARDC request | **$67,400 / 12 months** (Foundation $47,700; Full $75,200), category Education, Open Source Education priority |
-| Recommended ARDC cycle | **1 April 2027**; 15 Jan only if all go/no-go criteria pass on 8 Jan |
+| ARDC cycle | **15 January 2027** (Austin's decision; submit the 14th). Follow `administration/january_15_sprint_plan.md` |
 | ARRL Foundation | "First Contact Atlanta", $3,000 for lending kits and study guides; target June 2027 cycle |
 | **Top blocker** | **501(c)(3) status of TEL (EIN 99-1522721) not found in IRS Pub 78 or the EO BMF**; Form 1023 fee was paid Nov 2025. Need the letter, ARDC's acceptance of pending status, or a fiscal sponsor |
 | Other blockers | Evidence of past Reticulum/PCB workshops; Austin's CV and license; adviser, instructor and replicator commitments; landlord letter; letters of support; pilot demonstration; quotes |
@@ -17,7 +17,7 @@ Working files for Sandbox Atlanta's (Technology Empowerment Lab, Inc.) proposal 
 
 Full log: `administration/missing_information_and_decision_log.md`.
 
-1. **April, not January.** Eligibility, evidence, approvals and commitments cannot be closed responsibly in 26 holiday days.
+1. **January 15 sprint.** Austin chose January over the April recommendation. Pending items are disclosed honestly rather than delaying submission.
 2. **$67,400, not $75,000.** ARDC's makerspace awards have a median of about $28k, and only two reached $50k or more. Funding has tightened. There is no precedent for a paid program director. Sandbox's recurring income is about $49k a year. The Full scope ($75.2k) is reserved for when its stretch conditions are met.
 3. **Director paid 560 hours at $48/h**, tied to seven work packages. That is about 44% of the request including employer costs. The board sets the rate with Austin recused.
 4. **Name: "Sandbox Open Communications Lab".** "Radio" collides with Sandbox Radio, the internet music stream.
@@ -40,6 +40,7 @@ Full log: `administration/missing_information_and_decision_log.md`.
 | 10 | Recruitment and outreach materials | `outreach/recruitment_and_outreach_materials.md` |
 | 11 | Implementation and evaluation | `project/implementation_and_evaluation_plan.md`, `project/curriculum.md`, `project/pilot_demonstration_protocol.md` |
 | 12 | Risk and sustainability | `strategy/risk_and_sustainability_plan.md` |
+| — | **January 15 sprint plan** | `administration/january_15_sprint_plan.md` |
 | 13 | Source register | `administration/source_register.md` |
 | 14 | Missing information and decision log | `administration/missing_information_and_decision_log.md` |
 | 15 | Submission checklist | `administration/submission_checklist.md` |

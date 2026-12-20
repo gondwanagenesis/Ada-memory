@@ -57,7 +57,7 @@
 | S6 | Employer costs ≈ 11.4% of wages (FICA 7.65%, GA SUTA new-employer rate assumed 2.7% on the first $9,500, FUTA 0.6% on the first $7,000, payroll service about $60/mo) | Budget | Verify GA DOL rate and payroll provider quote |
 | S7 | Georgia/Atlanta sales tax about 8.9% applies to equipment purchases (Georgia generally does not exempt nonprofits) | Budget | Verify with treasurer |
 | S8 | Program dedicated area ≈ 300 sq ft plus about 6 hours/week of main-room use; facility share $375/month | Budget (indirect) | Re-compute once floor area is known |
-| S9 | Grant start ≈ August 2027 (April cycle) | Timeline | Shift calendar |
+| S9 | Grant start ≈ June 2027 (January cycle) | Timeline | Shift calendar |
 
 ---
 
@@ -65,7 +65,7 @@
 
 | # | Date | Decision | Alternatives considered | Rationale | Reversible? |
 |---|---|---|---|---|---|
-| D1 | 2026-12-20 | Recommend the **1 Apr 2027** ARDC cycle as the target, with a go/no-go check for 15 Jan on 8 Jan | 15 Jan as the firm target | Eligibility, workshop evidence, landlord, membership consensus, adviser and pilot are all unresolved with 26 days and holidays left | Yes |
+| D1 | 2026-12-20 | *(Superseded by D18)* Recommend the **1 Apr 2027** ARDC cycle as the target, with a go/no-go check for 15 Jan on 8 Jan | 15 Jan as the firm target | Eligibility, workshop evidence, landlord, membership consensus, adviser and pilot are all unresolved with 26 days and holidays left | Yes |
 | D2 | 2026-12-20 | Recommended ARDC request **$67,400** (after D15); Full scope ($75,200) only under the stretch conditions; Foundation scope ($47,700) documented as a fallback | $75k (applicant preference); $50k (earlier plan) | Makerspace precedent (median ≈ $28k; two awards ≥ $50k); 2025–26 median ≈ $18k; tightening budget; no paid-director precedent; org revenue ≈ $49k | Yes |
 | D3 | 2026-12-20 | Director: 560 h at $48/h = $26,880 (W-2), hours tied to deliverables | 750 h / $36,000; 500 h / $24,000 | $48/h sits just below the BLS May 2025 median for project management specialists ($49.19 national, $49.71 Atlanta). Hours sized to the Year 1 deliverables; keeps one person under half of the request | Yes |
 | D4 | 2026-12-20 | Name: **Sandbox Open Communications Lab** | Sandbox Open Radio Laboratory; Atlanta Open Communications Laboratory; Sandbox Open Communications Initiative | "Radio" collides with Sandbox Radio (internet music station); "Lab" signals hands-on research; keeps the Sandbox brand | Yes |
@@ -81,4 +81,5 @@
 | D15 | 2026-12-20 | **Component C extended to multi-channel physical-layer exploration** (conducted RF plus near-field magnetic, optical, acoustic) with AI-controlled geometry, a rediscovery and planted-artifact benchmark, and a pre-registered anomaly protocol. Adds ≈ $2,730 including indirect | RF-only bench; framing the application around undisclosed aims | Matches Austin's actual research interest. The application must state what the equipment is for. Quantum "superposition" signaling is excluded (no-communication theorem; cost); faster-than-light aims are not stated | Yes |
 | D14 | 2026-12-20 | Workspace kept in `sandbox-open-comms/` inside this repository; Sandbox's own Forgejo is the intended public home for curriculum and code once approved | Commit to Sandbox Forgejo now | No authorization to publish on Sandbox infrastructure yet | Yes |
 | D16 | 2026-12-20 | Push the workspace to branch `claude/eloquent-lamport-bc882v` of the **public** GitHub fork | Keep local only | Austin explicitly authorized pushing after being told the repository is public; consider moving to private storage before review | Partly (history persists) |
+| D18 | 2026-12-20 | **D1 reversed by Austin: submit for 15 Jan 2027** (target the 14th) | Keep April | Applicant's call. Risks accepted: eligibility, evidence and letters may be pending at submission. Mitigation: sprint plan; pending items disclosed honestly; Recommended scope only | — |
 | D17 | 2026-12-20 | Application title for Austin's role: *Program Coordinator & Research Lead* | "Technical Program Director" | Reviewer simulation: a more proportionate title for a 560-hour role at a young organization | Yes |

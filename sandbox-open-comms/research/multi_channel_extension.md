@@ -23,7 +23,7 @@ That last row is the scientific heart of the extension, and it serves your goal 
 
 ## 2. Candid physics, so the proposal survives expert review
 
-- **"Rapid."** Nothing we can build will carry information faster than light. With GNSS time-stamping at both nodes, every measured delay will equal propagation time plus electronics latency. Recording that is fine. *Hoping* for otherwise should not appear in the application.
+- **"Rapid."** Austin has confirmed that faster-than-light communication is not the aim. "Rapid" here means low latency and high efficiency within physics. Nothing we can build will carry information faster than light. With GNSS time-stamping at both nodes, every measured delay will equal propagation time plus electronics latency. Recording that is fine. *Hoping* for otherwise should not appear in the application.
 - **"Superpositions."** Quantum entanglement cannot carry information on its own; this is the *no-communication theorem*. Any quantum protocol, such as teleportation or QKD, needs a classical channel. Meaningful quantum-optics hardware (entangled-photon sources, single-photon detectors) costs tens of thousands of dollars and would undermine the budget's credibility. **Recommendation:** leave quantum signaling out of Year 1. If you want quantum content, a classical-optics BB84 *demonstration* using polarizers is a cheap and honest teaching module. It is not new physics.
 - **"Unknown mechanisms."** The realistic discoveries are:
   - non-obvious *encodings and channel combinations*, such as magnetic plus optical diversity, or modulation tuned to a coil's resonance;

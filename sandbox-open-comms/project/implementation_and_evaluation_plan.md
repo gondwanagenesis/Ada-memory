@@ -1,6 +1,6 @@
 # Implementation and Evaluation Plan
 
-*Months are counted from the authorized ARDC grant start (M1). With an April 2027 submission, M1 is about August 2027. With a January submission it is about June 2027.*
+*Months are counted from the authorized ARDC grant start (M1). With the January 2027 submission, M1 is about June 2027 (decision expected 60–120 days after 15 January, then contracting).*
 
 ## 1. Logic model
 

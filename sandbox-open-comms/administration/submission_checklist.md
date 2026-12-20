@@ -2,7 +2,7 @@
 
 ## A. ARDC
 
-Target: **1 April 2027**. Go/no-go for 15 January is **8 January 2027**.
+Target: **15 January 2027**, submitting on **14 January** (decision D18). Day-by-day plan: `administration/january_15_sprint_plan.md`. The readiness review is on **8 January**.
 
 ### Eligibility and authorization
 
@@ -66,11 +66,9 @@ Target: **June 1–30, 2027**; February 1–28 only if ready.
 |---|---|
 | 23 Dec 2026 | Tax-status answer from treasurer; authorization to contact ARDC |
 | 10 Jan 2027 | Atlanta VE Team exam session (Technician and General) |
-| 8 Jan 2027 | Go/no-go decision for 15 January |
-| 15 Jan 2027 | ARDC deadline (only if go) |
+| 8 Jan 2027 | Readiness review (must-have list in the sprint plan) |
+| **14 Jan 2027** | **ARDC submission (target)**; 15 Jan is the deadline buffer |
 | 1–28 Feb 2027 | ARRL cycle (only if ready) |
-| 1 Mar 2027 | Pilot complete |
-| 15 Mar 2027 | Letters, quotes and reviewer re-run complete |
-| **1 Apr 2027** | **ARDC submission (target)** |
+| 2 Jan 2027 | Pilot complete (reproduction by a second member by 5 Jan) |
 | 1–30 Jun 2027 | ARRL submission (target) |
-| ~Jun–Jul 2027 | ARDC decision expected (60–120 days after deadline) |
+| ~Mar–May 2027 | ARDC decision expected (60–120 days after deadline) |

@@ -6,7 +6,7 @@
 
 | Decision | Recommendation | Confidence |
 |---|---|---|
-| **Submission cycle** | **Target ARDC's 1 April 2027 deadline.** Submit on 15 Jan 2027 only if all six go/no-go criteria in §6 are met by **8 Jan 2027**. | High |
+| **Submission cycle** | **15 January 2027** (submit on the 14th). Austin decided this on 20 Dec, replacing my earlier April recommendation. Run it as a sprint (`administration/january_15_sprint_plan.md`) and state any item not ready as pending. | Decided |
 | **ARDC request** | **$67,400 for 12 months**, the bottom-up "Recommended" scope, including the multi-channel research extension (see `budgets/ardc_budget.xlsx`). The $75,000 scope is held in reserve and should be used only if the "stretch conditions" in §4 are met before submission. | Medium–high |
 | **Program director pay** | Austin at **$48/hr for 560 hours** ($26,880, ≈40% of the request, ≈44% with employer costs), tied to named deliverables. Not 750 hours / $36,000. | Medium |
 | **Name** | **Sandbox Open Communications Lab** ("the Lab"). Avoid "Radio" in the name because Sandbox Radio, an internet music stream, already exists. | High |
@@ -105,7 +105,7 @@ The application rests on three pillars, presented as one progression rather than
 | 15 Feb | Landlord letter; recruit adviser and instructors; outreach to GT ARC, ARC, library and makerspaces | Austin + outreach lead |
 | 1 Mar | Pre-application pilot complete and independently reproduced | Austin + research collaborator |
 | 15 Mar | Final budget quotes; letters of support collected; reviewer simulation rerun | Austin + treasurer |
-| 1 Apr | **Submit to ARDC** | Authorized officer |
+| 14 Jan | **Submit to ARDC** (sprint plan supersedes the dates above) | Authorized officer |
 | Feb or Jun | ARRL Foundation submission (First Contact Atlanta) | Outreach lead + treasurer |
 
 ## 6. Go/no-go criteria for 15 January 2027
@@ -119,7 +119,7 @@ Submit on 15 January only if **all** of the following are true on 8 January:
 5. A licensed station adviser has agreed in writing.
 6. There is written landlord permission for antennas, or the portable/indoor station plan is adopted as the base case.
 
-If any criterion fails, use January–March to close the gaps; the April application will be materially stronger. **Do not sacrifice quality for the earlier date.** The cost of waiting is about two and a half months of start date, so a mid-August rather than early-June 2027 start.
+*Superseded on 20 Dec: Austin chose 15 January. These criteria become the "must have" list in the sprint plan; items that fail are disclosed as pending rather than delaying submission.* My original advice was that if any criterion failed, January–March should be used to close the gaps. **Do not sacrifice quality for the earlier date.** The cost of waiting is about two and a half months of start date, so a mid-August rather than early-June 2027 start.
 
 ## 7. What the money buys (Recommended, $67,400)
 
