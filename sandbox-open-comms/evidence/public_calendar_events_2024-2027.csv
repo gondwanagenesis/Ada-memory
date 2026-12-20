@@ -1,0 +1,131 @@
+date_first_occurrence,title_as_published,recurrence_rule,rough_category
+2024-12-20,Open House,FREQ=WEEKLY;BYDAY=FR;UNTIL=20250214T225959Z,community/other
+2025-01-31,Game Night,,community/other
+2025-01-31,Open House,,community/other
+2025-02-01,E-waste and You,,technical/skills
+2025-02-01,"HFO's, Homemade Flying Objects",,technical/skills
+2025-02-01,"Invisalign, anti-trust and empty promises",,community/other
+2025-02-01,"Open mic for demos, rants, etc",,community/other
+2025-02-01,REASONS dance party,,community/other
+2025-02-01,"RFID, NFC, SmartCards",,technical/skills
+2025-02-13,Sysop Meetup,FREQ=WEEKLY;INTERVAL=2;BYDAY=TH;UNTIL=20250410T215959Z,technical/skills
+2025-02-21,Video Synth Night,,technical/skills
+2025-02-22,Film Screening: Hackers,,community/other
+2025-02-23,Game Night,,community/other
+2025-03-07,Open House,FREQ=WEEKLY;BYDAY=FR,community/other
+2025-03-21,Video Synth Night,,technical/skills
+2025-03-22,Repair Workshop,,technical/skills
+2025-03-29,Cleaning & Potluck,,community/other
+2025-03-29,Movie Night!,,community/other
+2025-04-01,Sysop meetup,FREQ=WEEKLY;INTERVAL=2;BYDAY=TU;UNTIL=20260303T225959Z,technical/skills
+2025-04-05,CounterSpy Conference,,technical/skills
+2025-04-17,Video Game Night,,community/other
+2025-05-04,On Our Terms - Reproductive Autonomy Gathering,,community/other
+2025-05-30,Repair Day,,technical/skills
+2025-07-09,Digital Security Clinic,,technical/skills
+2025-08-06,Digital Security Clinic,,technical/skills
+2025-08-29,Repair Cafe,,technical/skills
+2025-09-06,Coffee & Tea Social Fundraiser,,community/other
+2025-09-07,Board Game Night,,community/other
+2025-09-10,Electronic Frontiers Georgia Talk: Minimum Viable Authoritarianism,,community/other
+2025-09-17,Resisting Data Centers in the South,,technical/skills
+2025-09-21,Board Game Night,FREQ=WEEKLY;BYDAY=SU;UNTIL=20260621T225959Z,community/other
+2025-09-26,Repair Cafe,,technical/skills
+2025-10-03,Digital Security Clinic,,technical/skills
+2025-10-04,New Babylon: A play by Peris in Livery,,community/other
+2025-10-05,New Babylon: A play by Peris in Livery,,community/other
+2025-10-15,Autonomous Data Infrastructure Office Hours (Signup Required),,technical/skills
+2025-10-24,Repair Day!,,technical/skills
+2025-10-29,EFGA Talk: Understanding the Georgia Public Service Commission,,community/other
+2025-11-05,Neuro Saloon,,community/other
+2025-11-14,Digital Housekeeping & Security Clinic,,technical/skills
+2025-12-08,Patlabor 2 Screening,,community/other
+2025-12-10,HRT Kit build day,,community/other
+2025-12-12,Screening of Sudan Remember Us,,community/other
+2026-01-15,Movie Screening & Discussion: Tongues Untied,,community/other
+2026-01-22,Digital Security Clinic,,technical/skills
+2026-01-23,Repair Cafe,,technical/skills
+2026-01-29,Movie Screening & Discussion: Rafiki,,community/other
+2026-02-01,"Clean up, Fix up Sandbox day",,community/other
+2026-02-04,"Clean up, Fix up Sandbox day",,community/other
+2026-02-05,[HOLD] ATL ICEwatch Hackathon,,technical/skills
+2026-02-12,Digital Security Clinic,,technical/skills
+2026-02-17,CANCELED ~~Sysop meetup~~,,technical/skills
+2026-02-19,Movie Screening & Discussion: Las Sandinistas,,community/other
+2026-02-24,Sysop meetup,FREQ=WEEKLY;INTERVAL=2;BYDAY=TU;UNTIL=20260421T215959Z,technical/skills
+2026-02-26,Curated Tips for Building and Running A CTF,,technical/skills
+2026-03-04,Purim celebration with cookies!,,community/other
+2026-03-07,Karaoke!,,community/other
+2026-03-26,CTF Competition @ Sandbox,,technical/skills
+2026-04-04,Palestine Fundraiser Movie Night,,community/other
+2026-04-09,Digital Security Clinic,,technical/skills
+2026-04-16,The Way Through Movie Screening,,community/other
+2026-04-18,Co-op Cloud Atlanta Convergence,,technical/skills
+2026-04-19,Board Game Night,,community/other
+2026-04-19,Clean Up Day 🧽  🧹,,community/other
+2026-04-19,Movie Screening: Free + Easy,,community/other
+2026-04-28,Sysop meetup,FREQ=WEEKLY;INTERVAL=2;BYDAY=TU;UNTIL=20261013T215959Z,technical/skills
+2026-05-02,Flash Presentations,,community/other
+2026-05-02,Speculative Scenario Game,,community/other
+2026-05-14,Community Response: You Can Help in a Medical Emergency,,community/other
+2026-05-17,May Days Parenting Event,,community/other
+2026-05-21,Way Through Movie Night,,community/other
+2026-05-24,Experiences organizing against ICE,,community/other
+2026-05-24,What the 19th Century Revolutionaries Have to Teach Us,,community/other
+2026-05-28,How to build Political Defense Committees: Reflections from the Jack and Jakhi Support Committtees,,community/other
+2026-06-10,Intro to 3d printing,,technical/skills
+2026-06-11,De-Monopoly Discotech 101,,technical/skills
+2026-06-18,Intro to Co-op Cloud,,technical/skills
+2026-06-21,Board Game Night,FREQ=MONTHLY;BYDAY=SU;BYSETPOS=1,community/other
+2026-06-23,Sysop meetup,,technical/skills
+2026-07-02,Linux Transition Workshop,,technical/skills
+2026-07-09,The Way Through presents Radical Movie Night,,community/other
+2026-07-17,AI Show-and-Tell,,technical/skills
+2026-07-23,Digital Security Clinic,,technical/skills
+2026-08-08,HTML Day,,technical/skills
+2026-08-09,Game night!,,community/other
+2026-08-13,Know Your Rights!,,community/other
+2026-08-28,Digital Security Clinic,,technical/skills
+2026-08-30,Synth jam,,technical/skills
+2026-09-02,Art + Tech Meetup,,technical/skills
+2026-09-02,Game jam workshop,,technical/skills
+2026-09-04,Game Jam,,technical/skills
+2026-09-12,Movie Night: The Fast and The Furious (2001),,community/other
+2026-09-13,Board game night,FREQ=MONTHLY;BYDAY=SU;BYSETPOS=2;UNTIL=20261011T225959Z,community/other
+2026-09-17,Synth jam,,technical/skills
+2026-09-19,Movie night: 2 fast 2 furious,,community/other
+2026-09-19,Strudel Workshop: Lets Make Beats With Code,,technical/skills
+2026-09-25,Digital Security Clinic,,technical/skills
+2026-09-26,"Movie Night: Fast and Furious, Tokyo Drift",,community/other
+2026-09-30,zine reading group / discussion on Flock,,community/other
+2026-10-01,Radical Movie Night with The Way Through Collective,,community/other
+2026-10-02,ATL2600 Meetup @Sandbox,FREQ=MONTHLY;BYDAY=FR;BYSETPOS=1,technical/skills
+2026-10-03,Movie Night - Let The Bullets Fly,,community/other
+2026-10-13,Sysop meetup,FREQ=WEEKLY;INTERVAL=2;BYDAY=TU;UNTIL=20261027T215959Z,technical/skills
+2026-10-14,Spanish Conversation Table,,community/other
+2026-10-15,Digital Security Clinic,,technical/skills
+2026-10-18,Strudel workshop: Synthesis,,technical/skills
+2026-10-20,zine reading group,,community/other
+2026-10-21,Cool Paper Club - Bio Initiative,,technical/skills
+2026-10-21,Spanish Conversation,,community/other
+2026-10-25,Game night,,community/other
+2026-10-28,Spanish Conversation Table,,community/other
+2026-10-29,CTF 101,,technical/skills
+2026-10-30,HALLOW's EVE SPOOKY PARTY,,community/other
+2026-11-03,Sysop meetup,FREQ=WEEKLY;INTERVAL=2;BYDAY=TU;UNTIL=20261124T225959Z,technical/skills
+2026-11-07,ATL Women In Cyber - Solder Workshop (Beginner),,technical/skills
+2026-11-07,Strudel 102: Synthesis workshop,,technical/skills
+2026-11-18,Zine reading group,,community/other
+2026-11-19,OWASP,,technical/skills
+2026-11-22,Digital Security Clinic,,technical/skills
+2026-12-01,Sysop meetup,FREQ=WEEKLY;INTERVAL=2;BYDAY=TU,technical/skills
+2026-12-03,Radical Movie Night by The Way Through,,community/other
+2026-12-09,Spanish Conversation Table,,community/other
+2026-12-10,Power Point to the People by The Way Through,,community/other
+2026-12-11,Digital Security Clinic,,technical/skills
+2026-12-18,Sandbox Radio Launch Party,,technical/skills
+2026-12-19,Europe Aflame,,community/other
+2027-01-16,AI vs Actual Intelligence,,technical/skills
+2027-01-17,Live JAM Session: From 404 to 808 //,,community/other
+2027-01-20,OWASP - AppSec CTF,,technical/skills
+2027-03-17,OWASP - Vulnerability Research Talk,,technical/skills
