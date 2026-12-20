@@ -1,0 +1,112 @@
+category,item,model,unit_price_usd,qty_suggested,source_url,date_checked,notes
+A HF,100W HF/6m transceiver (RECOMMENDED),Icom IC-7300MK2,1349.95,1,https://www.gigaparts.com/icom-ic-7300mk2-100w-hf-50mhz-sdr-transceiver.html,2026-12-20,"fetched; in stock; list $1,499.95; R&L $1,348.95 special thru 12/25/26 (randl.com); built-in ATU, USB audio/CAT, LAN/HDMI"
+A HF,100W HF/6m transceiver (ALTERNATIVE),Yaesu FT-710 AESS,1049.95,1,https://www.gigaparts.com/yaesu-ft-710-aess-hf-50mhz-100w-sdr-transceiver.html,2026-12-20,"fetched; in stock; appears to be holiday price (earlier snapshots $1,199.95-1,299.95); built-in ATU + USB audio"
+A HF,"100W HF/6m transceiver (legacy, close-out)",Icom IC-7300 (original),1049.95,0,https://www.gigaparts.com/icom-ic-7300.html,2026-12-20,fetched; in stock; $949.95 after $100 mail-in rebate valid to 2026-12-31; superseded by MK2
+A HF,Portable/QRP HF-VHF-UHF transceiver (RECOMMENDED),Icom IC-705,1249.95,1,https://www.gigaparts.com/icom-ic-705-hf-vhf-uhf-all-mode-transceiver.html,2026-12-20,"fetched; in stock; $1,199.95 after $50 rebate to 2026-12-31; 10W, USB audio/CAT, battery; NO internal ATU"
+A HF,Portable 100W HF transceiver (BUDGET ALT),Yaesu FT-891,729.95,0,https://www.gigaparts.com/yaesu-ft-891-bundle.html,2026-12-20,fetched (bundle base price); backorder; no internal ATU; USB is CAT only - needs external audio interface for digital modes
+A HF,Budget QRP 20W HF transceiver,Xiegu G90,449.95,0,https://www.gigaparts.com/xiegu-g90.html,2026-12-20,fetched; OUT OF STOCK; built-in ATU; no USB audio
+A HF,Budget QRP 8W HF transceiver,Xiegu X6200,699.00,0,https://www.radioddity.com/products/xiegu-x6200,2026-12-20,fetched (Shopify catalog); in stock; built-in ATU; weaker support/repair ecosystem than Icom/Yaesu
+A HF,Premium QRP HF transceiver,Elecraft KX2,1319.95,0,https://elecraft.com/products/kx2-ssb-cw-data-80-10-m-transceiver,2026-12-20,fetched (Shopify .js); US-made; premium - hard to justify vs IC-705
+A HF,Kit QRP 5W transceiver (build project),(tr)uSDX,140.00,0,https://w4cae.com/trusdx,2026-12-20,"search snippet (undated club page): ~$90 kit / ~$140 assembled; buy only from official supplier list (dl2man.de); build-workshop item, not station rig"
+A HF,Automatic antenna tuner (for IC-705/FT-891),LDG Z-100Plus,199.99,1,https://www.gigaparts.com/ldg-electronics-z-100plus.html,2026-12-20,fetched; backorder; 125W SSB/50W digital
+A HF,"Automatic antenna tuner (desktop, 2 antenna ports)",LDG AT-100ProII,309.99,0,https://www.gigaparts.com/ldg-electronics-at-100proii.html,2026-12-20,fetched; backorder
+B VHF/UHF,Dual-band FM mobile/base (RECOMMENDED value),Yaesu FTM-150R,249.95,1,https://www.gigaparts.com/yaesu-ftm-150r-55w-fm-dual-band-mobile-transceiver-with-super-dx.html,2026-12-20,fetched; backorder; holiday price (reg $349.95); FM only - APRS via Direwolf/software TNC
+B VHF/UHF,Dual-band mobile w/ APRS+GPS+C4FM (APRS option),Yaesu FTM-500DR,619.95,0,https://www.gigaparts.com/yaesu-ftm-500dr-mobile-vhf-uhf-transceiver.html,2026-12-20,fetched; OUT OF STOCK; built-in APRS 1200/9600 + GPS
+B VHF/UHF,Dual-band FM mobile (ALTERNATIVE),Icom IC-2730A,329.95,0,https://www.gigaparts.com/icom-ic-2730a-deluxe-bundle.html,2026-12-20,fetched (bundle base price); backorder; no APRS
+B VHF/UHF,"Dual-band handheld, training (RECOMMENDED)",Yaesu FT-65R,124.95,4,https://www.gigaparts.com/yaesu-ft-65r-bundle.html,2026-12-20,"fetched (bundle base price); backorder; rugged, simple, reputable; no APRS"
+B VHF/UHF,"Dual-band handheld w/ APRS, GPS, BT KISS TNC (budget APRS)",BTECH UV-PRO,197.89,2,https://baofengtech.com/?p=236514,2026-12-20,fetched; in stock; KISS TNC over Bluetooth since fw 0.7.11
+B VHF/UHF,Dual-band handheld w/ APRS/C4FM,Yaesu FT-5DR,374.95,0,https://www.gigaparts.com/yaesu-ft5dr-c4fm-fm-dual-band-transceiver.html,2026-12-20,fetched; backorder
+B VHF/UHF,Tri-band handheld w/ APRS/D-STAR (premium),Kenwood TH-D75A,549.95,0,https://www.gigaparts.com/kenwood-th-d75a-144-220-430mhz-tri-band-handheld-transceiver-with-d-star-and-aprs.html,2026-12-20,fetched; backorder
+B VHF/UHF,2m/70cm base antenna (RECOMMENDED),Comet GP-3,108.95,1,https://www.gigaparts.com/comet-antennas-gp-3.html,2026-12-20,fetched; backorder
+B VHF/UHF,2m/70cm base antenna (ALTERNATIVE),Diamond X50A,97.95,0,https://www.gigaparts.com/diamond-antenna-x50a.html,2026-12-20,fetched; OUT OF STOCK
+C Antennas,EFHW 80-10m 1kW (no-rooftop/balcony/partner site; RECOMMENDED wire),Par EndFedz EF-80-10-JR-KW,189.95,1,http://www.vibroplex.com/contents/en-us/p3512.html,2026-12-20,fetched; in stock; 74 ft overall
+C Antennas,Compact EFHW 10-20m (BUDGET wire),Digirig Digitenna EFHW 10-20m,99.95,1,https://www.gigaparts.com/digirig-digitenna-compact-endfed-antenna-for-hf-bands.html,2026-12-20,fetched; in stock
+C Antennas,Portable vertical 160-6m (balcony/park),Chameleon CHA MPAS Lite,303.96,1,https://www.gigaparts.com/chameleon-mpas-lite-portable-hf-antenna-160m-6m.html,2026-12-20,fetched; in stock; 100W SSB/50W CW; needs tuner on most bands
+C Antennas,Portable magnetic loop 40-10m (indoor/QRP),Chameleon P-LOOP 2.0,399.95,0,https://www.gigaparts.com/p-loop2-portable-magnetic-loop-antenna.html,2026-12-20,fetched; OUT OF STOCK; 10W CW/25W SSB only (pairs with IC-705)
+C Antennas,Parallel dipole 80-10m (if space),Alpha Delta DX-CC,207.95,0,https://www.gigaparts.com/alpha-delta-dx-cc-parallel-dipole.html,2026-12-20,fetched; OUT OF STOCK
+C Antennas,1:1 current balun for DIY dipole kit,Intellitron AA-3918,49.95,1,https://www.gigaparts.com/intellitron-aa-3918-1-1-current-balun-for-center-feed-dipoles-160-6m-1-5kw-so-239.html,2026-12-20,fetched; in stock; pair with DIY wire
+C Antennas,"Antenna wire, insulators, rope for DIY dipole workshop",(misc),40.00,1,,2026-12-20,ESTIMATE - not sourced
+C Antennas,Rooftop HF vertical 80-10m (if roof approved),Hustler 6-BTV,459.95,0,https://www.gigaparts.com/hustler-6-btv.html,2026-12-20,fetched; backorder 30+ days; needs radials/mount
+C Antennas,"Roof mount, radials, hardware for vertical",(misc),400.00,0,,2026-12-20,ESTIMATE - not sourced; depends on landlord-approved mount (non-penetrating)
+C Antennas,LMR-400-class coax 100 ft w/ PL-259,ABR 25400F-PL-100 (400-UltraFlex),304.95,1,https://www.gigaparts.com/100ft-rg8-lmr-400uf-coax-jumper-w-pl259-ends.html,2026-12-20,fetched; in stock
+C Antennas,LMR-400 150 ft w/ PL-259 (rooftop run),Times Microwave LMR-400 150ft,265.98,0,https://www.gigaparts.com/150-ft-lmr-400-times-microwave-coaxial-cable-with-pl-259.html,2026-12-20,fetched; OUT OF STOCK; ~$1.77/ft
+C Antennas,RG-8X-class coax 100 ft w/ PL-259,ABR 218XATC-PL-100 (240-UF),119.95,2,https://www.gigaparts.com/100ft-rg8x-lmr-240uf-coax-jumper-w-pl259-ends.html,2026-12-20,fetched; in stock
+C Antennas,PL-259 connector for LMR-400/RG-8/213,Max-Gain 7500-UHF (solder),3.49,8,https://www.gigaparts.com/uhf-male-pl-259-connector-for-lmr-400-rg-8-rg-213-solder-on-tss.html,2026-12-20,fetched; in stock; crimp version $4.99
+C Antennas,Common-mode choke / 1:1 unun (200W),LDG RU-1:1,39.99,2,https://www.gigaparts.com/ldg-ru-1-1-unun.html,2026-12-20,fetched; in stock
+C Antennas,Common-mode choke 1.5kW (ALT),Radiowavz B11-ISO,64.95,0,https://www.gigaparts.com/radiowavz-b11-iso.html,2026-12-20,fetched; OUT OF STOCK
+C Antennas,"Coax surge protector (gas tube, SO-239)",Alpha Delta ATT3G50U,68.95,2,https://www.gigaparts.com/alpha-delta-att3g50u.html,2026-12-20,fetched; OUT OF STOCK at GigaParts - check HRO/R&L
+C Antennas,"Coax surge protector, bulkhead (entry panel)",Alpha Delta ATT3G50UB,79.95,0,https://www.gigaparts.com/alpha-delta-att3g50ub.html,2026-12-20,fetched; OUT OF STOCK
+C Antennas,Ground clamp for surge protectors,Alpha Delta UCGC,54.95,0,https://www.gigaparts.com/alpha-delta-ucgc.html,2026-12-20,fetched; OUT OF STOCK
+C Antennas,"NEC 810 bonding materials (#6 Cu, bus bar, clamps, rod if needed)",(misc),250.00,1,,2026-12-20,ESTIMATE - not sourced; must bond to building grounding electrode system
+C Antennas,Licensed electrician for bonding/entry panel (landlord-approved),(service),500.00,1,,2026-12-20,ESTIMATE - get local quote
+C Antennas,Portable tripod + 18 ft fiberglass mast,Intellitron AM-2509EX (now AM-2609EX),199.95,1,https://www.gigaparts.com/intellitron-am-2509ex-18-ft-telescopic-fiberglass-mast-with-tripod-stand.html,2026-12-20,"fetched; OUT OF STOCK, replaced by AM-2609EX (price not checked)"
+C Antennas,20 ft compact fiberglass mast (ALT),TFA20-FG,299.95,0,https://www.gigaparts.com/20-foot-ultra-portable-premium-fiberglass-mas.html,2026-12-20,fetched; OUT OF STOCK
+D Power,13.8V 30A switching supply w/ meters (RECOMMENDED),Samlex SEC-1235M,224.70,1,https://www.gigaparts.com/samlex-sec-1235m.html,2026-12-20,fetched; in stock
+D Power,13.8V 30A variable supply (BUDGET),Powerwerx SPS-30DM,169.99,0,https://www.gigaparts.com/powerwerx-sps-30dm.html,2026-12-20,fetched $169.99 OUT OF STOCK at GigaParts; Powerwerx site reportedly $149.99 (search snippet; site blocked)
+D Power,13.8V 25A avg/30A peak supply,Astron SS-30M-AP,262.95,0,https://www.gigaparts.com/astron-ss-30m-ap.html,2026-12-20,fetched; backorder
+D Power,"Powerpole DC distribution, 40A, 5 outlets",West Mountain RIGrunner RR-4005-C,92.95,1,https://www.gigaparts.com/west-mountain-rr-4005-c.html,2026-12-20,fetched; OUT OF STOCK
+D Power,"Powerpole DC distribution, 40A, 7 outlets + USB",West Mountain RIGrunner 4007U,169.90,0,https://www.gigaparts.com/rigrunner-4007u-power-strip.html,2026-12-20,fetched; OUT OF STOCK
+D Power,"Anderson Powerpole PP30 connector kit, 25 pr",Anderson PP30-25,31.99,2,https://www.gigaparts.com/powerpoler-pp30-unassembled-connector-kit-25-pack.html,2026-12-20,fetched; in stock
+D Power,LiFePO4 12V 20Ah battery (Powerpole),Bioenno BLF-1220A,188.95,1,https://www.gigaparts.com/bioenno-power-lifepo4-battery-blf-1220a.html,2026-12-20,fetched; in stock
+D Power,LiFePO4 charger 14.6V 6A (Powerpole),Bioenno BPC-1506A,38.99,1,https://www.bioennopower.com/products/copy-of-14-6v-6a-ac-to-dc-charger-anderson-12v-lifepo4-batteries-bpc-1506a,2026-12-20,fetched (Shopify catalog); in stock
+E T&M,Vector network analyzer 10k-1.5GHz,NanoVNA-H4,109.95,2,https://www.randl.com/,2026-12-20,fetched (R&L homepage featured price); GigaParts $69.99 but OUT OF STOCK; buy genuine (hugen79) units
+E T&M,VNA 50k-6.3GHz (ALT),LiteVNA-64,200.00,0,https://lab401.com/products/litevna,2026-12-20,search snippet: US listings $158-244; many clones - verify seller
+E T&M,"Antenna analyzer, beginner-friendly",RigExpert AA-55 Zoom,249.95,1,https://www.gigaparts.com/rigexpert-aa-55-zoom-antenna-analyler-06-55mhz.html,2026-12-20,fetched; OUT OF STOCK at GigaParts
+E T&M,Antenna/cable analyzer to 1 GHz (premium),RigExpert Stick XPro,469.95,0,https://www.gigaparts.com/rig-expert-stick-xpro-pocket-size-antenna-and-cable-analyzer-up-to-1000mhz.html,2026-12-20,fetched; in stock
+E T&M,SWR/power meter 1.8-200 MHz,Diamond SX-200,93.95,1,https://www.gigaparts.com/diamond-antenna-sx200.html,2026-12-20,fetched; OUT OF STOCK
+E T&M,Dummy load 1.5 kW (100W 10 min),Palstar DL1500,289.95,1,https://www.gigaparts.com/palstar-dl1500.html,2026-12-20,fetched; in stock
+E T&M,Dummy load 100W intermittent/15W continuous (BUDGET),Intellitron DL-1501,36.95,1,https://www.gigaparts.com/intellitron-dl-1501-dc-500mhz-dummy-load-100w-with-pl-259-connector.html,2026-12-20,fetched; in stock; short tests only
+E T&M,4-ch 70 MHz 12-bit oscilloscope,Siglent SDS804X HD,461.00,1,https://shop-us.siglent.com/?p=2831,2026-12-20,fetched; OUT OF STOCK until ~2027-02-15 at Siglent; Transcat $439 (snippet)
+E T&M,4-ch 70 MHz 12-bit oscilloscope (ALT),Rigol DHO804,413.00,0,https://pricehistory.app/p/rigol-digital-oscilloscope-dho804-70-mhz-4-Th3xLwmb,2026-12-20,search snippet (price tracker)
+E T&M,Handheld spectrum analyzer + sig gen,tinySA Ultra+ ZS407,219.95,1,https://www.randl.com/,2026-12-20,fetched (R&L homepage featured price)
+E T&M,Handheld spectrum analyzer (ALT),tinySA Ultra ZS406,160.00,0,https://www.ebay.com/itm/126965147407,2026-12-20,search snippet: $143-187 marketplace; buy from tinysa.org-listed resellers
+E T&M,True-RMS multimeter (student bench),Klein Tools MM420,64.98,3,https://www.tequipment.net/Klein-Tools/multimeters/,2026-12-20,"search snippet: Tequipment $64.98, Zoro $71.49"
+E T&M,True-RMS multimeter (premium),Fluke 117,195.57,0,https://slickdeals.net/f/19493739-fluke-117-electrician-s-true-rms-multi-meter-with-non-contact-voltage-195-57,2026-12-20,search snippet (deal price); likely already owned
+F SDR,RTL-SDR w/ dipole kit (V4 is EOL; V4L replaces),RTL-SDR Blog V4L kit,47.95,6,https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/,2026-12-20,fetched; V4 marked EOL; V4L dongle-only $37.95; US buyers told to use Amazon US store to avoid tariffs
+F SDR,14-bit SDR 1 kHz-2 GHz (entry),SDRplay RSP1B,135.12,0,https://www.sdrplay.com/rsp1b/,2026-12-20,fetched: GBP105.80 ex VAT ~US$135 direct from UK; US dealer price/shipping may differ
+F SDR,"14-bit SDR, 3 antenna inputs, HF/LF (RECOMMENDED)",SDRplay RSPdx-R2,240.10,1,https://www.sdrplay.com/rsp1b/,2026-12-20,fetched (related products on RSP1B page): GBP188 ex VAT ~US$240; add shipping/duty
+F SDR,HF/VHF high-dynamic-range SDR,Airspy HF+ Discovery,169.00,1,https://v3.airspy.us/product/airspy-hf-discovery/,2026-12-20,fetched; OUT OF STOCK; seller evaluating tariff effects
+F SDR,Public web SDR 0-30 MHz (cape+BeagleBone+enclosure),KiwiSDR 2,395.00,1,https://kiwisdr.nz/,2026-12-20,fetched (Shopify catalog); needs HF antenna + GPS antenna + network port
+F SDR,16-bit direct-sampling HF SDR for WSPR/FT8 skimming,RX-888 MkII,175.00,1,https://groups.google.com/g/hamsci-psws/c/-_O5RkoPbBs,2026-12-20,"search snippet: ~$150-200 marketplace, no authorized US dealer; needs USB3 + strong CPU"
+F SDR,HF receive antenna for KiwiSDR/WSPR (active loop or wire),(misc),120.00,1,,2026-12-20,ESTIMATE - not sourced
+F SDR,TX-capable SDR 1 MHz-6 GHz (experimentation),HackRF One,328.00,0,https://shop.hak5.org/products/hackrf,2026-12-20,fetched; OUT OF STOCK at Hak5
+F SDR,"TX-capable SDR, TCXO, USB-C (experimentation)",HackRF Pro,400.00,1,https://www.sparkfun.com/hackrf-pro.html,2026-12-20,fetched; GSG-approved US reseller; unfiltered output - legal caveats
+G LoRa,RNode board w/ GPS + 18650 holder (US stock),LilyGO T-Beam Supreme 915 (Rokland),53.97,0,https://store.rokland.com/products/lilygo-t-beam-supreme-esp32-s3-lora-development-board-sx1262-915mhz-gps-l76k-or-u-blox,2026-12-20,fetched (Shopify catalog); in stock; officially supported by RNode fw
+G LoRa,RNode board w/ GPS (LilyGO US warehouse),LilyGO T-Beam Supreme 915 L76K,35.88,0,https://lilygo.cc/products/t-beam-supreme-meshtastic-us0,2026-12-20,fetched; $33.30 factory fw / $35.88 Meshtastic fw; in stock
+G LoRa,Low-cost RNode board SX1262 915,LilyGO T3S3 V1.3,15.31,0,https://lilygo.cc/products/t3-s3-v1-3,2026-12-20,fetched; China warehouse (add shipping/tariff); US-warehouse $19.81 OOS
+G LoRa,Low-cost RNode board ESP32-S3+SX1262,Heltec WiFi LoRa 32 V4,26.97,0,https://store.rokland.com/products/heltec-wifi-lora-32v4-esp32s3-sx1262-lora-node-meshtastic-lorawan,2026-12-20,fetched; Rokland OOS; Heltec direct $19.90-26.90 (heltec.org)
+G LoRa,"RAK4631 WisBlock starter kit US915 (nRF52, low power)",RAKwireless WisBlock Meshtastic Starter Kit 116016,34.97,0,https://store.rokland.com/products/rak-wireless-wisblock-meshtastic-starter-kit,2026-12-20,fetched; in stock; RAK direct $29.99 (store.rakwireless.com)
+G LoRa,Cheapest supported RNode kit,Seeed XIAO ESP32S3 + Wio-SX1262 kit,15.97,0,https://store.rokland.com/products/seeed-studio-xiao-esp32s3-wio-sx1262-kit-for-meshtastic-lora,2026-12-20,fetched; in stock
+G LoRa,915 MHz whip antenna (SMA),Heltec 868/915 2 dBi whip,11.97,0,https://store.rokland.com/products/heltec-omnidirectional-whip-antenna-868-915-mhz,2026-12-20,fetched; in stock
+G LoRa,915 MHz 8 dBi outdoor fiberglass antenna,Rokland 8 dBi US 868/915,49.97,0,https://store.rokland.com/products/8-dbi-outdoor-fiberglass-antenna-us-868-915-mhz-for-meshtastic-helium-iot,2026-12-20,fetched; in stock; mind Part 15 EIRP limits
+G LoRa,18650 cell 3000 mAh (2-pack),Molicel P30B 2-pack,14.97,0,https://store.rokland.com/products/molicel-p30b-18650-3000mah-30a-3-6-3-7v-battery-for-lilygo-meshtastic-2-pack,2026-12-20,fetched; in stock
+G LoRa,USB-A to USB-C cable 1 m,Adafruit 4474,4.95,0,https://www.adafruit.com/product/4474,2026-12-20,fetched; in stock
+G LoRa,Reticulum transport node SBC,Raspberry Pi 5 1GB,45.00,0,https://www.pishop.us/product/raspberry-pi-5-1gb/,2026-12-20,fetched; in stock
+G LoRa,SBC for MeshChat/NomadNet server,Raspberry Pi 5 4GB,110.00,0,https://www.pishop.us/product/raspberry-pi-5-4gb/,2026-12-20,fetched; in stock; memory-driven price hikes 2025-26 (Adafruit $130)
+G LoRa,SBC 8GB,Raspberry Pi 5 8GB,175.00,0,https://www.pishop.us/product/raspberry-pi-5-8gb/,2026-12-20,fetched; in stock
+G LoRa,Tiny transport node SBC,Raspberry Pi Zero 2 W,17.25,0,https://www.pishop.us/product/raspberry-pi-zero-2-w/,2026-12-20,fetched; OUT OF STOCK
+G LoRa,Official 27W USB-C PSU,Raspberry Pi 27W PSU,12.95,0,https://www.pishop.us/product/raspberry-pi-27w-usb-c-power-supply-white-us/,2026-12-20,fetched; in stock
+G LoRa,microSD 32 GB A2,Raspberry Pi official 32GB,19.95,0,https://www.pishop.us/product/raspberry-pi-sd-card-32gb/,2026-12-20,fetched; OUT OF STOCK
+G LoRa,Pi 5 active cooler,Raspberry Pi Active Cooler,13.50,0,https://www.adafruit.com/product/5815,2026-12-20,fetched; in stock
+G LoRa,PETG/PLA filament for printed enclosures (1 kg),(misc),22.00,0,,2026-12-20,ESTIMATE - not sourced; hackerspace likely has printers
+H Computers,Refurb business mini-PC i5-9500T/16GB/240GB (RECOMMENDED),Dell OptiPlex 7070 Micro (refurb),309.99,2,https://www.newegg.com/p/1VK-0001-57AJ0,2026-12-20,search snippet (not fetched); DRAM shortage pushing PC prices up
+H Computers,Refurb mini-PC i5/16GB/256GB (BUDGET),Dell OptiPlex 9020 Micro (refurb),189.00,0,https://www.walmart.com/c/kp/dell-optiplex-micro,2026-12-20,search snippet; 2013-era CPU - fine for Linux/WSJT-X
+H Computers,24-inch 1080p monitor,Dell SE2425H,95.94,2,https://us.smartprix.com/monitors/dell-se2425h-24-inch-full-hd-monitor-ppd1xwy4ojmr,2026-12-20,search snippet; likely donatable
+H Computers,2-bay NAS (diskless),Synology DS225+,364.99,0,https://www.pcguide.com/deals/synology-ds225-plus-nas-291-amazon-black-friday/,2026-12-20,search snippet: list $364.99; drives extra
+H Computers,2 TB SSD for logging server (in 3rd mini-PC),(misc),150.00,1,,2026-12-20,ESTIMATE - not sourced; SSD prices volatile in 2026
+H Computers,8-port managed gigabit switch,Netgear GS308E,27.99,1,https://www.netgear.com/business/wired/switches/plus/gs308e/,2026-12-20,search snippet: Netgear $27.99
+H Computers,1500VA sine-wave UPS,CyberPower CP1500PFCLCD,239.95,1,https://www.cdw.com/product/cyberpower-intelligent-pfc-lcd-cp1500pfclcd/2190609,2026-12-20,"search snippet: CDW $239.95, SHI $264"
+I Bench,Soldering station (fixed bench),Hakko FX-888DX,129.95,2,https://www.sparkfun.com/hakko-fx-888dx-soldering-station.html,2026-12-20,fetched
+I Bench,Portable USB-C soldering iron (workshops),Pine64 Pinecil V2,25.99,6,https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/,2026-12-20,fetched; in stock; needs USB-C PD supply
+I Bench,65W USB-C PD supply for Pinecil,(misc),20.00,6,,2026-12-20,ESTIMATE - not sourced
+I Bench,"Solder, flux, wick, heat-shrink, wire, connectors, tips (annual)",(misc),250.00,1,,2026-12-20,ESTIMATE; anchors: Adafruit 26AWG silicone wire 25ft $4.95 (product 2516)
+I Bench,ESD mat + wrist strap,(misc),30.00,2,,2026-12-20,ESTIMATE - not sourced
+I Bench,"Custom educational PCB, 30 boards bare (JLCPCB, incl. ship + ~35% US DDP tariff)",JLCPCB 2-layer,120.00,1,https://jlcpcb.com/help/article/us-tariff-policy-faq,2026-12-20,ESTIMATE; tariff policy fetched (DDP required for individuals; rates adjusted 2026-03-17)
+I Bench,"Custom PCB at OSH Park (US-made, no tariff): $5/sq in per 3 copies",OSH Park 2-layer,300.00,0,https://docs.oshpark.com/services/two-layer/,2026-12-20,fetched pricing rule; $300 = 30 boards of 2x3 in
+J Safety,Lockable steel cabinet 36x18x72 (unassembled),Uline H-1105BL,485.00,1,https://www.uline.com/Product/Detail/H-1105BL/Storage-Cabinets/Industrial-Metal-Storage-Cabinet-36-x-18-x-72-Unassembled-Black,2026-12-20,fetched; ships motor freight (extra)
+J Safety,Lockable steel cabinet (ALT),Global Industrial WB237635BK,465.95,0,https://www.globalindustrial.com/product/itemKey/30118780,2026-12-20,search snippet
+J Safety,Motor-freight delivery for cabinet,(service),150.00,1,,2026-12-20,ESTIMATE
+J Safety,5 lb ABC (2-A:10-B:C) extinguisher,Amerex B500,76.49,2,https://www.zoro.com/amerex-fire-extinguisher-5-lb-capacity-class-abc-ul-rating2a10bc-monoammonium-phosphate-b500t/i/G0480621,2026-12-20,search snippet (Zoro blocked fetch); $70-82 range
+J Safety,"ANSI Z308.1 Class A first-aid kit, 25 person",Uline H-6469,67.00,1,https://www.uline.com/Product/Detail/H-6469/First-Aid/Uline-ANSI-Approved-First-Aid-Kit-Class-A-25-Person,2026-12-20,search snippet; Zoro alternatives $29-64
+J Safety,Label printer,Brother PT-D410,69.99,1,https://www.brother-usa.com/p/label-makers/PTD410?Condition=New,2026-12-20,fetched; in stock
+J Safety,"Cable management (velcro, trays, raceways)",(misc),100.00,1,,2026-12-20,ESTIMATE

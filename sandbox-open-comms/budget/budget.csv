@@ -1,0 +1,75 @@
+component,category,item,qty,unit_usd,subtotal_usd,sales_tax_usd,shipping_usd,line_total_usd,price_source,note
+Personnel,Personnel,"Program Director / Technical Director, 8 hrs/wk x 52 wks @ $30/hr (416 hrs)",416,30.00,12480.00,0.00,0.00,12480.00,plan,"Rate and hours proposed; board to set. Covers program management, station build, lab lead, reporting."
+Personnel,Personnel,"Station Trustee / amateur radio adviser stipend (design review, RF safety evaluation, mentoring)",12,100.00,1200.00,0.00,0.00,1200.00,plan,Monthly stipend; on-air control operation remains unpaid volunteer activity (97.113).
+Personnel,Personnel,Research apprentice honoraria (completed lab note following protocol),6,250.00,1500.00,0.00,0.00,1500.00,plan,
+Personnel,Personnel,Open-source build pipeline contract: MeshChat ARM64 + upstream tracking + license/docs,1,1200.00,1200.00,0.00,0.00,1200.00,plan,Fixed-price deliverable contract.
+Education,Instruction,Workshop instructors: 10 workshops x 2 instructors @ $300,20,300.00,6000.00,0.00,0.00,6000.00,plan,"Includes prep, delivery, setup, follow-up (~10-12 hrs each)."
+Education,Workshop hardware,Shared demo bench: Pi 5 4GB host + 2x Pi 5 1GB transport nodes + 2 of each RNode board type + switch,1,917.00,917.00,81.61,45.85,1044.46,fetched,Equipment research BOM
+Education,Workshop hardware,"Loaner RNode pool (20 nodes, mixed Heltec V4 / RAK4631, antennas, cables)",1,838.00,838.00,74.58,41.90,954.48,fetched,Stays Sandbox property
+Education,Workshop hardware,"Participant node kits (FCC-authorized boards; free for reduced-price places, otherwise at cost)",20,53.86,1077.20,95.87,53.86,1226.93,fetched,Avg of Heltec V4 kit ($55.84) and RAK4631 kit ($51.87); model subject to regulatory opinion
+Education,Workshop hardware,"Consumables: replacement parts, filament, cells, printed handouts",1,400.00,400.00,35.60,20.00,455.60,EST,
+Education,Workshop materials,"Antenna workshop (W5): coax, connectors, element stock, 1:1 balun + wire",1,350.00,350.00,31.15,17.50,398.65,EST,
+Education,Workshop materials,PCB workshop (W8): 30 boards + components,1,450.00,450.00,40.05,22.50,512.55,EST,JLCPCB/OSH Park; includes tariff
+Education,Workshop materials,SDR teaching set (W4): RTL-SDR Blog V4L kits,6,47.95,287.70,25.61,14.39,327.69,fetched,Also used by observatory
+Education,Workshop materials,Portable soldering irons for off-site workshops (Pinecil V2 + 65 W PD supply),6,45.99,275.94,24.56,13.80,314.30,fetched,Pinecil $25.99 fetched; PD supply $20 EST
+Education,Licensing,FCC application-fee reimbursement for new licensees/upgrades from program,20,45.00,900.00,0.00,0.00,900.00,plan,FCC fee $45 once FCC 26-85 takes effect
+Education,Licensing,Study materials and exam-session supplies (partner VE team),1,300.00,300.00,26.70,0.00,326.70,EST,
+Education,Access,Transport cases for portable workshop kits,3,120.00,360.00,32.04,10.80,402.84,EST,
+Education,Access,Accessible partner-venue fees and local transport for >=3 off-site sessions,1,500.00,500.00,0.00,0.00,500.00,EST,Many libraries are free; budgeted conservatively
+Education,Outreach,"Printing, event listings, signage",1,400.00,400.00,0.00,0.00,400.00,EST,
+Station,HF,"Icom IC-7300MK2 100 W HF/6 m transceiver (built-in tuner, USB audio/CAT)",1,1349.95,1349.95,120.15,40.50,1510.59,fetched,
+Station,HF,Icom IC-705 portable all-band transceiver (for accessible-venue and field teaching),1,1349.95,1349.95,120.15,40.50,1510.59,regular,"Holiday price $1,249.95 ends 12/31"
+Station,HF,LDG Z-100Plus automatic tuner (for IC-705),1,199.99,199.99,17.80,6.00,223.79,fetched,
+Station,VHF/UHF,Yaesu FTM-150R dual-band FM base/mobile,1,349.95,349.95,31.15,10.50,391.59,regular,Holiday price $249.95
+Station,VHF/UHF,Comet GP-3 2 m/70 cm base antenna,1,108.95,108.95,9.70,3.27,121.92,fetched,
+Station,Antennas,Par EndFedz EF-80-10-JR end-fed half-wave (no-rooftop station antenna),1,189.95,189.95,16.91,5.70,212.55,fetched,
+Station,Antennas,Chameleon MPAS Lite portable vertical (field and partner venues),1,303.96,303.96,27.05,9.12,340.13,fetched,
+Station,Antennas,Portable tripod + fiberglass mast,1,199.95,199.95,17.80,6.00,223.74,EST,Model replaced; price to confirm
+Station,Feed line,LMR-400-class coax 100 ft with PL-259,1,304.95,304.95,27.14,9.15,341.24,fetched,
+Station,Feed line,RG-8X-class coax 100 ft with PL-259,2,119.95,239.90,21.35,7.20,268.45,fetched,
+Station,Feed line,PL-259 connectors,8,3.49,27.92,2.48,0.84,31.24,fetched,
+Station,Feed line,Common-mode chokes (LDG RU-1:1),2,39.99,79.98,7.12,2.40,89.50,fetched,
+Station,Protection,Coax surge protectors (Alpha Delta ATT3G50U),2,68.95,137.90,12.27,4.14,154.31,fetched,
+Station,Protection,"NEC Art. 810 bonding materials (#6 Cu, bus bar, clamps)",1,250.00,250.00,22.25,7.50,279.75,EST,
+Station,Protection,Licensed electrician: bonding and antenna entry,1,500.00,500.00,0.00,0.00,500.00,EST,
+Station,Power,Samlex SEC-1235M 30 A 13.8 V supply,1,224.70,224.70,20.00,6.74,251.44,fetched,
+Station,Power,West Mountain RIGrunner 4005-C DC distribution,1,92.95,92.95,8.27,2.79,104.01,fetched,
+Station,Power,Anderson Powerpole PP30 25-pair kits,2,31.99,63.98,5.69,1.92,71.59,fetched,
+Station,Power,Bioenno 20 Ah LiFePO4 battery + 6 A charger (portable/field),1,227.94,227.94,20.29,6.84,255.06,fetched,
+Station,Test,NanoVNA-H4 vector network analyzers (also W5),2,109.95,219.90,19.57,6.60,246.07,fetched,
+Station,Test,Diamond SX-200 SWR/power meter,1,93.95,93.95,8.36,2.82,105.13,fetched,
+Station,Test,Palstar DL1500 dummy load,1,289.95,289.95,25.81,8.70,324.45,fetched,
+Station,Computers,Refurbished mini-PCs for 2 operating positions (OptiPlex 7070 Micro class),2,309.99,619.98,55.18,18.60,693.76,snippet,
+Station,Computers,1500 VA sine-wave UPS,1,239.95,239.95,21.36,7.20,268.50,snippet,
+Station,Computers,Gigabit switch,1,27.99,27.99,2.49,0.84,31.32,snippet,
+Station,Storage/safety,Lockable steel equipment cabinet + freight,1,635.00,635.00,56.52,19.05,710.56,fetched,$485 + $150 freight EST
+Station,Storage/safety,Class C-rated extinguisher at operating position,1,76.49,76.49,6.81,2.29,85.59,snippet,
+Laboratory,Observatory,KiwiSDR 2 public web SDR (0-30 MHz),1,395.00,395.00,35.16,11.85,442.00,fetched,
+Laboratory,Observatory,RX-888 MkII direct-sampling SDR (WSPR/FT8 multi-band reception),1,175.00,175.00,15.57,5.25,195.82,snippet,
+Laboratory,Observatory,HF receive antenna + GPS antenna for observatory,1,120.00,120.00,10.68,3.60,134.28,EST,
+Laboratory,Observatory,Front-end protection / filters,1,80.00,80.00,7.12,2.40,89.52,EST,
+Laboratory,Observatory,"2 TB SSD for observatory data (host: existing Sandbox server, in-kind)",1,150.00,150.00,13.35,4.50,167.85,EST,Host server provided in-kind by Ops; confirm
+Laboratory,Testbed,RNode boards dedicated to conducted testbed (Heltec V4),8,26.97,215.76,19.20,10.79,245.75,fetched,
+Laboratory,Testbed,"USB programmable attenuator, lab grade (RUDAT-6000-60 class), calibration reference",1,700.00,700.00,62.30,21.00,783.30,EST,Quote needed
+Laboratory,Testbed,"Low-cost digital step attenuator modules (0-31.5 dB), Pi-controlled",4,30.00,120.00,10.68,6.00,136.68,EST,
+Laboratory,Testbed,Fixed SMA attenuators (10/20/30 dB),16,15.00,240.00,21.36,12.00,273.36,EST,
+Laboratory,Testbed,4-way SMA power splitter/combiners (900 MHz),4,60.00,240.00,21.36,12.00,273.36,EST,
+Laboratory,Testbed,Shielded enclosures (die-cast + RF gasket),8,45.00,360.00,32.04,18.00,410.04,EST,
+Laboratory,Testbed,SMA cables and adapters,1,200.00,200.00,17.80,10.00,227.80,EST,
+Laboratory,Testbed,Testbed controller: Pi 5 4GB + 2x Pi 5 1GB + PSUs + microSD,1,298.70,298.70,26.58,14.94,340.22,fetched,
+Laboratory,Testbed,"tinySA Ultra+ spectrum analyzer (levels, leakage, Part 15 checks)",1,219.95,219.95,19.58,6.60,246.12,fetched,
+Laboratory,Field,Field measurement kits: T-Beam Supreme w/ GPS + 18650 + whip + case,3,100.91,302.73,26.94,15.14,344.81,fetched,
+Laboratory,Field,Outdoor 915 MHz antenna (<= 6 dBi) + jumper for fixed node,1,89.97,89.97,8.01,2.70,100.68,EST,
+Laboratory,Field,"USB hubs, mounting hardware",1,60.00,60.00,5.34,3.00,68.34,EST,
+Other direct,Compliance,"Regulatory/legal review (kits, compensation, LoRa emission class); results published",1,1000.00,1000.00,0.00,0.00,1000.00,EST,ARDC allows legal costs if results are published
+Other direct,Compliance,Club station FCC application fee,1,45.00,45.00,0.00,0.00,45.00,plan,
+Other direct,Dissemination,"Presenting results at a regional hamfest / workshop (table, printing, travel)",1,300.00,300.00,0.00,0.00,300.00,EST,
+
+SUMMARY,Personnel,,,,,,,16380.00,,
+SUMMARY,Education,,,,,,,13764.20,,
+SUMMARY,Station,,,,,,,9346.90,,
+SUMMARY,Laboratory,,,,,,,4479.94,,
+SUMMARY,Other direct,,,,,,,1345.00,,
+SUMMARY,Total direct,,,,,,,45316.05,,
+SUMMARY,"Indirect 10% (facility share, insurance, accounting, contingency)",,,,,,,4531.60,,
+SUMMARY,TOTAL REQUEST,,,,,,,49847.65,,

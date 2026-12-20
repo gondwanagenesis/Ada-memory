@@ -1,0 +1,33 @@
+Component              Total   Share
+Personnel          16,380.00   32.9%
+Education          13,764.20   27.6%
+Station             9,346.90   18.8%
+Laboratory          4,479.94    9.0%
+Other direct        1,345.00    2.7%
+Direct             45,316.05
+Indirect            4,531.60  (10% of direct)
+TOTAL              49,847.65
+
+  Personnel     Personnel            16,380.00
+  Education     Instruction           6,000.00
+  Education     Workshop hardware     3,681.48
+  Education     Workshop materials    1,553.19
+  Education     Licensing             1,226.70
+  Education     Access                  902.84
+  Education     Outreach                400.00
+  Station       HF                    3,244.98
+  Station       VHF/UHF                 513.51
+  Station       Antennas                776.43
+  Station       Feed line               730.43
+  Station       Protection              934.06
+  Station       Power                   682.11
+  Station       Test                    675.65
+  Station       Computers               993.58
+  Station       Storage/safety          796.16
+  Laboratory    Observatory           1,029.48
+  Laboratory    Testbed               2,936.63
+  Laboratory    Field                   513.83
+  Other direct  Compliance            1,045.00
+  Other direct  Dissemination           300.00
+
+Lines needing quotes (EST/snippet): 9,240.04 (20.4% of direct)
