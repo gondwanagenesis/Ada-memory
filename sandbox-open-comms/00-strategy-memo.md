@@ -10,19 +10,19 @@
 
 1. **The program fits ARDC well.** ARDC's published priorities name three things that match this program:
    - hands-on projects for "radio clubs and **maker organizations**";
-   - an "open source curriculum incorporating amateur radio into computer networking, ideally integrating 44Net";
+   - an "Open Source curriculum: incorporating amateur radio into computer networking and computer programming, ideally integrating the utilization of 44Net address space";
    - "projects that introduce new audiences to amateur radio, such as those in makerspaces."
 
-   ARDC has no metro-Atlanta grantee that we could find and has never funded Reticulum work.
+   We found no ARDC grantee in metro Atlanta and no ARDC grant for Reticulum work.
 2. **Eligibility will decide the timing.** ARDC funds US 501(c)(3) public charities, or others through a 501(c)(3) fiscal sponsor. We found **no public evidence** that Technology Empowerment Lab, Inc. holds an IRS determination. It does not appear in the IRS Business Master File or Pub 78. A Form 1023 fee was paid in late 2025, and the website dropped its "recognized 501(c)(3)" wording in October 2025. **Resolve this before anything else.**
 3. **The public record does not support several claims in the original brief** (§3). The application can still say Sandbox has momentum, but it must point to the momentum that actually exists:
    - fast membership growth;
    - a busy calendar of free technical events;
    - a two-day security conference;
    - real self-hosted infrastructure;
-   - live Reticulum nodes and a published tutorial;
+   - a published Reticulum tutorial with a public Reticulum page (plus, pending confirmation of the operator, propagation and LoRa nodes);
    - an automated MeshChat build pipeline.
-4. **Recommended request: $49,848 for 12 months**, one proposal with three components, plus a **$2,389** ARRL Foundation request for non-overlapping items. The fuller ambition (rooftop station, closed-loop AI experimentation at scale, a train-the-trainer program) goes into an explicit Phase 2 roadmap.
+4. **Recommended request: $49,488 for 12 months**, one proposal with three components, plus a **$2,109** ARRL Foundation request, with no item requested from both funders. The fuller ambition (rooftop station, closed-loop AI experimentation at scale, a train-the-trainer program) goes into an explicit Phase 2 roadmap.
 5. **Timing.** Submit January 15, 2027 **only if** the go/no-go criteria in §5 are met by January 8. Otherwise submit April 1, 2027 with a documented pilot workshop, which will be a stronger application.
 
 ## 2. Note on the brief
@@ -35,7 +35,7 @@ The master prompt arrived cut off at exactly 20,000 characters, mid-sentence in 
 |---|---|---|
 | Previous Reticulum classes are "among the strongest foundations" | **No public trace** of any Reticulum, MeshChat or LoRa class: not on the calendar (131 events), Mastodon, Meetup, Open Collective or wiki | If classes happened, **document them now**: dates, headcount, instructors, materials, photos with consent. If not, drop the claim and run a pilot (§5). |
 | Reticulum classes may have raised money ("early investment") | No Reticulum, class or workshop transactions in the ledger | Don't claim it. Create genuine early investment instead (§7). |
-| MeshChat: 13 releases incl. Dec 14, 2026 | **Correct**: 13 releases, 280 downloads. But they are **automated rebuilds of upstream**, with no source changes, pinned to an April 2026 upstream commit | Describe accurately as "an automated, self-hosted build pipeline." Improving it is a cheap, concrete deliverable. |
+| MeshChat: 13 releases incl. Dec 14, 2026 | **Correct**: 13 releases, about 300 downloads (280 earlier on Dec 20, 306 later that day). But they are **automated rebuilds of upstream**, with no source changes, pinned to an April 2026 upstream commit | Describe accurately as "an automated, self-hosted build pipeline." Improving it is a cheap, concrete deliverable. |
 | `radio-design-stuff` is radio design | It is **branding artwork** for Sandbox Radio, an internet music stream | Don't cite it. Make sure reviewers don't confuse "Sandbox Radio" with the amateur station. |
 | PCB workshop, $150/$75/reduced | The listing exists; **0 tickets sold** on Open Collective; not on the calendar | Ask whether it ran. Otherwise cite only the pricing model. |
 | ~$149,373 inflows | Includes a $64,265 opening balance moved onto the platform; earned income since Dec 2024 is about **$93,800** | Use the approved wording in the evidence register. |
@@ -98,27 +98,27 @@ This keeps the "accelerating demonstrated momentum" framing from the brief, but 
 
 ## 6. Request size and structure
 
-**$49,848 for 12 months** (detail in `03-budget.md`):
+**$49,488 for 12 months** (detail in `03-budget.md`):
 
 | Line | Amount |
 |---|---|
 | Personnel | $16,380 |
-| Education | $13,764 |
+| Education | $13,438 |
 | Station | $9,347 |
 | Laboratory | $4,480 |
 | Other direct | $1,345 |
-| Indirect (10%) | $4,532 |
+| Indirect (10%) | $4,499 |
 
 Why this size:
 
 - **Benchmarks.**
   - ARDC's median grant was about $19K in 2025 and about $17K in 2026; about 30% of proposals were funded in 2025.
-  - Comparable makerspace grants were $11K–$19K: 801 Labs $10.9K, Boston ARC with Artisan's Asylum $19.3K, Artisan's Asylum $19.1K.
-  - Education programs with strong outcomes reached $25K–$46K.
+  - Single-purpose makerspace station grants were $11K–$19K: 801 Labs $10.9K, Boston ARC with Artisan's Asylum $19.3K, Artisan's Asylum $19.1K.
+  - Multi-component education programs reached $25K–$46K (for example, New England Sci-Tech $29.9K–$42.6K as a repeat grantee, and the SCDC Youth Electronics Academy $46.3K). Infrastructure projects ran higher (Computer Deconstruction Lab, $88.7K).
   - A first-time makerspace grant of $62.8K (Bellingham, 2021) was largely returned unspent.
 - **≤ $50K** keeps the award inside ARDC's published small-grant terms. It is also already "substantial" at about 2.5 times the median.
-- **Three components, with stage-gating.** The station and education program are delivered first. The laboratory is scoped to 1–3 concrete features (receive-only observatory, conducted testbed, measurement protocol and datasets), matching ARDC's stated preference for tightly scoped R&D. AI-assisted adaptive experiment design is a modest software deliverable in year one, and closed-loop experimentation at scale is Phase 2.
-- **ARRL Foundation, $2,389:** training and APRS handhelds, an antenna analyzer, antenna-building materials and license manuals. None of these appear in the ARDC budget. Apply in the February 1–28 window, or June 1–30 if you want to cite the ARDC decision.
+- **Three components, with stage-gating.** The station and education program are delivered first. The laboratory is scoped to three core features (receive-only observatory, conducted testbed with sweep runner, measurement protocol and datasets), matching ARDC's stated preference for tightly scoped R&D. Testbed sweeps use classical experiment design. Machine-learning analysis of observatory data is a year-one stretch goal (the Reticulum License restricts ML on Reticulum-generated data), and closed-loop experimentation at scale is Phase 2.
+- **ARRL Foundation, $2,109:** training and APRS handhelds, 2 m antenna-building materials, license manuals and exam-session supplies. No item is requested from both funders. Apply in the February 1–28 window, or June 1–30 if you want to cite the ARDC decision.
 
 ## 7. Build genuine "early investment" now
 
@@ -134,7 +134,7 @@ This gives ARDC "community support" evidence and gives the ARRL Foundation the "
 
 1. **New audiences.** Sandbox's members and event-goers come from software, security, sysadmin and maker backgrounds, the people ARDC wants and traditional clubs rarely reach.
 2. **Networking to radio.** A curriculum that starts with decentralized networking (Reticulum, MeshChat, 44Net) and leads into licensing and digital amateur radio. This is ARDC's stated curriculum priority, and it fills a gap: we found no open curriculum that does this.
-3. **Openness by default.** Self-hosted Forgejo; materials under CC BY-SA; code under MIT/AGPL; datasets with DOIs; a public web SDR.
+3. **Openness by default.** Self-hosted Forgejo; materials under CC BY-SA; code under MIT; datasets under CC BY with DOIs; a public web SDR.
 4. **Reproducible measurement.** A conducted testbed and a receive-only observatory produce public data on Reticulum and LoRa performance in a dense urban setting, where little open data exists.
 5. **Compliance done carefully.** The encryption separation, Part 15 configuration register, control-operator interlocks and published regulatory opinion show reviewers a team that understands the rules.
 6. **Geography and access.** No ARDC grantee in metro Atlanta has been identified, and accessibility is planned for from the start.
@@ -168,5 +168,5 @@ See `09-action-checklist.md` for the dated checklist. The five most urgent actio
 1. Treasurer: send the legal and eligibility details (`templates/treasurer-data-request.md`).
 2. Email ARDC about eligibility and pre-submission feedback.
 3. Board: authorize preparing the application.
-4. Send the instructor call and approach two or three experienced licensed operators about the adviser role.
+4. Send the instructor call and approach two or three experienced licensed operators about the adviser role. A person who is already trustee of another club station cannot be trustee of a new one (47 CFR 97.17(d)), so the trustee may need to be someone else.
 5. Technical Director: book a remote exam session for January 2–4 (the PDK in-person session on January 10 is the backup).

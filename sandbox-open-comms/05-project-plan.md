@@ -73,8 +73,8 @@
 | M3 | Install indoor or portable station; RF exposure evaluation | **W2** Build an RNode | Protocol v1.0 published; testbed assembly | Q1 public lab note |
 | M4 | Station operational; club call sign | **W3** Network design | Testbed ≥6 nodes; observatory online | — |
 | M5 | Operating schedule; on-air net launched | **W4** Radio fundamentals | First parameter sweeps (A1) | Interim report *(if required)* |
-| M6 | Antenna improvements (if approved) | **W5** Antennas; exam session 1 | Field campaign 1 (A3) | Q2 lab note; mid-year review |
-| M7 | Digital modes; logging | **W6** License bootcamp + exam | Orchestrator alpha; adaptive sweeps | — |
+| M6 | Antenna tuning; rooftop proposal to landlord (Phase 2 item) | **W5** Antennas; exam session 1 | Field campaign 1 (A3) | Q2 lab note; mid-year review |
+| M7 | Digital modes; logging | **W6** License bootcamp + exam | Orchestrator alpha; classical sequential sweeps | — |
 | M8 | Public operating events | **W7** On the air | Dataset A1 published (DOI) | — |
 | M9 | Station documentation published | **W8** PCB design (+ assembly session) | Thread D analysis | Q3 lab note |
 | M10 | — | **W9** Measuring networks; exam session 2 | Orchestrator v1.0 | Year-two funding applications |
@@ -87,7 +87,7 @@
 |---|---|---|---|---|---|
 | R1 | FCC license not issued before submission | Medium | Medium | Describe licensing status truthfully. Do not depend on a call sign. Recruit an experienced adviser so the program never depends on a new licensee. | TD |
 | R2 | Landlord denies rooftop or exterior antennas | Medium–High | Medium | Portable and indoor antenna plan; window feedthrough; partner-site and field operation; budget sized for the fallback, with rooftop as an add-on | Board |
-| R3 | Facility not wheelchair accessible | High *(if confirmed)* | High for equity | Portable workshop kits; ≥3 sessions at accessible venues; remote web SDR and Reticulum access; transparent disclosure | Ed. Coordinator |
+| R3 | Facility not wheelchair accessible | Confirmed (Sandbox homepage) | High for equity | Portable workshop kits; ≥3 sessions at accessible venues; remote web SDR and Reticulum access; transparent disclosure | Ed. Coordinator |
 | R4 | Encrypted Reticulum traffic on amateur frequencies by mistake | Low (with controls) | High | Written separation policy; hardware labeling; amateur-band configs reviewed by Trustee; training in W1/W6/W7 | Trustee |
 | R5 | Automated system transmits improperly | Low (with controls) | High | Transmit interlock; conducted-first policy; 97.221-compliant configs only; kill switch; logs | Research Lead |
 | R6 | Part 15 non-compliance of LoRa configurations, or kit distribution treated as device marketing (2.803) | Medium | Medium | Part 15 configuration register; 500 kHz bandwidth or 15.249 power; FCC-authorized boards; participants flash their own boards; conducted testing; published regulatory opinion before W2 | Research Lead |
@@ -114,6 +114,6 @@
 
 - **Equipment endures.** The station and lab hardware stay in service at Sandbox after the grant period.
 - **People endure.** Trained co-instructors become leads, and research apprentices maintain the instruments.
-- **Revenue model.** Sliding-scale workshop fees after year one (the PCB workshop model). Kit sales at cost. Possible club dues. Program activity may attract new Sandbox members.
+- **Revenue model.** Sliding-scale workshop fees after year one, modeled on the pricing advertised for the 2026 PCB workshop. Kit sales at cost, if the regulatory opinion supports take-home kits. Possible club dues. Program activity may attract new Sandbox members.
 - **Diversified funding.** ARRL Foundation, local foundations, and in-kind equipment donations; a possible year-two ARDC continuation request backed by year-one results.
 - **Open materials.** The curriculum and orchestrator are reusable by other hackerspaces, which extends impact beyond Sandbox.

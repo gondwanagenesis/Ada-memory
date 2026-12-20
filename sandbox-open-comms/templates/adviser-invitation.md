@@ -11,7 +11,7 @@ Sandbox, a community hackerspace in Little Five Points, is building a shared ama
 We're looking for someone willing to serve as **adviser and backup station lead**, which could include:
 
 - reviewing our station design, antenna plan, grounding and RF-safety evaluation;
-- serving as (or helping us choose) the trustee for a club station license;
+- serving as (or helping us choose) the trustee for a club station license. FCC rules (47 CFR 97.17(d)) bar anyone who is already trustee of another club station from becoming trustee of a new one; if that applies to you, another licensed member would be trustee while you advise;
 - being an occasional control operator for supervised on-air sessions;
 - mentoring new licensees from our workshops;
 - reviewing our plan for keeping encrypted Reticulum traffic off amateur frequencies.

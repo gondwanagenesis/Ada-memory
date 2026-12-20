@@ -8,28 +8,30 @@
 
 | Component | Amount ($) | Share |
 |---|---:|---:|
-| Personnel (Program Director, adviser stipend, apprentice honoraria, open-source build contract) | 16,380.00 | 32.9% |
-| Component 2: Education program (instructors, workshop hardware and materials, licensing support, access, outreach) | 13,764.20 | 27.6% |
-| Component 1: Community station (equipment, protection, installation) | 9,346.90 | 18.8% |
-| Component 3: Experimental laboratory (observatory, conducted testbed, field kits) | 4,479.94 | 9.0% |
+| Personnel (Program Director, adviser stipend, apprentice honoraria, open-source build contract) | 16,380.00 | 33.1% |
+| Component 2: Education program (instructors, workshop hardware and materials, licensing support, access, outreach) | 13,437.50 | 27.2% |
+| Component 1: Community station (equipment, protection, installation) | 9,346.96 | 18.9% |
+| Component 3: Experimental laboratory (observatory, conducted testbed, field kits) | 4,479.95 | 9.1% |
 | Other direct (regulatory review, club license fee, dissemination) | 1,345.00 | 2.7% |
-| **Total direct** | **45,316.05** | |
-| Indirect at 10% of direct (share of facility, insurance, bookkeeping, contingency) | 4,531.60 | 9.1% |
-| **TOTAL REQUEST** | **49,847.65** | 100% |
+| **Total direct** | **44,989.41** | |
+| Indirect at 10% of direct (share of facility, insurance, bookkeeping, contingency) | 4,498.94 | 9.1% |
+| **TOTAL REQUEST** | **49,488.35** | 100% |
 
-**Why about $50,000.** A first-time applicant should keep the request near the median of comparable makerspace grants while covering three components. The figure:
+**Why about $50,000.** The request is deliberately sized for a first-time applicant that is covering three components. The figure:
 
-- sits above ARDC's 2025–26 median grant (about $17–19K) but within the range of comparable makerspace and education grants ($11K–$46K);
+- is about 2.5 times ARDC's 2025–26 median grant (about $17–19K). It is above single-purpose makerspace station grants ($11K–$19K) and comparable to multi-component education programs (for example, New England Sci-Tech at $29.9K–$42.6K, and the SCDC Youth Electronics Academy at $46.3K). Large infrastructure projects run higher (Computer Deconstruction Lab, $88.7K);
 - stays inside ARDC's published grant terms for awards of $50,000 or less;
 - avoids the scale at which a first-time makerspace grantee has previously struggled (one 2021 makerspace grant of $62.8K was largely returned);
 - leaves room for a results-based Phase 2 request (§7).
 
 **Cost per participant.**
 
+Ten funded workshops of 8–15 people give at most 150 seats. Because the program aims for at least 30% repeat attendance, we project **80–110 unique workshop participants**. People reached through volunteer-led open nights, study groups and exam sessions are counted and reported separately.
+
 | Measure | Basis | Value |
 |---|---|---|
-| Education component only | $13,764 ÷ 120 projected unique participants | about **$115** |
-| Whole program | $49,848 ÷ 120 | about $415 |
+| Education component only | $13,438 ÷ 90 unique workshop participants (midpoint) | about **$150** (about $122 at 110) |
+| Whole program | $49,488 ÷ 90 | about $550 (about $450 at 110) |
 
 The whole-program figure is not a fair per-student cost. The station and laboratory are durable infrastructure that serves later years, the open-curriculum users and the public web SDR audience. Report both figures honestly.
 
@@ -64,31 +66,30 @@ The whole-program figure is not a fair per-student cost. The station and laborat
 | Instruction | Workshop instructors: 10 workshops x 2 instructors @ $300 | 20 | 300.00 | 6,000.00 | plan |
 | Workshop hardware | Shared demo bench: Pi 5 4GB host + 2x Pi 5 1GB transport nodes + 2 of each RNode board type + switch | 1 | 917.00 | 1,044.46 | fetched |
 | Workshop hardware | Loaner RNode pool (20 nodes, mixed Heltec V4 / RAK4631, antennas, cables) | 1 | 838.00 | 954.48 | fetched |
-| Workshop hardware | Participant node kits (FCC-authorized boards; free for reduced-price places, otherwise at cost) | 20 | 53.86 | 1,226.93 | fetched |
+| Workshop hardware | Participant node kits: take-home only if the regulatory opinion supports it, otherwise added to the loaner pool | 20 | 53.86 | 1,226.93 | fetched |
 | Workshop hardware | Consumables: replacement parts, filament, cells, printed handouts | 1 | 400.00 | 455.60 | EST |
-| Workshop materials | Antenna workshop (W5): coax, connectors, element stock, 1:1 balun + wire | 1 | 350.00 | 398.65 | EST |
+| Workshop materials | Antenna workshop (W5): HF wire-antenna and 915 MHz element stock, coax, connectors, 1:1 balun | 1 | 350.00 | 398.65 | EST |
 | Workshop materials | PCB workshop (W8): 30 boards + components | 1 | 450.00 | 512.55 | EST |
 | Workshop materials | SDR teaching set (W4): RTL-SDR Blog V4L kits | 6 | 47.95 | 327.69 | fetched |
 | Workshop materials | Portable soldering irons for off-site workshops (Pinecil V2 + 65 W PD supply) | 6 | 45.99 | 314.30 | fetched |
-| Licensing | FCC application-fee reimbursement for new licensees/upgrades from program | 20 | 45.00 | 900.00 | plan |
-| Licensing | Study materials and exam-session supplies (partner VE team) | 1 | 300.00 | 326.70 | EST |
+| Licensing | FCC application-fee reimbursement for new licensees from the program (upgrades carry no FCC fee) | 20 | 45.00 | 900.00 | plan |
 | Access | Transport cases for portable workshop kits | 3 | 120.00 | 402.84 | EST |
 | Access | Accessible partner-venue fees and local transport for >=3 off-site sessions | 1 | 500.00 | 500.00 | EST |
 | Outreach | Printing, event listings, signage | 1 | 400.00 | 400.00 | EST |
-| | **Subtotal: Education** | | | **13,764.20** | |
+| | **Subtotal: Education** | | | **13,437.50** | |
 
 #### Station
 
 | Category | Item | Qty | Unit ($) | Line total incl. tax & shipping ($) | Price source |
 |---|---|---:|---:|---:|---|
-| HF | Icom IC-7300MK2 100 W HF/6 m transceiver (built-in tuner, USB audio/CAT) | 1 | 1,349.95 | 1,510.59 | fetched |
-| HF | Icom IC-705 portable all-band transceiver (for accessible-venue and field teaching) | 1 | 1,349.95 | 1,510.59 | regular |
+| HF | Icom IC-7300MK2 100 W HF/6 m transceiver (built-in tuner, USB audio/CAT) | 1 | 1,349.95 | 1,510.60 | fetched |
+| HF | Icom IC-705 portable all-band transceiver (for accessible-venue and field teaching) | 1 | 1,349.95 | 1,510.60 | regular |
 | HF | LDG Z-100Plus automatic tuner (for IC-705) | 1 | 199.99 | 223.79 | fetched |
-| VHF/UHF | Yaesu FTM-150R dual-band FM base/mobile | 1 | 349.95 | 391.59 | regular |
+| VHF/UHF | Yaesu FTM-150R dual-band FM base/mobile | 1 | 349.95 | 391.60 | regular |
 | VHF/UHF | Comet GP-3 2 m/70 cm base antenna | 1 | 108.95 | 121.92 | fetched |
-| Antennas | Par EndFedz EF-80-10-JR end-fed half-wave (no-rooftop station antenna) | 1 | 189.95 | 212.55 | fetched |
+| Antennas | Par EndFedz EF-80-10-JR end-fed half-wave (no-rooftop station antenna) | 1 | 189.95 | 212.56 | fetched |
 | Antennas | Chameleon MPAS Lite portable vertical (field and partner venues) | 1 | 303.96 | 340.13 | fetched |
-| Antennas | Portable tripod + fiberglass mast | 1 | 199.95 | 223.74 | EST |
+| Antennas | Portable tripod + fiberglass mast | 1 | 199.95 | 223.75 | EST |
 | Feed line | LMR-400-class coax 100 ft with PL-259 | 1 | 304.95 | 341.24 | fetched |
 | Feed line | RG-8X-class coax 100 ft with PL-259 | 2 | 119.95 | 268.45 | fetched |
 | Feed line | PL-259 connectors | 8 | 3.49 | 31.24 | fetched |
@@ -99,22 +100,22 @@ The whole-program figure is not a fair per-student cost. The station and laborat
 | Power | Samlex SEC-1235M 30 A 13.8 V supply | 1 | 224.70 | 251.44 | fetched |
 | Power | West Mountain RIGrunner 4005-C DC distribution | 1 | 92.95 | 104.01 | fetched |
 | Power | Anderson Powerpole PP30 25-pair kits | 2 | 31.99 | 71.59 | fetched |
-| Power | Bioenno 20 Ah LiFePO4 battery + 6 A charger (portable/field) | 1 | 227.94 | 255.06 | fetched |
+| Power | Bioenno 20 Ah LiFePO4 battery + 6 A charger (portable/field) | 1 | 227.94 | 255.07 | fetched |
 | Test | NanoVNA-H4 vector network analyzers (also W5) | 2 | 109.95 | 246.07 | fetched |
 | Test | Diamond SX-200 SWR/power meter | 1 | 93.95 | 105.13 | fetched |
-| Test | Palstar DL1500 dummy load | 1 | 289.95 | 324.45 | fetched |
+| Test | Palstar DL1500 dummy load | 1 | 289.95 | 324.46 | fetched |
 | Computers | Refurbished mini-PCs for 2 operating positions (OptiPlex 7070 Micro class) | 2 | 309.99 | 693.76 | snippet |
-| Computers | 1500 VA sine-wave UPS | 1 | 239.95 | 268.50 | snippet |
+| Computers | 1500 VA sine-wave UPS | 1 | 239.95 | 268.51 | snippet |
 | Computers | Gigabit switch | 1 | 27.99 | 31.32 | snippet |
-| Storage/safety | Lockable steel equipment cabinet + freight | 1 | 635.00 | 710.56 | fetched |
+| Storage/safety | Lockable steel equipment cabinet + freight | 1 | 635.00 | 710.57 | fetched |
 | Storage/safety | Class C-rated extinguisher at operating position | 1 | 76.49 | 85.59 | snippet |
-| | **Subtotal: Station** | | | **9,346.87** | |
+| | **Subtotal: Station** | | | **9,346.96** | |
 
 #### Laboratory
 
 | Category | Item | Qty | Unit ($) | Line total incl. tax & shipping ($) | Price source |
 |---|---|---:|---:|---:|---|
-| Observatory | KiwiSDR 2 public web SDR (0-30 MHz) | 1 | 395.00 | 442.00 | fetched |
+| Observatory | KiwiSDR 2 public web SDR (0-30 MHz) | 1 | 395.00 | 442.01 | fetched |
 | Observatory | RX-888 MkII direct-sampling SDR (WSPR/FT8 multi-band reception) | 1 | 175.00 | 195.82 | snippet |
 | Observatory | HF receive antenna + GPS antenna for observatory | 1 | 120.00 | 134.28 | EST |
 | Observatory | Front-end protection / filters | 1 | 80.00 | 89.52 | EST |
@@ -127,11 +128,11 @@ The whole-program figure is not a fair per-student cost. The station and laborat
 | Testbed | Shielded enclosures (die-cast + RF gasket) | 8 | 45.00 | 410.04 | EST |
 | Testbed | SMA cables and adapters | 1 | 200.00 | 227.80 | EST |
 | Testbed | Testbed controller: Pi 5 4GB + 2x Pi 5 1GB + PSUs + microSD | 1 | 298.70 | 340.22 | fetched |
-| Testbed | tinySA Ultra+ spectrum analyzer (levels, leakage, Part 15 checks) | 1 | 219.95 | 246.12 | fetched |
+| Testbed | tinySA Ultra+ spectrum analyzer (levels, leakage, Part 15 checks) | 1 | 219.95 | 246.13 | fetched |
 | Field | Field measurement kits: T-Beam Supreme w/ GPS + 18650 + whip + case | 3 | 100.91 | 344.81 | fetched |
 | Field | Outdoor 915 MHz antenna (<= 6 dBi) + jumper for fixed node | 1 | 89.97 | 100.68 | EST |
 | Field | USB hubs, mounting hardware | 1 | 60.00 | 68.34 | EST |
-| | **Subtotal: Laboratory** | | | **4,479.93** | |
+| | **Subtotal: Laboratory** | | | **4,479.95** | |
 
 #### Other direct
 
@@ -142,10 +143,9 @@ The whole-program figure is not a fair per-student cost. The station and laborat
 | Dissemination | Presenting results at a regional hamfest / workshop (table, printing, travel) | 1 | 300.00 | 300.00 | EST |
 | | **Subtotal: Other direct** | | | **1,345.00** | |
 
-
-| | **Total direct** | | | **45,316.05** | |
-| | **Indirect (10%)** | | | **4,531.60** | |
-| | **TOTAL REQUEST** | | | **49,847.65** | |
+| | **Total direct** | | | **44,989.41** | |
+| | **Indirect (10%)** | | | **4,498.94** | |
+| | **TOTAL REQUEST** | | | **49,488.35** | |
 
 ## 4. Justification by component
 
@@ -159,7 +159,7 @@ The whole-program figure is not a fair per-student cost. The station and laborat
   - publishing materials.
 
   This is deliberately modest: day-to-day delivery relies on paid instructors and member volunteers. **The board sets the rate and hours. The Program Director does not approve their own invoices** (`05-project-plan.md` §3).
-- **Station Trustee and adviser stipend, $1,200** ($100/month). Pays an experienced licensed operator for station design review, the RF exposure evaluation and mentoring. On-air control operation is **unpaid volunteer activity**, which avoids pecuniary-interest questions under 47 CFR 97.113.
+- **Station Trustee and adviser stipend, $1,200** ($100/month). Pays an experienced licensed operator for station design review, the RF exposure evaluation and mentoring. On-air control operation is **unpaid volunteer activity**, which reduces pecuniary-interest questions under 47 CFR 97.113. The stipend itself is among the questions put to the regulatory opinion.
 - **Research apprentice honoraria, $1,500** (6 × $250). Paid on completion of a lab note that follows the published measurement protocol. This rewards participants who progress from the education pathway into research and lowers the barrier for people who cannot volunteer unpaid time.
 - **Open-source build pipeline contract, $1,200** (fixed price). Extends Sandbox's existing automated Reticulum MeshChat build pipeline:
   - track upstream MeshChat releases automatically (builds are currently pinned to an April 2026 upstream commit);
@@ -167,20 +167,20 @@ The whole-program figure is not a fair per-student cost. The station and laborat
   - add a license file and documentation;
   - report fixes upstream.
 
-### Component 2: Education ($13,764)
+### Component 2: Education ($13,438)
 
-- **Instructors, $6,000:** 10 workshops × 2 instructors × $300. Each payment covers about 10–12 hours (preparation, delivery, setup, follow-up), roughly $25–30 per hour.
+- **Instructors, $6,000:** 10 workshops × 2 instructors × $300. Each payment covers about 9–12 hours (about 3 of preparation, 3–4 of delivery, 1–2 of setup and teardown, 1–2 of follow-up), roughly $25–33 per hour.
 - **Workshop networking hardware, $3,681.** Breakdown:
   - a reusable demo bench (Raspberry Pi transport nodes plus two of each supported RNode board type), $917;
   - a 20-node loaner pool that stays Sandbox property, $838;
-  - 20 participant node kits at about $54, free for reduced-price places and otherwise sold at cost (sales revenue is recycled into replacement kits and reported);
+  - 20 participant node kits at about $54. They become take-home kits (free for reduced-price places, otherwise at cost) **only if** the budgeted regulatory opinion supports that model; otherwise they join the loaner pool. Each board's FCC authorization is verified before purchase;
   - consumables.
 - **Other workshop materials, $1,553:**
-  - antenna-building stock (W5);
+  - HF wire-antenna and 915 MHz antenna-building stock (W5; 2 m builds are in the ARRL request);
   - a 30-board PCB run with components (W8);
   - six RTL-SDR receivers for W4, later shared with the observatory;
   - six portable soldering irons for off-site workshops.
-- **Licensing support, $1,227.** FCC application-fee reimbursement ($45 each) for up to 20 participants who earn or upgrade a license through the program, plus study materials and exam-session supplies. This follows ARDC's guidance that the strongest education projects "provide everything a participant needs."
+- **Licensing support, $900.** FCC application-fee reimbursement ($45 each) for up to 20 participants who earn a **new** license through the program (upgrades carry no FCC fee). Study materials, license manuals and exam-session supplies are requested from the ARRL Foundation instead. Together they follow ARDC's guidance that the strongest education projects "provide everything a participant needs."
 - **Accessible delivery, $903:** transport cases for portable kits, plus fees and local transport for at least three sessions at accessible partner venues. Sandbox's facility is not wheelchair accessible.
 - **Outreach, $400:** printing, listings, signage.
 
@@ -232,7 +232,7 @@ The whole-program figure is not a fair per-student cost. The station and laborat
 - **Club station FCC fee, $45.**
 - **Dissemination, $300:** presenting results at a regional hamfest or workshop.
 
-### Indirect ($4,532, 10%)
+### Indirect ($4,499, 10%)
 
 Covers a share of facility rent, utilities and internet; an insurance rider for antenna work and off-site workshops *(confirm with carrier)*; bookkeeping; and contingency. ARDC allows up to 20%. The rest of the program's real facility cost is contributed by Sandbox (§5).
 
@@ -252,20 +252,21 @@ Covers a share of facility rent, utilities and internet; an insurance rider for 
 
 ## 6. ARRL Foundation request (complementary, ≤ $3,000)
 
-**Program:** ARRL Foundation general grant. Window **February 1–28, 2027** (alternative: June 1–30, 2027). **Project:** "Licensing Pathway and Hands-On Operating Kit." It covers items deliberately **excluded from the ARDC budget**, so there is no overlap.
+**Program:** ARRL Foundation general grant. Window **February 1–28, 2027** (alternative: June 1–30, 2027). **Project:** "Licensing Pathway and Hands-On Operating Kit." No item is requested from both funders.
 
 | Item | Qty | Unit ($) | Total ($) | Source |
 |---|---:|---:|---:|---|
 | Yaesu FT-65R dual-band training handhelds (supervised operating, license-class demos) | 4 | 124.95 | 499.80 | fetched |
 | BTECH UV-PRO handhelds with KISS TNC (APRS and AX.25 packet: an introduction to digital amateur networking) | 2 | 197.89 | 395.78 | fetched |
-| RigExpert AA-55 Zoom antenna analyzer (beginner antenna workshops) | 1 | 249.95 | 249.95 | fetched |
-| Antenna-building materials (2 m tape-measure Yagi / J-pole builds) | 15 | 20.00 | 300.00 | EST |
+| 2 m antenna-building materials (tape-measure Yagi / J-pole builds in license classes) | 15 | 20.00 | 300.00 | EST |
 | License manuals (current Technician/General pools) for the lending library | 10 | 33.00 | 330.00 | EST |
 | Spare batteries and speaker-mics for training handhelds | 1 | 150.00 | 150.00 | EST |
 | Weatherproof carrying case for field kit | 1 | 120.00 | 120.00 | EST |
-| Sales tax (8.9%) and shipping (3%) on the above | | | 243.42 | calc |
+| Sales tax (8.9%) and shipping (3%) on the above | | | 213.68 | calc |
 | Exam-session support at accessible venues (printing, signage) | 1 | 100.00 | 100.00 | EST |
-| **Total ARRL Foundation request** | | | **2,388.95** | |
+| **Total ARRL Foundation request** | | | **2,109.26** | |
+
+ARRL-funded antenna builds are measured with the NanoVNAs in the ARDC budget.
 
 Notes:
 
@@ -299,11 +300,12 @@ Ask Ham Radio Outlet Atlanta for a consolidated quote on the radio items. A sing
 
 ## 9. If ARDC invites a larger scope
 
-Items removed to reach about $50K can be restored, about $7,400 in total:
+Items removed to reach about $50K can be restored, about $7,800 in total:
 
-- 15% indirect instead of 10% (+$2,300);
+- 15% indirect instead of 10% (+$2,250);
 - 480 Program Director hours instead of 416 (+$1,920);
 - a dedicated observatory host;
+- study materials and exam supplies (now requested from ARRL);
 - monitors;
 - an antenna analyzer;
 - five more participant kits;

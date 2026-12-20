@@ -6,7 +6,7 @@
 
 Dear [Name],
 
-I'm writing on behalf of Sandbox, a community hackerspace in Little Five Points, Atlanta. We're applying to Amateur Radio Digital Communications (ARDC) for funding to set up a community amateur radio station, expand our Reticulum and decentralized-networking workshops, and run an open experimental communications lab. Our goal is to bring Atlanta's software, maker and university communities into amateur radio.
+I'm writing on behalf of Sandbox, a community hackerspace in Little Five Points, Atlanta. We're applying to Amateur Radio Digital Communications (ARDC) for funding to set up a community amateur radio station, launch a structured workshop series on decentralized networking and amateur radio that builds on our published Reticulum tutorial, and run an open experimental communications lab. Our goal is to bring Atlanta's software, maker and university communities into amateur radio.
 
 [Organization] is a natural partner because [REASON: e.g., "your VE team runs free exam sessions in the area", "your club mentors new hams", "your venue is accessible and we want to hold workshops where everyone can attend"].
 

@@ -20,15 +20,15 @@
 | EIN | [[EIN]] |
 | Address | 483 Moreland Ave NE, 3rd floor, Atlanta, GA 30307 |
 | Website | https://sandboxatl.org/ · finances: https://opencollective.com/sandbox-atl · code: https://git.sandboxatl.org/sbx |
-| Amount requested | **$49,848** |
+| Amount requested | **$49,488** |
 | Project period | 12 months from award [[anticipated June 2027 – May 2028]] |
 | Project lead | [[NAME]], Program Director / Technical Director, [[call sign and license class as shown in FCC ULS on the submission date, or "Technician/General examinations taken [DATE], license pending"]] |
 | Authorized signatory | [[NAME, TITLE]] |
-| Other funding requested | ARRL Foundation general grant, $2,389, for non-overlapping items ([[pending / planned Feb 2027]]) |
+| Other funding requested | ARRL Foundation general grant, $2,109 ([[pending / planned Feb 2027]]). No item is requested from both funders. |
 
 ## Project summary (≈150 words)
 
-Sandbox is a member-run hackerspace in Atlanta's Little Five Points. Since opening in December 2024, it has grown to 47 monthly supporters and hosts dozens of free public technical events, from digital-security clinics to repair days. Its members already run self-hosted infrastructure, publish a Reticulum mesh-networking tutorial, operate public Reticulum nodes, and maintain an automated pipeline that builds Linux releases of Reticulum MeshChat.
+Sandbox is a member-run hackerspace in Atlanta's Little Five Points. Since opening in December 2024, it has grown to 47 monthly supporters and hosts dozens of free public technical events, from digital-security clinics to repair days. Its members already run self-hosted infrastructure, publish a Reticulum mesh-networking tutorial with a public Reticulum page, and maintain an automated pipeline that builds Linux releases of Reticulum MeshChat.
 
 What Sandbox lacks is the radio layer. This project adds three things:
 
@@ -47,7 +47,7 @@ Sandbox is a community hackerspace on the third floor of the Hartz Building at 4
 **Legal and governance**
 
 - Sandbox opened to the public in December 2024 and is a program of [[Technology Empowerment Lab, Inc., a Georgia nonprofit corporation (confirm wording and status)]].
-- Members run day-to-day activity through member-led "initiatives." The board of Technology Empowerment Lab sets core rules, manages funds and contracts, and holds the lease.
+- Members run day-to-day activity through member-led "initiatives." The board of Technology Empowerment Lab sets core rules, manages funds and contracts, and is responsible for rent.
 
 **Access and membership**
 
@@ -65,13 +65,13 @@ Sandbox is a community hackerspace on the third floor of the Hartz Building at 4
   - workshops on Linux, 3D printing, soldering and live coding.
 
   In April 2025 Sandbox hosted CounterSpy, a free two-day public security conference.
-- **Self-hosted infrastructure.** Members administer their own services: a Forgejo code forge (git.sandboxatl.org) with its own CI runners and container registry, a wiki, file sharing and single sign-on. They also maintain a donated server rack at the space.
+- **Self-hosted infrastructure.** Members administer their own services: a Forgejo code forge (git.sandboxatl.org) with its own CI runners and container registry, a wiki, and a Nextcloud file-sharing and calendar service. They also maintain a donated server rack at the space.
 - **Reticulum and decentralized networking.**
   - Sandbox published a tutorial, *Using Reticulum with MeshChat* (CC BY 4.0), and runs a public NomadNet page on the Reticulum network.
   - [[CONFIRM OPERATOR, then include: "Sandbox also operates a Reticulum propagation node and a LoRa node at its site."]]
-  - Since June 2026, Sandbox's automated build pipeline has published 13 Linux releases of Reticulum MeshChat that track the latest Reticulum libraries, downloaded 280 times.
+  - Since June 2026, Sandbox's automated build pipeline has published 13 Linux releases of Reticulum MeshChat that track the latest Reticulum libraries. They had been downloaded about 300 times by December 2026 [[update count on submission day]].
   - [[INCLUDE ONLY IF DOCUMENTED: "Members have taught [N] Reticulum classes to [N] participants since [DATE]."]]
-- **Fabrication.** The Fabrication initiative maintains 3D printers, a resin printer and electronics benches used for enclosures and fixtures.
+- **Fabrication.** The member-funded Fabrication initiative maintains working 3D printers (Ender 3 V2, TAZ 5) plus embroidery and sticker-cutting equipment. The program will use the printers for node enclosures and test fixtures.
 
 **Finances** [[treasurer to approve wording]]. Sandbox publishes its finances openly on Open Collective. According to that public, unaudited ledger, in 2026 (through December 19) Sandbox recorded about $48,500 in income and about $68,400 in expenses.
 
@@ -80,7 +80,7 @@ Sandbox is a community hackerspace on the third floor of the Hartz Building at 4
 
 ## 2. Why do you want to do this project?
 
-**The problem.** Atlanta has a large community of software engineers, security researchers, system administrators, students and makers. Many of them are already experimenting with off-grid and decentralized communications: Reticulum, LoRa mesh networks, software-defined radio. Yet few of them ever encounter amateur radio. Sandbox sees this gap first-hand. Its members build networks, self-host services and publish Reticulum tools, but **no one at Sandbox is known to hold an amateur license, and there is no station, club or path into the hobby.**
+**The problem.** Atlanta has a large community of software engineers, security researchers, system administrators, students and makers. Many of them are already experimenting with off-grid and decentralized communications: Reticulum, LoRa mesh networks, software-defined radio. Yet few of them ever encounter amateur radio. Sandbox sees this gap first-hand. Its members build networks, self-host services and maintain builds of Reticulum tools. But Sandbox has **no amateur station, no club, and no path into the hobby**, and [[confirm: few or none]] of its members hold amateur licenses.
 
 The gap matters beyond Sandbox in three ways.
 
@@ -92,11 +92,11 @@ The gap matters beyond Sandbox in three ways.
    Newcomers need a place to learn where Part 15 ends, where Part 97 begins, and what a license makes possible.
 3. **Evidence.** Reticulum has excellent protocol documentation but very little open, reproducible performance data from real urban deployments. Community advice about link distances and radio settings is mostly anecdotal.
 
-**Why funding is needed.** Sandbox's member dues cover its facility. They cannot also buy an amateur station, protection and test equipment, pay instructors, or build a measurement lab. Without dedicated funding these activities would stay scattered and volunteer-limited. With it, Sandbox can run them as a structured, documented, permanent program.
+**Why funding is needed.** Sandbox's member dues and office-space rental income go to the facility itself (rent, utilities and internet). They cannot also buy an amateur station, protection and test equipment, pay instructors, or build a measurement lab. Without dedicated funding these activities would stay scattered and volunteer-limited. With it, Sandbox can run them as a structured, documented, permanent program.
 
 **Who benefits.**
 
-- Atlanta-area technologists, students and makers who would not find a traditional radio club. We project 100–150 unique participants in year one.
+- Atlanta-area technologists, students and makers who would not find a traditional radio club. We project 80–110 unique participants in the funded workshops in year one. Others reached through volunteer-led open nights, study groups and exam sessions are counted separately.
 - New licensees and their mentors.
 - Other hackerspaces and clubs that reuse the open curriculum.
 - The Reticulum and amateur communities, through open datasets, a public web SDR, and improved MeshChat builds.
@@ -129,17 +129,17 @@ A participant can enter through an introductory networking workshop, build a nod
 
 ### Component 2: Open decentralized-networking and radio curriculum
 
-Ten funded workshops (about 3 hours each, 8–15 participants, two paid instructors), free or pay-what-you-can, with reduced-price take-home hardware:
+Ten funded workshops (about 3 hours each, 8–15 participants, two paid instructors), free or pay-what-you-can. Hardware is provided as loaners. Take-home kits (free for reduced-price places) are offered only if the regulatory opinion described below supports that model.
 
 | # | Workshop | Leaves participants with… |
 |---|---|---|
 | W1 | Decentralized networking and Reticulum: first steps | MeshChat installed; a first message on Sandbox's Reticulum network |
 | W2 | Build a LoRa node (RNode) | A node they flashed and configured themselves, with Part 15-compliant settings |
-| W3 | Designing Reticulum networks, with 44Net | A Raspberry Pi transport node; a multi-hop network connected through ARDC's 44Net Connect |
+| W3 | Designing Reticulum networks, with 44Net | Hands-on configuration of a Raspberry Pi transport node (reusable bench kit); a multi-hop network connected to the Internet through ARDC's 44Net Connect, with the tunnel held by the club's licensed operator |
 | W4 | Radio fundamentals: spectrum, propagation and link budgets | Hands-on SDR reception; a link budget for their own node |
 | W5 | Antennas you can build and measure | A home-built antenna measured on a vector network analyzer |
-| W6 | Get licensed: Technician bootcamp and exam session | Exam preparation and a partner VE session; FCC fee reimbursed for passers |
-| W7 | On the air: station operating and HF digital modes | First contacts on voice and FT8; APRS and packet basics |
+| W6 | Get licensed: Technician bootcamp and exam session | Exam preparation and a partner VE session; FCC fee reimbursed for new licensees |
+| W7 | On the air: station operating and HF digital modes | First contacts on voice and FT8; APRS and packet basics (handhelds requested from the ARRL Foundation; otherwise demonstrated with the base station and a software TNC) |
 | W8 | From schematic to board: an RF carrier PCB | A KiCad design, fabricated and assembled |
 | W9 | Measuring networks: reproducible experimental methods | Training on the lab protocol; a first data contribution |
 | W10 | Contributing to open source, plus a research showcase | Upstream contributions; apprentices present lab notes |
@@ -159,7 +159,7 @@ Alongside the funded series, volunteers run:
 
 ### Component 3: Open measurement lab
 
-The lab turns hands-on activity into public, reproducible data. It is scoped to three deliverables.
+The lab turns hands-on activity into public, reproducible data. It is scoped to three core deliverables, with clearly marked stretch goals that depend on volunteer capacity.
 
 1. **Receive-only observatory.** A KiwiSDR public web SDR plus a wideband SDR running continuous WSPR/FT8 reception (reporting to WSPRnet and PSKReporter) and calibrated HF noise-floor measurement at an urban site. Receiving needs no license, so it runs unattended around the clock.
 2. **Conducted testbed.** Up to eight RNodes are cabled together through fixed and programmable attenuators inside shielded enclosures. This gives repeatable, adjustable path loss without radiating. An open-source orchestrator, released under the MIT license, runs parameter sweeps (spreading factor, bandwidth, coding rate, power, topology). It records full provenance (software, firmware, configuration) and measures:
@@ -171,11 +171,11 @@ The lab turns hands-on activity into public, reproducible data. It is scoped to 
 
 **Automation and AI, with guardrails.**
 
-- **Machine learning** is used only on observatory data, to flag unusual signals and interference for human review.
+- **Machine learning** is a year-one stretch goal, used only on observatory data to flag unusual signals and interference for human review.
 - **Testbed sweeps** use classical sequential design of experiments. Reticulum's license restricts using the software to create machine-learning training datasets, and we will consult its author before applying ML to data generated with Reticulum.
-- **No software ever keys an amateur transmitter.** Unattended operation is limited to receive-only systems, the cabled testbed, documented Part 15 configurations, and the automatic-control segments that 47 CFR 97.221 and 97.203 permit. Any other amateur transmission requires a licensed control operator to arm it.
+- **No lab software keys an amateur transmitter** unless a licensed control operator has armed it, or under a Trustee-approved automatic-control configuration permitted by 47 CFR 97.221 or 97.203. Unattended operation is otherwise limited to receive-only systems, the cabled testbed and documented Part 15 configurations.
 
-**Stretch goal.** A public technical note on what a regulation-compliant use of Reticulum on amateur frequencies could look like:
+**Stretch goals.** Machine-learning flagging of observatory data, a second field campaign, and a public technical note on what a regulation-compliant use of Reticulum on amateur frequencies could look like:
 
 - unencrypted, single-hop PLAIN traffic;
 - signed announces;
@@ -186,7 +186,7 @@ It will be reviewed by our adviser and shared with the Reticulum developers.
 
 ### Regulatory separation (summary)
 
-- All encrypted Reticulum traffic (messaging, links, access-controlled interfaces) stays on unlicensed Part 15 links and on wired or Internet links, including 44Net.
+- All encrypted Reticulum traffic (messaging, links, access-controlled interfaces) stays on unlicensed Part 15 links and on wired or Internet links. Use of 44Net addresses follows the 44Net acceptable-use policy, which we will confirm with ARDC.
 - Nothing is bridged from those networks onto amateur frequencies.
 - Any Reticulum use on amateur frequencies is unencrypted, identified, single-hop, under a licensed control operator, and approved by the Station Trustee.
 - Over-the-air LoRa follows a documented Part 15 configuration register (500 kHz bandwidth with power and antenna limits per 15.247, or 15.249 power levels).
@@ -204,14 +204,14 @@ It will be reviewed by our adviser and shared with the Reticulum developers.
 | 5–6 | Weekly net; operating sessions | W4, W5; exam session 1 | First parameter sweeps; field campaign 1 |
 | 7–8 | Digital modes; public operating events | W6 (exam), W7 | Orchestrator alpha; first dataset published with DOI |
 | 9–10 | Station handbook | W8, W9; exam session 2 | Field campaign 2; orchestrator v1.0 |
-| 11–12 | Annual inventory | W10 showcase; curriculum v1.0 published | Annual technical report; datasets; stretch technical note |
+| 11–12 | Annual inventory | W10 showcase; curriculum v1.0 published | Annual technical report; datasets; stretch goals if capacity allows |
 
 ### How we will know we succeeded (year-one targets)
 
 | Measure | Target |
 |---|---|
 | Funded workshops delivered (with published materials) | 10 |
-| Unique participants | 100–150 |
+| Unique participants in funded workshops | 80–110 |
 | Participants new to amateur radio | ≥ 60% |
 | New licenses or upgrades associated with the program | ≥ 15 |
 | Participants attending two or more workshops | ≥ 30% |
@@ -247,12 +247,12 @@ We will report these figures, with participant numbers collected through a minim
 
 | ARDC priority or criterion | How this project responds |
 |---|---|
-| **Open-source education:** "incorporating amateur radio into computer networking… ideally integrating 44Net" | The curriculum starts from decentralized networking (Reticulum, LoRa) and leads into licensing and digital amateur radio. W3 teaches 44Net and connects the lab through 44Net Connect. |
+| **Open-source curriculum:** "incorporating amateur radio into computer networking and computer programming, ideally integrating the utilization of 44Net address space" | The curriculum starts from decentralized networking (Reticulum, LoRa) and leads into licensing and digital amateur radio. W3 teaches 44Net and connects the lab through 44Net Connect. |
 | **Hands-on projects for radio clubs and maker organizations** | The program is hosted by a makerspace. A station, node-building, antenna and PCB workshops, and a measurement lab are all hands-on. |
 | **Learning, Experimenting, Doing** | Learning: the curriculum. Experimenting: SDRs, Raspberry Pis, kits, citizen-science data. Doing: the station, the club and on-air operation. |
 | **New audiences** ("projects that introduce new audiences to amateur radio, such as those in makerspaces") | The audience is software, security, sysadmin and maker communities, most of them new to amateur radio. |
 | **Research and development with real users** | Datasets and the orchestrator answer practical questions for Reticulum and LoRa users. Improved MeshChat Linux builds serve existing downloaders. |
-| **Measurable impact** | Specific targets (§3), cost per education participant of about $115, and public reporting. |
+| **Measurable impact** | Specific targets (§3), an education cost of about $150 per unique workshop participant, and public reporting. |
 | **Geography** | We have not found an ARDC grantee in metro Atlanta. Little Five Points sits between Fulton and DeKalb counties. |
 | **Sustainability** | The equipment stays in service, trained co-instructors become leads, and open materials outlive the grant (§8). |
 
@@ -275,7 +275,7 @@ We will report these figures, with participant numbers collected through a minim
 | Curriculum: slides, handouts, lab guides, bills of materials | CC BY-SA 4.0 | git.sandboxatl.org, plus a public mirror |
 | Orchestrator, analysis code, build-pipeline improvements | MIT (compatible with MeshChat's MIT license and with Reticulum's license) | git.sandboxatl.org, plus a public mirror |
 | Observatory data | CC BY 4.0 | Zenodo (DOI) and live dashboard |
-| Datasets generated with Reticulum | Open license chosen after consulting the Reticulum author, with notice of its license conditions | Zenodo (DOI) |
+| Datasets generated with Reticulum | CC BY 4.0, with a notice of the Reticulum License conditions; we will brief the Reticulum author before publication | Zenodo (DOI) |
 | PCB designs | CERN-OHL-S | git.sandboxatl.org |
 | Regulatory opinion, technical notes, reports | CC BY 4.0 | sandboxatl.org |
 
@@ -288,24 +288,24 @@ Nothing produced with ARDC funds will be paywalled or proprietary. Sandbox's sel
 | Component | Amount |
 |---|---:|
 | Personnel: Program Director (416 h @ $30), Trustee/adviser stipend, apprentice honoraria, build-pipeline contract | $16,380 |
-| Education: instructors (20 × $300), workshop hardware and materials, licensing support, accessible delivery, outreach | $13,764 |
+| Education: instructors (20 × $300), workshop hardware and materials, FCC fee reimbursement, accessible delivery, outreach | $13,438 |
 | Station: transceivers, antennas, feed line, protection and electrician, power, test equipment, computers, storage and safety | $9,347 |
 | Lab: observatory (web SDR, wideband SDR), conducted testbed, field kits | $4,480 |
 | Other direct: regulatory opinion (published), club license fee, dissemination | $1,345 |
-| Indirect at 10% of direct: facility share, insurance, bookkeeping, contingency | $4,532 |
-| **Total** | **$49,848** |
+| Indirect at 10% of direct: facility share, insurance, bookkeeping, contingency | $4,499 |
+| **Total** | **$49,488** |
 
 **Cost basis.** Prices were checked December 2026 from US vendors and include 8.9% Atlanta sales tax and shipping. [[Replace estimates with quotes; attach the HRO Atlanta quote if obtained.]]
 
 **What Sandbox contributes.** Sandbox contributes the facility beyond the 10% indirect share, existing fabrication and electronics equipment, self-hosted infrastructure, and about 400 volunteer hours.
 
-**Other funding.** A complementary $2,389 request to the ARRL Foundation [[pending / planned]] covers training and APRS handhelds, an antenna analyzer, antenna-building materials and license manuals. **None of these items is in this budget.** [[Add the member-funded "Open Communications Lab" campaign total, if launched.]]
+**Other funding.** A complementary $2,109 request to the ARRL Foundation [[pending / planned]] covers training and APRS handhelds, 2 m antenna-building materials, license manuals and exam-session supplies. **No item is requested from both funders.** [[Add the member-funded "Open Communications Lab" campaign total, if launched.]]
 
 ### Sustainability
 
 - **Equipment.** The station and lab equipment stay in service at Sandbox under an inventory and loan register.
 - **People.** Co-instructors trained in year one lead future workshops, and research apprentices maintain the instruments.
-- **Revenue.** After year one, workshops move to Sandbox's established sliding-scale model, with reduced-price places kept. Kit sales at cost recycle into hardware.
+- **Revenue.** After year one, workshops move to sliding-scale pricing of the kind Sandbox advertised for its 2026 PCB workshop, with reduced-price places kept. If take-home kits are offered, sales at cost recycle into hardware.
 - **Membership.** The club and the program are expected to attract new members.
 - **Continuation.** Any follow-on request will rest on year-one results, for example a rooftop antenna once approved, closed-loop experimentation at larger scale, or a train-the-trainer program for other hackerspaces.
 

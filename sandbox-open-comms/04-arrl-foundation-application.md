@@ -22,12 +22,12 @@
 | Club call sign | [[Club call sign, if issued]] |
 | Address | 483 Moreland Ave NE, 3rd floor, Atlanta, GA 30307 |
 | Contact | [[NAME, CALL SIGN]] |
-| Amount requested | **$2,389** |
-| Project period | [[March 2027 – February 2028]] |
+| Amount requested | **$2,109** |
+| Project period | [[May 2027 – April 2028]] (notification comes about one month after the window closes) |
 
 ## Project summary
 
-Sandbox is a member-run hackerspace in Atlanta's Little Five Points whose members work in software, security, networking and electronics. Many of them already experiment with LoRa mesh networks and software-defined radio, but few have ever held an amateur license.
+Sandbox is a member-run hackerspace in Atlanta's Little Five Points whose members and visitors work in software, security, networking and electronics. Some already experiment with decentralized networking. Sandbox publishes a Reticulum mesh-networking tutorial and builds MeshChat releases. But [[confirm: few or none]] of its members hold an amateur license.
 
 We are launching a licensing pathway that takes these newcomers from first contact to licensed operation:
 
@@ -36,11 +36,11 @@ We are launching a licensing pathway that takes these newcomers from first conta
 - antenna-building workshops;
 - an introduction to digital amateur networking through APRS and AX.25 packet.
 
-This request funds the **hands-on equipment for that pathway**: training handhelds, APRS/packet-capable handhelds, a beginner-friendly antenna analyzer, antenna-building materials and a lending library of license manuals. All of it stays with the club for future cohorts.
+This request funds the **hands-on equipment for that pathway**: training handhelds, APRS/packet-capable handhelds, 2 m antenna-building materials, exam-session supplies and a lending library of license manuals. All of it stays with the club for future cohorts.
 
 ## Need
 
-Sandbox's members and visitors are the audience amateur radio wants to reach: technically skilled, curious, and mostly unfamiliar with the hobby. Getting licensed is not their main obstacle; most can study for the exam on their own. **The obstacle is what comes before and after the exam:** having a radio in hand during class, operating under supervision, building and measuring an antenna, and seeing how amateur digital networking differs from the encrypted, unlicensed mesh tools they already use.
+Sandbox's members and visitors are the audience amateur radio wants to reach: technically skilled, curious, and mostly unfamiliar with the hobby. Studying for the exam is manageable with good materials and a study group, which is why this request includes a lending library of manuals. **The bigger obstacle is what comes before and after the exam:** having a radio in hand during class, operating under supervision, building and measuring an antenna, and seeing how amateur digital networking differs from the encrypted, unlicensed mesh tools they already use.
 
 Shared equipment solves this. Participants can try before they buy, and new licensees can get on the air the week they pass.
 
@@ -50,14 +50,13 @@ Shared equipment solves this. Participants can try before they buy, and new lice
 |---|---:|---|---:|
 | Yaesu FT-65R dual-band handhelds | 4 | Supervised operating in class, simplex and repeater practice, field days | $499.80 |
 | BTECH UV-PRO handhelds with built-in KISS TNC | 2 | APRS and AX.25 packet demonstrations: an introduction to digital amateur networking | $395.78 |
-| RigExpert AA-55 Zoom antenna analyzer | 1 | Beginner-friendly antenna measurement in build workshops | $249.95 |
-| Antenna-building materials (2 m tape-measure Yagi / J-pole) | 15 builds | Participants build and measure their own antenna | $300.00 |
+| 2 m antenna-building materials (tape-measure Yagi / J-pole) | 15 builds | Participants build their own antenna and measure it with the club's network analyzers | $300.00 |
 | License manuals (current Technician/General pools) | 10 | Lending library for study groups | $330.00 |
 | Spare batteries and speaker-mics | — | Keeps training radios in service | $150.00 |
 | Weatherproof carrying case | 1 | Portable sessions at accessible partner venues | $120.00 |
-| Georgia sales tax (8.9%) and shipping | — | | $243.42 |
+| Georgia sales tax (8.9%) and shipping | — | | $213.68 |
 | Exam-session support at accessible venues (printing, signage) | — | | $100.00 |
-| **Total** | | | **$2,388.95** |
+| **Total** | | | **$2,109.26** |
 
 Prices were checked December 2026 at US dealers. Items marked as estimates in the internal budget will be quoted before submission.
 
@@ -75,7 +74,7 @@ Prices were checked December 2026 at US dealers. Items marked as estimates in th
 ## Other funding and support (evidence of fundraising)
 
 - **Member support.** Sandbox is funded by its members: 47 monthly supporters, up from 12 at opening in December 2024.
-- **Pending ARDC application.** [[Pending / awarded]]: a $49,848 application to Amateur Radio Digital Communications for the station, a ten-workshop curriculum and an open measurement lab. **The items in this request are deliberately excluded from that budget.**
+- **Pending ARDC application.** [[Pending / awarded]]: a $49,488 application to Amateur Radio Digital Communications for the station, a ten-workshop curriculum and an open measurement lab. **No item in this request is also requested from ARDC.**
 - **Lab campaign.** [[Member-funded "Open Communications Lab" campaign: $X raised from N contributors, if launched.]]
 - **In-kind.** [[Donated or lent equipment inventory.]] Volunteer instructors and examiners.
 
@@ -89,5 +88,5 @@ Prices were checked December 2026 at US dealers. Items marked as estimates in th
 
 - **Not an emergency-communications project.** This is a licensing and education project.
 - **Not ongoing operating costs.** This is one-time equipment purchased for repeated educational use.
-- **Not the sole funder.** Member funding and other grants support the wider program.
+- **Not the sole funder.** Member funding supports Sandbox, and an application to ARDC for the wider program is pending.
 - **Youth participation.** [[If applicable, describe outreach to university or high-school students; the Victor C. Clark Youth Incentive mini-grants of up to $1,000 are a possible separate request.]]

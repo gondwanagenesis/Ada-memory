@@ -68,11 +68,11 @@ The working description "autonomous experimental communications research laborat
 
 **Why it fits the lab:** Receive-only stations need no licensed control operator. This is the part of the lab that can be **fully autonomous** without qualification.
 
-**Outputs:** continuous public data feeds, an archived open dataset, a public dashboard, and a short annual report on the urban noise environment.
+**Outputs:** continuous public data feeds (the KiwiSDR web interface and WSPRnet/PSKReporter maps from day one), an archived open dataset, a short annual report on the urban noise environment, and, as a stretch goal, a dedicated public dashboard.
 
 ### Thread C: Automated experiment orchestration with AI-assisted analysis (year one: foundation; Phase 2: scale)
 
-This thread is the "autonomous laboratory" in the original ambition, built responsibly. In year one it delivers the orchestrator, provenance capture, classical sequential experiment design on the testbed, and ML-assisted analysis of observatory data. Closed-loop experimentation at larger scale (an attenuator matrix, more nodes, conducted-transmit SDR) is Phase 2 (see `03-budget.md` §7). This matches ARDC's stated preference for R&D proposals with one to three well-defined features.
+This thread is the "autonomous laboratory" in the original ambition, built responsibly. In year one it delivers the orchestrator, provenance capture and classical sequential experiment design on the testbed. ML-assisted analysis of observatory data is a year-one stretch goal. Closed-loop experimentation at larger scale (an attenuator matrix, more nodes, conducted-transmit SDR) is Phase 2 (see `03-budget.md` §7). This matches ARDC's stated preference for R&D proposals with one to three well-defined features.
 
 **What gets built: an open-source experiment orchestrator**
 
@@ -88,8 +88,8 @@ This thread is the "autonomous laboratory" in the original ambition, built respo
 
 | Use | Data it touches | Description | Human role |
 |---|---|---|---|
-| **Spectrum classification and anomaly detection** | Observatory SDR captures (no Reticulum involvement) | Machine-learning models flag unusual signals or interference in spectrum captures and noise-floor series for human review. | Humans label training data, review flags and publish conclusions. |
-| **Adaptive scheduling of observatory measurements** | Observatory and propagation data (no Reticulum involvement) | Software adjusts when and where (band, bandwidth, dwell time) the receive-only observatory samples, concentrating effort on periods of change. | Researchers set objectives and limits. |
+| **Spectrum classification and anomaly detection** (year-one stretch goal) | Observatory SDR captures (no Reticulum involvement) | Machine-learning models flag unusual signals or interference in spectrum captures and noise-floor series for human review. | Humans label training data, review flags and publish conclusions. |
+| **Adaptive scheduling of observatory measurements** (Phase 2) | Observatory and propagation data (no Reticulum involvement) | Software adjusts when and where (band, bandwidth, dwell time) the receive-only observatory samples, concentrating effort on periods of change. | Researchers set objectives and limits. |
 | **Sequential design of testbed experiments** | Reticulum testbed results | **Classical design-of-experiments**, not machine learning: factorial and Latin-hypercube designs with sequential refinement, which focus trials where measured variance is highest. ML-based (for example Bayesian) optimization on this data is used **only if** the Reticulum author confirms it is compatible with the license. | Researchers set the parameter space, safety limits and stopping criteria. |
 | **AI coding assistants** | Lab-authored code | Optional help writing analysis scripts and documentation. Reticulum source code is **not** submitted to AI services that retain inputs for training. | All published analysis is human-reviewed and reproducible from code. No AI-generated claims are published unreviewed. |
 | **Not used** | n/a | AI never decides to key an amateur transmitter, never selects frequencies for over-the-air amateur transmissions, and never acts as a "control operator." | A licensed control operator is responsible for every amateur transmission. |
@@ -119,7 +119,7 @@ The output is a **public technical note**, shared with the Reticulum developers 
 - Announces are signed and readable.
 - Links, SINGLE and GROUP destinations and LXMF are always encrypted.
 - Interface Access Codes (IFAC) mask packet contents and are therefore never used on amateur interfaces.
-- RNode and KISS interfaces support automatic identification (`id_callsign`, `id_interval` ≤ 600 s), which satisfies 97.119's 10-minute rule.
+- RNode and KISS interfaces support automatic identification (`id_callsign`, `id_interval` ≤ 600 s). **[I]** This addresses the 10-minute interval in 97.119(a), but the rule also requires ID at the end of each communication. 97.119(b) lists CW, phone, RTTY/data in a specified code, or image as ID methods, so whether a LoRa ID packet qualifies (especially if LoRa is treated as spread spectrum) is an open question for the regulatory opinion. A CW or phone ID may be needed.
 
 Whether LoRa counts as "data" or "spread spectrum" for automatic control under 97.221 is unsettled; the program will seek an opinion (see `08-regulatory-compliance.md` §§1–4).
 
@@ -154,7 +154,7 @@ The "Measuring Networks" workshop (W9 in the curriculum) is the formal entry poi
   - **Code:** MIT for code that imports or links Reticulum (permissive, ARDC-preferred, and free of the compatibility questions a copyleft license would raise against the Reticulum License's added conditions). AGPLv3 is possible for standalone tools with no Reticulum dependency.
   - **Documentation and curriculum:** CC BY-SA 4.0.
   - **Observatory data:** CC BY 4.0.
-  - **Datasets generated with Reticulum:** published with a notice of the Reticulum License conditions. The dataset license is chosen after consulting the Reticulum author.
+  - **Datasets generated with Reticulum:** CC BY 4.0, as ARDC's open-access terms require, with a notice of the Reticulum License conditions. We will brief the Reticulum author before publication. If the author objects to raw logs, we will publish aggregated results instead.
 - **Hosting.** The primary copy is on Sandbox's self-hosted Forgejo instance (git.sandboxatl.org). Mirror code to a public mirror (for example GitHub or Codeberg) and deposit datasets with a DOI-issuing archive (for example Zenodo) at each milestone so the outputs survive any single site.
 - **Measurement protocol.** A versioned, public protocol document specifying equipment, settings, calibration, logging format and metadata. Field data that does not follow the protocol is labeled as such.
 - **Privacy.** Field campaign data records node locations only at sites where the owner consents. Personal locations are coarsened before publication. No message content is logged.
@@ -171,16 +171,24 @@ The "Measuring Networks" workshop (W9 in the curriculum) is the formal entry poi
 
 ## 8. Measurable research outcomes (12 months)
 
+**Core deliverables** (funded time: the Program Director's 416 hours, which also cover management, the station and education coordination, plus volunteer lab engineers and apprentices):
+
 | Outcome | Target |
 |---|---|
-| Conducted testbed operational with ≥6 nodes | Month 4 |
 | Measurement protocol v1.0 published | Month 3 |
-| Receive-only observatory publishing continuously | Month 4 |
-| Parameter-sweep dataset (Thread A1) published with DOI | Month 8 |
-| Field campaign dataset (Thread A3), ≥2 seasons | Month 12 |
-| Orchestrator v1.0 released under the MIT license | Month 10 |
-| Technical note on a compliant Reticulum amateur profile (Thread D) | Month 12 (stretch) |
+| Conducted testbed operational with ≥6 nodes | Month 4 |
+| Receive-only observatory and public web SDR online; WSPR/FT8 reporting | Month 4 |
+| Testbed sweep runner with provenance capture (orchestrator v1.0, MIT) | Month 10 |
+| Parameter-sweep dataset (Thread A1) published with DOI (CC BY 4.0) | Month 8 |
+| One field campaign dataset (Thread A3) | Month 12 |
 | Annual technical report | Month 12 |
 | Research apprentices completing a lab note | ≥6 |
+
+**Stretch goals** (only if volunteer capacity allows; otherwise Phase 2):
+
+- machine-learning flagging of observatory data;
+- a second field campaign (second season);
+- a public dashboard beyond the KiwiSDR interface and the WSPRnet/PSKReporter maps;
+- the Thread D technical note.
 
 These targets are proposals. Adjust them once personnel time and equipment are confirmed.

@@ -28,7 +28,7 @@ P = "Personnel"
 add(P, "Personnel", "Program Director / Technical Director, 8 hrs/wk x 52 wks @ $30/hr (416 hrs)", 416, 30.00, False, 0, "plan",
     "Rate and hours proposed; board to set. Covers program management, station build, lab lead, reporting.")
 add(P, "Personnel", "Station Trustee / amateur radio adviser stipend (design review, RF safety evaluation, mentoring)", 12, 100.00, False, 0, "plan",
-    "Monthly stipend; on-air control operation remains unpaid volunteer activity (97.113).")
+    "Monthly stipend for design review, RF safety evaluation and mentoring; on-air control operation remains unpaid volunteer activity. Included in the regulatory opinion questions (97.113).")
 add(P, "Personnel", "Research apprentice honoraria (completed lab note following protocol)", 6, 250.00, False, 0, "plan", "")
 add(P, "Personnel", "Open-source build pipeline contract: MeshChat ARM64 + upstream tracking + license/docs", 1, 1200.00, False, 0, "plan",
     "Fixed-price deliverable contract.")
@@ -40,15 +40,14 @@ add(E, "Instruction", "Workshop instructors: 10 workshops x 2 instructors @ $300
 # Reticulum workshop hardware (from equipment research BOM)
 add(E, "Workshop hardware", "Shared demo bench: Pi 5 4GB host + 2x Pi 5 1GB transport nodes + 2 of each RNode board type + switch", 1, 917.00, True, SHIP_SMALL, "fetched", "Equipment research BOM")
 add(E, "Workshop hardware", "Loaner RNode pool (20 nodes, mixed Heltec V4 / RAK4631, antennas, cables)", 1, 838.00, True, SHIP_SMALL, "fetched", "Stays Sandbox property")
-add(E, "Workshop hardware", "Participant node kits (FCC-authorized boards; free for reduced-price places, otherwise at cost)", 20, 53.86, True, SHIP_SMALL, "fetched",
-    "Avg of Heltec V4 kit ($55.84) and RAK4631 kit ($51.87); model subject to regulatory opinion")
+add(E, "Workshop hardware", "Participant node kits: take-home only if the regulatory opinion supports it, otherwise added to the loaner pool", 20, 53.86, True, SHIP_SMALL, "fetched",
+    "Avg of Heltec V4 kit ($55.84) and RAK4631 kit ($51.87); verify each board's FCC authorization before purchase")
 add(E, "Workshop hardware", "Consumables: replacement parts, filament, cells, printed handouts", 1, 400.00, True, SHIP_SMALL, "EST", "")
-add(E, "Workshop materials", "Antenna workshop (W5): coax, connectors, element stock, 1:1 balun + wire", 1, 350.00, True, SHIP_SMALL, "EST", "")
+add(E, "Workshop materials", "Antenna workshop (W5): HF wire-antenna and 915 MHz element stock, coax, connectors, 1:1 balun", 1, 350.00, True, SHIP_SMALL, "EST", "2 m antenna builds are in the ARRL Foundation request")
 add(E, "Workshop materials", "PCB workshop (W8): 30 boards + components", 1, 450.00, True, SHIP_SMALL, "EST", "JLCPCB/OSH Park; includes tariff")
 add(E, "Workshop materials", "SDR teaching set (W4): RTL-SDR Blog V4L kits", 6, 47.95, True, SHIP_SMALL, "fetched", "Also used by observatory")
 add(E, "Workshop materials", "Portable soldering irons for off-site workshops (Pinecil V2 + 65 W PD supply)", 6, 45.99, True, SHIP_SMALL, "fetched", "Pinecil $25.99 fetched; PD supply $20 EST")
-add(E, "Licensing", "FCC application-fee reimbursement for new licensees/upgrades from program", 20, 45.00, False, 0, "plan", "FCC fee $45 once FCC 26-85 takes effect")
-add(E, "Licensing", "Study materials and exam-session supplies (partner VE team)", 1, 300.00, True, 0, "EST", "")
+add(E, "Licensing", "FCC application-fee reimbursement for new licensees from the program (upgrades carry no FCC fee)", 20, 45.00, False, 0, "plan", "FCC fee $45 once FCC 26-85 takes effect; study materials and exam supplies are in the ARRL Foundation request")
 add(E, "Access", "Transport cases for portable workshop kits", 3, 120.00, True, SHIP_RADIO, "EST", "")
 add(E, "Access", "Accessible partner-venue fees and local transport for >=3 off-site sessions", 1, 500.00, False, 0, "EST", "Many libraries are free; budgeted conservatively")
 add(E, "Outreach", "Printing, event listings, signage", 1, 400.00, False, 0, "EST", "")
@@ -112,10 +111,11 @@ add(O, "Dissemination", "Presenting results at a regional hamfest / workshop (ta
 
 
 def line_total(x):
-    base = x["qty"] * x["unit"]
-    tax = base * TAX if x["taxable"] else 0.0
-    ship = base * x["ship"]
-    return base, tax, ship, base + tax + ship
+    # Round each component to cents so line totals, subtotals and the grand total agree exactly.
+    base = round(x["qty"] * x["unit"], 2)
+    tax = round(base * TAX, 2) if x["taxable"] else 0.0
+    ship = round(base * x["ship"], 2)
+    return base, tax, ship, round(base + tax + ship, 2)
 
 
 def main():

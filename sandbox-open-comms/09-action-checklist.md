@@ -10,10 +10,10 @@
 ## Week of December 20–27
 
 - [ ] **TR:** send legal-entity and eligibility facts: exact legal name, EIN, IRS determination letter or Form 1023 status, Georgia standing, signatory. *Blocking.* (`templates/treasurer-data-request.md`)
-- [ ] **PL:** email ARDC (giving@ardc.net) to introduce the project and ask: (1) how ARDC treats a pending 501(c)(3) application or a fiscal sponsor arrangement; (2) whether they will give pre-submission feedback; (3) the current form questions and word limits.
+- [ ] **PL:** email ARDC (giving@ardc.net) to introduce the project and ask: (1) how ARDC treats a pending 501(c)(3) application or a fiscal sponsor arrangement; (2) whether they will give pre-submission feedback; (3) the current form questions and word limits; (4) whether teaching encrypted Reticulum traffic over a 44Net Connect tunnel held by the club fits the 44Net acceptable-use policy.
 - [ ] **BD:** authorize preparing the application. Agree in principle on the Program Director's rate and hours, and the conflict-of-interest procedure.
 - [ ] **PL:** post the instructor call (`templates/instructor-recruitment-call.md`). Replies due January 5.
-- [ ] **PL:** approach two or three experienced licensed operators about the adviser/trustee role (`templates/adviser-invitation.md`).
+- [ ] **PL:** approach two or three experienced licensed operators about the adviser/trustee role (`templates/adviser-invitation.md`). Anyone already trustee of another club station cannot be trustee of a new one (97.17(d)); they can advise while another licensed member is trustee.
 - [ ] **PL:** book a **remote exam session** (Technician + General) for January 2–4 via https://hamstudy.org/sessions/online. Register the FRN in CORES first (SSN required). Backup: Atlanta VE Team, **Sunday January 10, 12:00 PM, DeKalb-Peachtree Airport, 2000 Airport Road, Room 227** (free; bring photo ID and the FRN).
 - [ ] **PL and OPS:** take an inventory of what Sandbox and members already own: radios, test gear, SDRs, LoRa boards, Raspberry Pis, monitors, server capacity for the observatory.
 - [ ] **PL:** ask whoever taught past Reticulum classes for dates, attendance, materials and photos with consent. **If none exist, plan a pilot.**
@@ -50,7 +50,7 @@
 
 - [ ] Form the **Sandbox Amateur Radio Club**: charter, officers, at least four members, club FRN. File the club call sign application through a Club Station Call Sign Administrator (ARRL VEC charges no processing fee; FCC fee $35, or $45 once FCC 26-85 takes effect).
 - [ ] Prepare the ARRL Foundation application for the February 1–28 window (`04-arrl-foundation-application.md`).
-- [ ] Send the ARRL Regulatory Information Branch the four questions in `08-regulatory-compliance.md` §10.
+- [ ] Send the ARRL Regulatory Information Branch the six questions in `08-regulatory-compliance.md` §10.
 - [ ] Write to the Reticulum author about the research and dataset plans and the license's AI/ML condition (`08-regulatory-compliance.md` §9).
 - [ ] Run the pilot workshop (W1) and document it, whatever the ARDC decision.
 - [ ] Expect ARDC's decision about 2–4 months after the deadline. Plan for a project start around June 2027.

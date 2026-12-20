@@ -10,8 +10,8 @@ Grant applications and the internal plan for a community amateur radio station, 
 
 | Funder | Program | Amount | Deadline |
 |---|---|---:|---|
-| Amateur Radio Digital Communications (ARDC) | Grant program | **$49,848** (12 months) | **January 15, 2027** (next: April 1, 2027) |
-| ARRL Foundation | General grant (≤ $3,000) | **$2,389** | Window February 1–28, 2027 (or June 1–30) |
+| Amateur Radio Digital Communications (ARDC) | Grant program | **$49,488** (12 months) | **January 15, 2027** (next: April 1, 2027) |
+| ARRL Foundation | General grant (≤ $3,000) | **$2,109** | Window February 1–28, 2027 (or June 1–30) |
 
 ## Read in this order
 

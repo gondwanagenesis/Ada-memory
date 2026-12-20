@@ -27,14 +27,14 @@
 ### Separation design (program policy)
 
 **Tier A: unlicensed and wired. This is the default for all education.**
-- Interfaces: 902–928 MHz LoRa within Part 15 limits (see §2), Wi-Fi, Ethernet, and IP/Internet, including 44Net.
+- Interfaces: 902–928 MHz LoRa within Part 15 limits (see §2), Wi-Fi, Ethernet, and IP/Internet. 44Net addresses may be used only within the 44Net acceptable-use policy, and the 44Net Connect tunnel is held by a licensed operator (it requires a verified call sign). Confirm the policy with ARDC.
 - Everything is allowed here: LXMF, MeshChat, NomadNet, links, IFAC, multi-hop transport.
 
 **Tier B: amateur frequencies. Licensed control operator required.**
 1. Only PLAIN single-hop broadcasts (beacons, telemetry, public bulletins) and signed announces.
 2. No IFAC, no links, no SINGLE or GROUP destinations, no LXMF.
 3. Run a **separate Reticulum (rnsd) instance with no transport bridging** to any Tier A instance. Encrypted traffic arriving over IP or Part 15 must never be retransmitted on amateur frequencies.
-4. Identification per 97.119(a), "at the end of each communication, and at least every 10 minutes," using Reticulum's `id_callsign` with `id_interval` ≤ 600 seconds on RNode or KISS interfaces, or the AX.25 call sign and SSID.
+4. Identification per 97.119(a), "at the end of each communication, and at least every 10 minutes." Reticulum's `id_callsign` with `id_interval` ≤ 600 seconds on RNode or KISS interfaces, or the AX.25 call sign and SSID, addresses the interval. **[I]** 97.119(b) lists CW, phone, RTTY/data "using a specified digital code" and image as ID methods, so whether a LoRa ID packet qualifies (especially if LoRa is spread spectrum) is unsettled. Until the opinion answers this, add a CW or phone ID.
 5. Keep logs sufficient to reconstruct transmitted content (97.309(b)).
 6. Every Tier B configuration needs written approval from the Station Trustee before first use.
 
@@ -91,7 +91,7 @@
 | 97.221(b) | Automatically controlled digital stations (ACDS): RTTY or data on **6 m and shorter**, and on HF segments 3.585–3.600, 7.100–7.105, 10.140–10.150, 14.0950–14.0995, 14.1005–14.112, 18.105–18.110, 21.090–21.100, 24.925–24.930 and 28.120–28.189 MHz |
 | 97.221(c) | Elsewhere, ACDS only when responding to interrogation by a station under local or remote control, with bandwidth ≤ 500 Hz |
 | 97.203 | Beacons may be automatically controlled only on 28.20–28.30, 50.06–50.08, 144.275–144.300, 222.05–222.06, 432.300–432.400 MHz and on 33 cm and above; ≤ 100 W |
-| 97.213 | Remote control: wireline or Internet control link (radio links require an auxiliary station); transmissions must stop within 3 minutes of control-link failure; protection against unauthorized transmissions |
+| 97.213 ("Telecommand of an amateur station") | Conditions for remote control: wireline or Internet control link (radio links require an auxiliary station); transmissions must stop within 3 minutes of control-link failure; protection against unauthorized transmissions; a photocopy of the station license and a label with the name, address and telephone number of the licensee and at least one designated control operator posted conspicuously at the station (97.213(d)) |
 
 **Laboratory policy**
 
@@ -135,7 +135,7 @@
 2. Because Sandbox's primary purpose is broader, form a **Sandbox Amateur Radio Club** (working name) as a program of Technology Empowerment Lab, Inc., with its own short charter, officers and member list. It does not need to be separately incorporated.
 3. Register a **club FRN** in CORES with the club's mailing address and an email address (97.23). Never use a personal FRN.
 4. File FCC Form 605-C through a Club Station Call Sign Administrator. There are five: ARRL VEC, W4VEC, W5YI-VEC, Anchorage ARC VEC and Central Alabama VEC (FCC DA 25-766). ARRL charges no processing fee. Pay the FCC fee within 10 days.
-5. Trustees appointed after February 14, 2011 may be trustee of only one club (97.17(d)).
+5. 97.17(d): "Effective February 14, 2011, no club station license grants will be issued to a licensee who is shown as the license trustee on an existing club station license grant." **An experienced operator who is already trustee of another club cannot be the trustee for Sandbox's new club call sign.** They can still serve as adviser, while another licensed member serves as trustee.
 6. Estimated one to three weeks end to end (unverified).
 7. **Optional:** ARRL affiliation requires at least 51% of voting members to be ARRL members and at least 51% licensed, plus a constitution. Benefits include referrals and possible club insurance. This is a year-one decision, not a prerequisite.
 
@@ -168,5 +168,7 @@
 
 1. Can a paid workshop instructor at a nonprofit hackerspace rely on 97.113(a)(3)(iii) ("educational institution") when the station is used for instruction?
 2. Is LoRa chirp spread spectrum treated as "data" (97.3(c)(2)) or "spread spectrum" (97.3(c)(8)) for 97.221 automatic control and 97.311 purposes?
-3. Is a take-home kit model compatible with 2.803 and 15.23, where participants flash open firmware onto FCC-authorized commercial boards in class?
+3. Is a take-home kit model compatible with 2.803 and 15.23, where participants flash open firmware in class onto commercial boards whose FCC authorization has been verified?
 4. Are signed-but-readable Reticulum announces and PLAIN broadcasts acceptable under 97.113(a)(4), given ARRL's prior authentication guidance?
+5. Does a LoRa or Reticulum identification packet (`id_callsign`) satisfy 97.119(b), or is a CW or phone ID required?
+6. Does a monthly stipend paid to the club station trustee (for design review, safety evaluation and mentoring, not for operating) raise any 97.113(a)(2)–(3) issue?

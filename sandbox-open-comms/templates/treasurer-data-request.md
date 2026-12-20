@@ -44,7 +44,7 @@ We're preparing a grant application to ARDC (Amateur Radio Digital Communication
 20. Policies on paying members for services (conflict of interest, contractor agreements, 1099 handling).
 21. Whether Sandbox can accept a restricted grant and report on it separately (Open Collective sub-project or separate ledger).
 
-I'll describe these figures only the way you approve. For example, Open Collective's cumulative "money raised" figure includes internal transfers, so I won't present it as revenue.
+I'll describe these figures only the way you approve. For example, Open Collective's cumulative "money raised" figure includes the April 2025 starting balance, so I won't present it as revenue.
 
 Thank you!
 [Name]
