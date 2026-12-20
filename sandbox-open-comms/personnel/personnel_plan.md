@@ -13,7 +13,7 @@
 
 | Role | Paid? | Time | Status | Main responsibilities |
 |---|---|---|---|---|
-| **Program Director & Research Lead** (Austin) | W-2, $48/h, 560 h | ≈ 10.8 h/week | Proposed | Program management, research design and analysis, procurement, instructor coordination, documentation, evaluation, ARDC reporting, partnerships |
+| **Program Director & Research Lead** (Austin). Application title: *Program Coordinator & Research Lead* (reviewer-assessment revision) | W-2, $48/h, 560 h | ≈ 10.8 h/week | Proposed | Program management, research design and analysis, procurement, instructor coordination, documentation, evaluation, ARDC reporting, partnerships |
 | **Lead Networking Instructor / Curriculum Author** | 1099: $300 per workshop + $40/h curriculum authoring (60 h) | ≈ 6 workshops + authoring | To recruit (natural candidate: the member who wrote the Reticulum tutorial and maintains the MeshChat pipeline) | Reticulum/MeshChat modules, node-building labs, open curriculum repository |
 | **Second Instructor(s)** (pool of 2–4) | 1099: $300 per workshop | ≈ 18 instructor-slots shared | To recruit | Co-teaching (two instructors per workshop), electronics and soldering, Linux and networking |
 | **Station Technical Adviser** (experienced General/Extra licensee) | Stipend $1,200 (advising, design review, installation supervision; **not** for operating) | ≈ 30 h/yr | To recruit (ARC or GT ARC) | Station design review, RF-safety evaluation, grounding and lightning protection, mentoring, backup trustee, compliance review |
