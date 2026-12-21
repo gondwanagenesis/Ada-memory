@@ -10,19 +10,20 @@
 4. **Pay never buys amateur radio operation.** No paid person acts as control operator of an amateur station during paid time (47 CFR 97.113(a)(3); see `project/compliance_and_safeguarding.md`).
 5. **Independent oversight of compensation.** The board approves rates with interested persons recused, minutes the decision, approves task orders above a threshold, and reviews timesheets quarterly.
 
-## 2. Who is paid, and how much (Recommended scope, $67,750)
+## 2. Who is paid, and how much (Recommended scope, $68,800)
 
 | Role | Basis | Amount | Status |
 |---|---|---:|---|
 | **Program Coordinator & Research Lead** (Austin) | W-2, 480 h × $40 (≈ 9 h/week) | $19,200 wages + $2,487 employer costs | Proposed |
 | **Workshop instructors** (pool of 2–4) | 1099, 24 instructor-slots × $300 (12 workshops × 2) | $7,200 | To recruit |
+| **License-class instructor** | 1099, 8 sessions × $300 (2 Technician cohorts × 4) | $2,400 | To recruit (ideally an experienced ham or VE) |
 | **Curriculum author** (lead networking instructor) | 1099, 60 h × $40 | $2,400 | To recruit (natural candidate: the member who wrote the Reticulum tutorial and maintains the MeshChat pipeline) |
 | **Station technical adviser** (General/Extra) | 1099 stipend; advising, **not** operating | $1,200 | To recruit (ARC or GT ARC) |
-| **Delegated task-order pool** (§4) | 1099 task orders at $30–40/h | $8,550 | Assigned during the grant |
-| **Total personnel** | | **$41,037** | |
+| **Technical contributors, hourly by task** (§4) | 1099 task orders at $30–40/h | $7,650 | Assigned during the grant |
+| **Total personnel** | | **$42,537** | |
 
-- **Austin's share:** about **32%** of the request including employer costs (about 53% of personnel spending). If the fallback in §4 is used to its limit, the maximum is about **42%** (640 h, $25,600 wages).
-- **Others' share:** about $19,350 goes to at least 6–9 other paid contributors, in addition to the volunteers.
+- **Austin's share:** about **31.5%** of the request including employer costs (about 51% of personnel spending). If the fallback in §4 is used to its limit, the maximum is about **42%** (640 h, $25,600 wages).
+- **Others' share:** about $20,850 goes to at least 7–10 other paid contributors, in addition to the volunteers.
 
 Volunteer roles stay unpaid:
 
@@ -45,7 +46,7 @@ Volunteer roles stay unpaid:
 
 **Rate: $40/h.** This is near the BLS May 2025 median for social and community service managers ($38.65 national, $37.92 Atlanta). It is below project management specialists ($49.19 national, $49.71 Atlanta), so it reads as a modest nonprofit rate for a role that combines program leadership and research design.
 
-## 4. Delegated task-order pool ($8,550)
+## 4. Technical contributors, hourly by task ($7,650)
 
 **Purpose.** Lets the coordinator hand defined work to people with the right skills or time, so delivery does not bottleneck on one person.
 
@@ -54,9 +55,10 @@ Volunteer roles stay unpaid:
 | Research software engineering | 100 | $40 | $4,000 | Bench automation, channel drivers, attenuator control, CI tests, data schema |
 | Station installation and documentation technician | 40 | $35 | $1,400 | Cable runs, connectors, station manual, wiring diagrams (under adviser and electrician supervision) |
 | Outreach and access coordination | 50 | $30 | $1,500 | Venue bookings, recruitment campaigns, accessibility logistics, partner liaison |
-| Fabrication lead | 30 | $30 | $900 | Workbenches, motorized stage, enclosures (other fabrication volunteer) |
 | Evaluation and data assistant | 25 | $30 | $750 | Sign-in records, follow-up surveys, consented ULS license checks, metrics tables |
-| **Total** | **245** | | **$8,550** | |
+| **Total** | **215** | | **$7,650** | |
+
+Fabrication (workbenches, stage, enclosures) is volunteer work by the Fabrication Initiative and is valued in kind (decision D21).
 
 ### Rules (written into the program's financial procedures)
 

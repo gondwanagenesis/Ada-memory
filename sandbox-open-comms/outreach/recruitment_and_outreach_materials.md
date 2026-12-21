@@ -213,7 +213,7 @@ ARDC favors letters with *specific* commitments over general endorsements.
 > **Resolution of the Board of Directors of Technology Empowerment Lab, Inc.**
 > Adopted on [date] by [meeting / unanimous written consent, per bylaws].
 >
-> RESOLVED, that the Corporation is authorized to apply to Amateur Radio Digital Communications (ARDC) for a grant of up to $[67,750], and to the ARRL Foundation for a grant of up to $[3,000], for the Sandbox Open Communications Lab initiative as described in the attached application drafts;
+> RESOLVED, that the Corporation is authorized to apply to Amateur Radio Digital Communications (ARDC) for a grant of up to $[68,800], and to the ARRL Foundation for a grant of up to $[3,000], for the Sandbox Open Communications Lab initiative as described in the attached application drafts;
 >
 > RESOLVED, that [name, title] is authorized to sign and submit the applications and, if awarded, to execute the grant agreements on behalf of the Corporation;
 >

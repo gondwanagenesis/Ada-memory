@@ -64,7 +64,7 @@ These prevent inflated numbers.
 | Nodes assembled or configured | ≥ 40 (30 take-home and ≥ 10 lab builds) | Kit log |
 | Supervised operating sessions | ≥ 18 (twice monthly, M3–M12) | Station log |
 | Station participant-sessions | ≥ 60, from ≥ 25 distinct people | Station log |
-| Licensing referrals / exam attempts / confirmed licenses | ≥ 25 / ≥ 15 / ≥ 10 | Follow-up survey; ULS with consent |
+| Licensing referrals / exam attempts / confirmed licenses | ≥ 30 / ≥ 22 / ≥ 15 (2 cohorts with on-site exam sessions) | Follow-up survey; ULS with consent |
 | New volunteer control operators or session assistants | ≥ 3 | Roster |
 | New instructors trained (co-taught, then led) | ≥ 2 | Roster |
 | Curriculum modules published (CC BY-SA 4.0) | 12 | Forgejo |

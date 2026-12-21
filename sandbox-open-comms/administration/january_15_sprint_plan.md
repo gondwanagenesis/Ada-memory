@@ -17,7 +17,7 @@
 
    If none exists by 13 January, submit with (b): "Form 1023 pending since [date]; we ask that any award be conditional on the determination letter." The cost of trying is low.
 2. **Board authorization**: resolution approving the application, the signatory, the restricted fund, and the coordinator's pay set with Austin recused. The members' one-week objection period must have elapsed.
-3. **Final budget** matching the narrative ($67,750 Recommended unless the scope changes), with items already owned removed after the inventory.
+3. **Final budget** matching the narrative ($68,800 Recommended unless the scope changes), with items already owned removed after the inventory.
 4. **People**: one licensed station adviser and at least one instructor who have agreed in writing (email is enough), plus Austin's CV facts.
 5. **An honest track record**: verified facts only, and workshop claims only if evidence exists.
 
@@ -46,6 +46,7 @@
 | **Sun 27 – Tue 29 Dec** | **Technician exam online** (HamStudy-listed remote session); pay the $35 FCC fee in CORES when emailed | Resolution adopted (after the objection period closes on 28 Dec) | Objection period ends 28 Dec; record consensus | CSCE in hand; resolution minuted |
 | **Wed 30 Dec – Sat 2 Jan** | **Pilot**: build the cabled link, run sweeps, plot against theory, write up | Fiscal-sponsor fallback explored if IRS status is unclear | A second member reproduces the pilot (3–5 Jan) | Pilot one-pager drafted |
 | **Mon 4 Jan** | Chase letters, adviser and instructors; send CV facts | Decide the eligibility path (a, b or c) | Partners reply | Path chosen |
+| **Tue 5 – Wed 6 Jan** | **Send v1.0 draft to giving@ardc.net asking for staff feedback**: ARDC offers to "review drafts and provide edits and suggestions" | — | — | Draft sent to ARDC |
 | **Tue 5 – Thu 7 Jan** | Fill every [■] placeholder; save carts for quotes; bios | Treasurer checks the budget workbook | Instructors send bios | Draft v1.0 complete |
 | **Fri 8 Jan** | **Readiness review** against §1; rerun the reviewer assessment | Board reviews v1.0 | — | Go/fix list |
 | **Sat 9 – Sun 10 Jan** | **General exam**: online session, or the Atlanta VE Team at PDK on **10 Jan** (free; FRN and photo ID; arrive by 12:30) | — | — | General CSCE |
@@ -88,4 +89,4 @@ These are typical timelines, not guarantees.
 | Weak evidence of past workshops | Lead with verified facts (calendar, pipeline, tutorial, membership growth); omit unsupported claims |
 | Thin letters | One strong specific letter beats several vague ones; the adviser's own commitment counts |
 | Rushed, AI-sounding prose | Two days reserved for a human edit (11–12 Jan); ARDC explicitly warns about this |
-| Over-reach | Submit the Recommended scope ($67.75k), not Full |
+| Over-reach | Submit the Recommended scope ($68.8k), not Full |

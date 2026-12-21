@@ -6,7 +6,7 @@ Working files for Sandbox Atlanta's (Technology Empowerment Lab, Inc.) proposal 
 
 | Item | Status |
 |---|---|
-| Recommended ARDC request | **$67,750 / 12 months** (Foundation $45,650; Full $75,050), category Education, Open Source Education priority |
+| Recommended ARDC request | **$68,800 / 12 months** (Foundation $45,900; Full $75,450); application draft **v1.0**, category Education, Open Source Education priority |
 | ARDC cycle | **15 January 2027** (Austin's decision; submit the 14th). Follow `administration/january_15_sprint_plan.md` |
 | ARRL Foundation | "First Contact Atlanta", $3,000 for lending kits and study guides; target June 2027 cycle |
 | **Top blocker** | **501(c)(3) status of TEL (EIN 99-1522721) not found in IRS Pub 78 or the EO BMF**; Form 1023 fee was paid Nov 2025. Need the letter, ARDC's acceptance of pending status, or a fiscal sponsor |
@@ -18,8 +18,8 @@ Working files for Sandbox Atlanta's (Technology Empowerment Lab, Inc.) proposal 
 Full log: `administration/missing_information_and_decision_log.md`.
 
 1. **January 15 sprint.** Austin chose January over the April recommendation. Pending items are disclosed honestly rather than delaying submission.
-2. **$67,750, not $75,000.** ARDC's makerspace awards have a median of about $28k, and only two reached $50k or more. Funding has tightened. There is no precedent for a paid program coordinator. Sandbox's recurring income is about $49k a year. The Full scope ($75.2k) is reserved for when its stretch conditions are met.
-3. **Coordinator paid 480 hours at $40/h** ($19,200, about 32% of the request with employer costs). Delegated work is paid from an $8,550 task-order pool. The coordinator may take pool work only through a disclosed fallback rule, capped at 640 total hours (≈42% maximum share). The board sets rates with Austin recused.
+2. **$68,800, not $75,000.** ARDC's makerspace awards have a median of about $28k, and only two reached $50k or more. Funding has tightened. There is no precedent for a paid program coordinator. Sandbox's recurring income is about $49k a year. The Full scope ($75.2k) is reserved for when its stretch conditions are met.
+3. **Coordinator paid 480 hours at $40/h** ($19,200, about 31.5% of the request with employer costs). v1.0 adds two license cohorts with on-site exams and 44Net in the core curriculum. Delegated work is paid to technical contributors hourly by task ($7,650). The coordinator may take pool work only through a disclosed fallback rule, capped at 640 total hours (≈42% maximum share). The board sets rates with Austin recused.
 4. **Name: "Sandbox Open Communications Lab".** "Radio" collides with Sandbox Radio, the internet music stream.
 5. **Research bench:** cabled RF bench (Phase A), then a **multi-channel physical-layer extension** (magnetic, optical, acoustic; Phase B). It includes a rediscovery and planted-artifact benchmark and a pre-registered anomaly protocol. The application states plainly what the equipment is for.
 6. **Encrypted Reticulum stays off amateur bands.** Paid staff are never control operators. Reticulum stays out of the research and dataset pipeline because of its licence's machine-learning clause.
@@ -44,7 +44,7 @@ Full log: `administration/missing_information_and_decision_log.md`.
 | 13 | Source register | `administration/source_register.md` |
 | 14 | Missing information and decision log | `administration/missing_information_and_decision_log.md` |
 | 15 | Submission checklist | `administration/submission_checklist.md` |
-| 16 | Reviewer assessment | `strategy/reviewer_assessment.md` |
+| 16 | Reviewer assessment | `strategy/reviewer_assessment.md`, `strategy/expert_revision_memo.md` |
 | — | Compliance, financial controls, safeguarding | `project/compliance_and_safeguarding.md` |
 
 ## Next actions (owner)
