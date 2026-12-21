@@ -29,7 +29,7 @@ Target: **15 January 2027**, submitting on **14 January** (decision D18). Day-by
 - [ ] Quotes or saved carts for every line over $250
 - [ ] Sales-tax treatment confirmed; payroll provider quote; Georgia SUTA rate confirmed
 - [ ] Facility allocation updated with real floor area (Facility_allocation sheet)
-- [ ] Workbook "Recommended" sheet matches the narrative total, **$67,400** (or the scope finally chosen)
+- [ ] Workbook "Recommended" sheet matches the narrative total, **$67,750** (or the scope finally chosen)
 - [ ] No ARRL-funded items duplicated
 
 ### Application form (grants.ardc.net, Hypha)

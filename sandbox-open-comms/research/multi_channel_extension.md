@@ -95,8 +95,8 @@ All observations are logged publicly, including the ones explained away. The rec
 
 ## 8. Budget and schedule impact
 
-- **Budget:** +$2,480 equipment (including tax), plus 10% indirect ≈ **+$2,730**. The Recommended scope moves from $64,700 to **$67,400** (see the updated workbook; tax and rounding account for the difference).
-- **Director hours:** unchanged at 560. Research hours (WP3) rise from 170 to 190, offset by reductions in WP5 and WP7. Phase B is a software extension of the same orchestration code.
+- **Budget:** +$2,480 equipment (including tax), plus 10% indirect ≈ **+$2,730**. The Recommended scope moved from $64,700 to $67,400. After the personnel restructure (D19) it is **$67,750**.
+- **Personnel:** the coordinator spends 140 hours on research design and analysis (WP3). Bench software engineering (100 hours) is delegated through the task-order pool. Phase B is a software extension of the same orchestration code.
 - **Schedule:** Phase B runs M6–M12 in parallel with the RF replication. If Phase A slips, Phase B is reduced to the magnetic and optical channels only.
 - **Education:** advanced workshop 12 adds a "rediscover the inverse-square law" lab on the optical or acoustic channel. It is cheap, visual and excellent outreach.
 

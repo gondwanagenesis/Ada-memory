@@ -213,13 +213,13 @@ ARDC favors letters with *specific* commitments over general endorsements.
 > **Resolution of the Board of Directors of Technology Empowerment Lab, Inc.**
 > Adopted on [date] by [meeting / unanimous written consent, per bylaws].
 >
-> RESOLVED, that the Corporation is authorized to apply to Amateur Radio Digital Communications (ARDC) for a grant of up to $[67,400], and to the ARRL Foundation for a grant of up to $[3,000], for the Sandbox Open Communications Lab initiative as described in the attached application drafts;
+> RESOLVED, that the Corporation is authorized to apply to Amateur Radio Digital Communications (ARDC) for a grant of up to $[67,750], and to the ARRL Foundation for a grant of up to $[3,000], for the Sandbox Open Communications Lab initiative as described in the attached application drafts;
 >
 > RESOLVED, that [name, title] is authorized to sign and submit the applications and, if awarded, to execute the grant agreements on behalf of the Corporation;
 >
 > RESOLVED, that grant funds shall be held in a restricted fund (Open Collective project "Open Communications Lab") and spent only in accordance with the approved budget and the Corporation's approval thresholds;
 >
-> RESOLVED, that, contingent on award, the Corporation will engage [Austin full name] as Program Coordinator & Research Lead for up to 560 hours at $48 per hour. [Austin] disclosed his interest and did not participate in the deliberation or vote on this item. The Board considered BLS May 2025 wage data for comparable roles;
+> RESOLVED, that, contingent on award, the Corporation will engage [Austin full name] as Program Coordinator & Research Lead for up to 480 hours at $40 per hour; and that delegated work shall be paid from a separate task-order pool under the approval thresholds in the program's financial procedures, from which the Coordinator may not be paid. [Austin] disclosed his interest and did not participate in the deliberation or vote on this item. The Board considered BLS May 2025 wage data for comparable roles;
 >
 > RESOLVED, that the Corporation adopts the attached Conflict of Interest Policy [if not already adopted].
 >

@@ -15,7 +15,7 @@ The teacher exception is §97.113(a)(3)(iii). It allows compensation "as an inci
 
 **Program rule (adopted conservatively):**
 
-1. **No grant-paid person acts as control operator** of any on-air transmission during paid time. Paid hours (the director, instructors, the adviser's stipend) cover preparation, off-air teaching, documentation, research on the cabled bench, administration and evaluation.
+1. **No grant-paid person acts as control operator** of any on-air transmission during paid time. Paid hours (the coordinator, instructors, the adviser's stipend) cover preparation, off-air teaching, documentation, research on the cabled bench, administration and evaluation.
 2. **Public operating sessions are run by volunteer control operators**, and their names are logged.
 3. Workshop 8 ("Digital modes on the air") pairs a paid instructor for the off-air teaching with a volunteer control operator for the transmissions. The paid instructor does not transmit during paid time.
 4. The station is never used to advertise Sandbox events for fundraising, sell items (beyond the narrow §97.113(a)(3)(ii) swap exception), or carry business communications.
@@ -80,11 +80,11 @@ See `research/research_plan.md` §7. In summary:
 |---|---|
 | Restricted fund | Dedicated Open Collective project ("Open Communications Lab – ARDC") or a bank sub-account. All ARDC receipts and expenses are tagged; no commingling with general funds |
 | Separate funder accounting | The ARRL award gets its own project or tag. Each purchase is coded to exactly one funder; no item is funded twice |
-| Approvals | Purchases under $500: program director plus treasurer. $500–2,500: plus one board member. Over $2,500, or any personnel commitment: board vote. No one approves a payment to themselves |
+| Approvals | Purchases under $500: program coordinator plus treasurer. $500–2,500: plus one board member. Over $2,500, or any personnel commitment: board vote. No one approves a payment to themselves |
 | Procurement | Three price checks (saved carts or quotes) for items over $250; receipts uploaded to the ledger; preference for vendors that provide itemized invoices |
 | Equipment inventory | Asset tag, serial number, funder, cost, location and custodian recorded at receipt; physical audit at M6 and M12; equipment remains communal property of TEL |
 | Payroll | Payroll provider for W-2 wages, withholding, GA filings and W-2s. Contractors get written agreements, W-9s and 1099-NEC forms |
-| Time tracking | Director logs hours weekly by work package; treasurer approves monthly; board reviews quarterly |
+| Time tracking | Coordinator logs hours weekly by work package; treasurer approves monthly; board reviews quarterly |
 | Budget versus actual | Monthly report to the board; ARDC notified in advance of changes over $5,000 or 5% |
 | Conflicts of interest | Written policy; annual disclosures; the interested person is recused from compensation and vendor decisions, with recusal minuted |
 | Public-support test | CPA review of the impact of a large private-foundation grant on 501(c)(3) public-support status (ARDC recommends this) |

@@ -17,7 +17,7 @@
 
    If none exists by 13 January, submit with (b): "Form 1023 pending since [date]; we ask that any award be conditional on the determination letter." The cost of trying is low.
 2. **Board authorization**: resolution approving the application, the signatory, the restricted fund, and the coordinator's pay set with Austin recused. The members' one-week objection period must have elapsed.
-3. **Final budget** matching the narrative ($67,400 Recommended unless the scope changes), with items already owned removed after the inventory.
+3. **Final budget** matching the narrative ($67,750 Recommended unless the scope changes), with items already owned removed after the inventory.
 4. **People**: one licensed station adviser and at least one instructor who have agreed in writing (email is enough), plus Austin's CV facts.
 5. **An honest track record**: verified facts only, and workshop claims only if evidence exists.
 
@@ -88,4 +88,4 @@ These are typical timelines, not guarantees.
 | Weak evidence of past workshops | Lead with verified facts (calendar, pipeline, tutorial, membership growth); omit unsupported claims |
 | Thin letters | One strong specific letter beats several vague ones; the adviser's own commitment counts |
 | Rushed, AI-sounding prose | Two days reserved for a human edit (11–12 Jan); ARDC explicitly warns about this |
-| Over-reach | Submit the Recommended scope ($67.4k), not Full |
+| Over-reach | Submit the Recommended scope ($67.75k), not Full |

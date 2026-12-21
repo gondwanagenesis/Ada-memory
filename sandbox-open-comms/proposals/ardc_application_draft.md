@@ -15,7 +15,7 @@ Bracketed **[■ …]** items need applicant facts (see `administration/missing_
 | **Tax status** | [■ 501(c)(3) public charity, determination dated ___ / or fiscal sponsor: ___] |
 | **Category** | Education, with research and development deliverables |
 | **ARDC priority area** | Open Source Education (amateur radio within computer networking and programming curriculum; hands-on projects for maker organizations) |
-| **Amount requested** | **$67,400** |
+| **Amount requested** | **$67,750** |
 | **Duration** | 12 months from award |
 | **Project lead** | [■ Austin full name, call sign once issued], Program Coordinator & Research Lead |
 | **Authorized signatory** | [■ Board officer name, title] |
@@ -267,7 +267,7 @@ The full register is in the supporting information.
 
 ## 6. Who will carry out your project?
 
-- **[■ Austin full name], Program Coordinator & Research Lead.** Paid, about 11 hours/week (560 hours), with the rate set by the board without his participation.
+- **[■ Austin full name], Program Coordinator & Research Lead.** Paid part-time, 480 hours (about 9 hours/week) at $40/hour, with the rate set by the board without his participation.
   - Duties: project management, research design and analysis, procurement, instructor coordination, documentation and ARDC reporting.
   - [■ 2–3 factual sentences from his CV: degrees, research roles, instrumentation and experimental-methods experience, prior projects.]
   - [■ License: Technician/General earned ___, call sign ___.]
@@ -279,10 +279,11 @@ The full register is in the supporting information.
   - Paid a modest stipend for advising, never for operating.
 - **[■ Names, call signs], Volunteer control operators** (at least three).
 - **[■ Name, affiliation], Independent replicator.** Builds bench B from the documentation.
+- **Delegated technical contributors (task-order pool).** Defined tasks are assigned through written task orders, at $30–40/hour, to members and partner-community contributors with the right skills. The coordinator cannot be paid from the pool. Tasks: research software engineering for the bench, station installation and documentation, outreach and accessibility coordination, fabrication leadership, and evaluation data. [■ Name any already identified.]
 - **[■ Name], Treasurer / Grant Administrator.** Restricted-fund accounting, payroll, budget-versus-actual.
 - **Fabrication volunteers** from Sandbox's Fabrication Initiative. They build the workbenches and enclosures with Sandbox's CNC and 3D printers.
 
-Paid roles cover work that volunteers cannot reliably sustain: program management, curriculum authoring, scheduled instruction and research analysis. Operating, mentoring, fabrication and hosting remain volunteer-led, as they are today. Timesheets tie paid hours to deliverables and are reviewed quarterly by the board.
+Paid roles cover work that volunteers cannot reliably sustain: program management, curriculum authoring, scheduled instruction, research analysis and software engineering. Paid work is spread across at least eight people. The coordinator's share is about a third of the budget. Operating, mentoring, fabrication and hosting remain volunteer-led, as they are today. Timesheets tie paid hours to deliverables and are reviewed quarterly by the board.
 
 ## 7. How does your project fulfill ARDC's open access goal?
 
@@ -297,8 +298,8 @@ Pre-registrations are public before the main experiments, and negative results a
 
 ## 8. Supporting information
 
-1. **Budget** (attached spreadsheet). $67,400 total:
-   - Personnel $40,755: director $26,880 wages plus $3,075 employer costs; instructors $7,200; curriculum authoring $2,400; adviser $1,200.
+1. **Budget** (attached spreadsheet). $67,750 total:
+   - Personnel $41,037: coordinator $19,200 wages (480 h at $40) plus $2,487 employer costs; instructors $7,200; curriculum authoring $2,400; adviser $1,200; delegated task-order pool $8,550 (245 hours at $30–40 for software engineering, station installation, outreach and accessibility, fabrication and evaluation).
    - Electrician $800.
    - Station $5,416.
    - Networking teaching hardware $4,543.
@@ -306,7 +307,7 @@ Pre-registrations are public before the main experiments, and negative results a
    - Workbenches and storage $1,416.
    - Outreach and participant support $1,718.
    - Dissemination travel $900.
-   - Indirect costs at 10% ($6,127). These include about $4,500 toward the program's share of space costs. The remaining facility cost of the program's space, roughly $4,000/year, is borne by Sandbox members.
+   - Indirect costs at 10% ($6,155). These include about $4,500 toward the program's share of space costs. The remaining facility cost of the program's space, roughly $4,000/year, is borne by Sandbox members.
 2. **Other funds and in-kind support.**
    - Member-funded facility share.
    - Volunteer operating, mentoring and fabrication time.
