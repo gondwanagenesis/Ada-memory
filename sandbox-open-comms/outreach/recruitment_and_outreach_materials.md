@@ -221,6 +221,8 @@ ARDC favors letters with *specific* commitments over general endorsements.
 >
 > RESOLVED, that, contingent on award, the Corporation will engage [Austin full name] as Program Coordinator & Research Lead for up to 480 hours at $40 per hour; and that delegated work shall be paid from a separate task-order pool under the approval thresholds in the program's financial procedures. The Coordinator may be assigned pool work only after a 14-day open call finds no qualified contributor, by Board approval with the Coordinator recused, paid as additional payroll hours at $40 per hour, up to 160 additional hours (640 total), with advance notice to ARDC if the amount exceeds 5% of the grant. [Austin] disclosed his interest and did not participate in the deliberation or vote on this item. The Board considered BLS May 2025 wage data for comparable roles;
 >
+> RESOLVED, that the Corporation commits $1,000 of general funds to consumables and kit replacement for the Sandbox Open Communications Lab in the twelve months following the grant period;
+>
 > RESOLVED, that the Corporation adopts the attached Conflict of Interest Policy [if not already adopted].
 >
 > Votes: For __ Against __ Abstain/Recused __. Secretary: ____________

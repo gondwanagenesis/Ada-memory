@@ -222,7 +222,7 @@ Each target in §3.1 is defined and counted separately: places offered versus at
 - kit fees at cost;
 - open bench nights.
 
-[■ Board commitment, e.g., "Sandbox will commit $1,000 of member funds to consumables and kit replacement in the year after the grant."]
+Sandbox's board has committed **$1,000 of member funds** to consumables and kit replacement in the year after the grant [■ insert resolution date once adopted].
 
 Equipment stays communal and inventoried, with trained maintainers. All materials carry open licenses and DOIs.
 
@@ -323,7 +323,7 @@ The indirect line includes about $4,500 toward the program's share of space; mem
 
 ### 8.2 Other support
 
-- [■ Board cash commitment.]
+- **$1,000 cash commitment from Sandbox member funds** for post-grant consumables and kit replacement [■ resolution date].
 - Member-funded share of facility costs.
 - Volunteer operating, mentoring and fabrication time, tracked and valued in kind.
 - Existing computers, monitors, server infrastructure and fabrication tools [■ inventory summary].
