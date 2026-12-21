@@ -5,7 +5,7 @@
 ## 1. Design principles
 
 1. **The program must not depend on one person.** Every critical function has a primary and a backup holder (§5).
-2. **Pay is spread across the people doing the work.** The coordinator leads; defined technical, outreach and fabrication tasks are **delegated by task order** to other contributors, from a separate pool the coordinator cannot draw on (§4).
+2. **Pay is spread across the people doing the work.** The coordinator leads; defined technical, outreach and fabrication tasks are **delegated by task order** to other contributors from a separate pool. The coordinator may take pool work only under the disclosed fallback rule in §4.
 3. **Pay for work volunteers cannot reliably sustain:** program management, curriculum authoring, scheduled instruction, research analysis and software engineering. Mentoring, open-house hosting and operating stay volunteer-led.
 4. **Pay never buys amateur radio operation.** No paid person acts as control operator of an amateur station during paid time (47 CFR 97.113(a)(3); see `project/compliance_and_safeguarding.md`).
 5. **Independent oversight of compensation.** The board approves rates with interested persons recused, minutes the decision, approves task orders above a threshold, and reviews timesheets quarterly.
@@ -21,7 +21,7 @@
 | **Delegated task-order pool** (§4) | 1099 task orders at $30–40/h | $8,550 | Assigned during the grant |
 | **Total personnel** | | **$41,037** | |
 
-- **Austin's share:** about **32%** of the request including employer costs, and about **53%** of personnel spending.
+- **Austin's share:** about **32%** of the request including employer costs (about 53% of personnel spending). If the fallback in §4 is used to its limit, the maximum is about **42%** (640 h, $25,600 wages).
 - **Others' share:** about $19,350 goes to at least 6–9 other paid contributors, in addition to the volunteers.
 
 Volunteer roles stay unpaid:
@@ -62,7 +62,16 @@ Volunteer roles stay unpaid:
 
 1. **Task orders.** Each assignment is a one-page task order: scope, deliverable, hour cap, rate, due date and acceptance criterion. Payment follows delivery and an invoice with an hours log.
 2. **Approval.** The coordinator proposes and the treasurer approves. A board member must also approve any task order over $1,500, and any cumulative total over $3,000 for one person.
-3. **The coordinator is never paid from the pool.** This keeps the separation real; the coordinator's pay is capped at the W-2 line.
+3. **Coordinator fallback (disclosed in the application).** The coordinator may be assigned pool work only if every one of these holds:
+   - (a) the task was offered openly to members and partner communities for at least **14 days** and no qualified, available contributor accepted;
+   - (b) the board approves the assignment with the coordinator recused, and minutes it;
+   - (c) the hours are paid as **additional W-2 hours at the same $40/h**, with employer costs charged to the pool, never as contractor invoices and never at a higher rate;
+   - (d) the coordinator takes no more than **160 extra hours** in the year, so **640 hours ($25,600 wages) is the maximum**;
+   - (e) if the total moved to the coordinator exceeds 5% of the grant (about $3,390), ARDC is told in advance, as its post-award rules require for budget changes of that size.
+
+   Every fallback assignment is listed in the interim and final reports. Disclosed range: the coordinator's share is **32% base, about 42% maximum**, including employer costs.
+
+   *Planning note:* the pool is for work we genuinely expect to delegate. If Austin already expects to do a task himself, for example most of the bench software, those hours belong in his base line, raising it openly, not in the pool.
 4. **Conflicts.** No task orders to the coordinator's relatives or household members, or to board members, without board approval and recusal.
 5. **Flexibility.** Hours may move between task areas inside the pool total as needs change. Changes over $5,000 or 5% of the project are notified to ARDC in advance, per ARDC policy.
 6. **Classification.** Contributors are paid as independent contractors for defined deliverables with their own methods and schedule. If the treasurer's payroll adviser judges a recurring role to be employment, it moves to payroll and its employer costs come from the pool.

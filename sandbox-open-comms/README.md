@@ -19,7 +19,7 @@ Full log: `administration/missing_information_and_decision_log.md`.
 
 1. **January 15 sprint.** Austin chose January over the April recommendation. Pending items are disclosed honestly rather than delaying submission.
 2. **$67,750, not $75,000.** ARDC's makerspace awards have a median of about $28k, and only two reached $50k or more. Funding has tightened. There is no precedent for a paid program coordinator. Sandbox's recurring income is about $49k a year. The Full scope ($75.2k) is reserved for when its stretch conditions are met.
-3. **Coordinator paid 480 hours at $40/h** ($19,200, about 32% of the request with employer costs). Delegated work is paid from an $8,550 task-order pool the coordinator cannot draw on. The board sets rates with Austin recused.
+3. **Coordinator paid 480 hours at $40/h** ($19,200, about 32% of the request with employer costs). Delegated work is paid from an $8,550 task-order pool. The coordinator may take pool work only through a disclosed fallback rule, capped at 640 total hours (≈42% maximum share). The board sets rates with Austin recused.
 4. **Name: "Sandbox Open Communications Lab".** "Radio" collides with Sandbox Radio, the internet music stream.
 5. **Research bench:** cabled RF bench (Phase A), then a **multi-channel physical-layer extension** (magnetic, optical, acoustic; Phase B). It includes a rediscovery and planted-artifact benchmark and a pre-registered anomaly protocol. The application states plainly what the equipment is for.
 6. **Encrypted Reticulum stays off amateur bands.** Paid staff are never control operators. Reticulum stays out of the research and dataset pipeline because of its licence's machine-learning clause.

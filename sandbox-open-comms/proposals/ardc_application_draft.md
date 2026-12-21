@@ -279,7 +279,7 @@ The full register is in the supporting information.
   - Paid a modest stipend for advising, never for operating.
 - **[■ Names, call signs], Volunteer control operators** (at least three).
 - **[■ Name, affiliation], Independent replicator.** Builds bench B from the documentation.
-- **Delegated technical contributors (task-order pool).** Defined tasks are assigned through written task orders, at $30–40/hour, to members and partner-community contributors with the right skills. The coordinator cannot be paid from the pool. Tasks: research software engineering for the bench, station installation and documentation, outreach and accessibility coordination, fabrication leadership, and evaluation data. [■ Name any already identified.]
+- **Delegated technical contributors (task-order pool).** Defined tasks are assigned through written task orders, at $30–40/hour, to members and partner-community contributors with the right skills. The coordinator is paid from the pool only as a disclosed fallback: if a task finds no qualified contributor after a 14-day open call, the board may assign it to the coordinator (recused). Those hours are paid at the same $40/hour as payroll hours, capped at 160 extra hours, so the coordinator's maximum is 640 hours. Any such shift is reported to ARDC. Tasks: research software engineering for the bench, station installation and documentation, outreach and accessibility coordination, fabrication leadership, and evaluation data. [■ Name any already identified.]
 - **[■ Name], Treasurer / Grant Administrator.** Restricted-fund accounting, payroll, budget-versus-actual.
 - **Fabrication volunteers** from Sandbox's Fabrication Initiative. They build the workbenches and enclosures with Sandbox's CNC and 3D printers.
 
