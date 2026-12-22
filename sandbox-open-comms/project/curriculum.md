@@ -10,7 +10,7 @@
 | Length | 3 hours (about 2.5 h hands-on) |
 | Capacity | 10 seats (lab sessions 8), two instructors each |
 | Cost to participants | **Free.** Take-home node kit provided to first-time builders; suggested donation to Sandbox. Being free also avoids the paid-events approval process. |
-| Accessible delivery | At least 3 sessions (1, 7 and 10) repeated or held at an accessible venue (target: Joan P. Garner Library at Ponce de Leon or a partner space) using portable kits |
+| Location | All sessions at Sandbox (D24); materials online |
 | Age | 18+ by default; 14–17 with guardian consent under the safeguarding procedure |
 | Prerequisites | None for sessions 1–4 and 7; a laptop helps (8 loaner laptops from Sandbox stock, pending inventory) |
 | Assessment | Each session ends with a short practical check, e.g. "your node announces and is reachable from the instructor's node". Completion is logged per participant (pseudonymous ID). |
@@ -25,10 +25,10 @@
 
 | # | Module | Month | Practical check | Kit / equipment |
 |---|---|---|---|---|
-| 1 | **What's in the air?** ADS-B, APRS, repeaters, FT8 on a receive-only SDR | M3; repeated at the accessible venue in M7 | Decode an APRS or FT8 signal | 6 RTL-SDR receive kits |
+| 1 | **What's in the air?** ADS-B, APRS, repeaters, FT8 on a receive-only SDR | M3 | Decode an APRS or FT8 signal | 6 RTL-SDR receive kits |
 | 2 | **How information travels:** send a message by light, sound, magnetism and radio, and see why radio wins at distance | M3 | Group measures how its link weakens with distance; one-paragraph finding | Physical Channels Kit (demo nodes) plus 5 group kits |
 | 3 | **Off-grid messaging:** build an RNode running Reticulum | M3–M4 | Two-node announce received | Lab LoRa kits; pre-imaged laptops; pre-flashed spare boards |
-| 4 | **From mesh to ham:** Part 97, the license, the station (no encryption on ham bands; why) | M4, at the accessible venue | Learner books an exam date | Station tour |
+| 4 | **From mesh to ham:** Part 97, the license, the station (no encryption on ham bands; why) | M4 | Learner books an exam date | Station tour |
 | 5 | **Antennas you can measure:** 915 MHz antenna, NanoVNA, basic soldering | M4 | SWR plot plus a before/after link measurement | NanoVNAs (≥ 1 per 3 learners; ARRL kits if awarded), pre-cut parts |
 | 6 | **Reticulum networks:** transport, paths, a planted fault | M5 | Fault found and fixed | Pi gateways, isolated LAN |
 | 7 | **On the air (supervised):** FT8 / APRS / logging rotation, with an unpaid volunteer control operator | M5–M6 | Logged contact or APRS packet | Station; contacts pre-arranged with a radio club |
@@ -39,7 +39,7 @@
 | 12 | **Advanced lab II:** automated experiments; rediscover how a link weakens with distance | M10 | Results posted to the shared dataset | Physical Channels Kit plus the bench |
 | — | **Monthly volunteer study hall** (license prep) | M3–M12 | Practice-exam score logged | HamStudy, lending manuals |
 
-Licensing: two Technician cohorts (about 16 enrolled each, 4 sessions). Cohort 1 runs M4–M5 and cohort 2 at the accessible venue around M9. Each ends with an exam session held by an independent, unpaid VE team; the Atlanta VE Team at PDK is the fallback.
+Licensing: two Technician cohorts (about 16 enrolled each, 4 sessions). Cohort 1 runs M4–M5 and cohort 2 around M9. Each ends with an exam session held by an independent, unpaid VE team; the Atlanta VE Team at PDK is the fallback.
 
 ## Kit standard (per first-time builder)
 
@@ -53,4 +53,4 @@ LoRa microcontroller board with RNode-supported radio, 915 MHz antenna, USB cabl
 
 ## License cohorts (from v1.0)
 
-Two Technician cohorts of about 12 people each, four 3-hour sessions per cohort, using the July 2026–June 2030 question pool, HamStudy practice exams and the lending library of manuals (ARRL request). Each cohort ends with an exam session hosted at the venue by an accredited VE team, to be confirmed (for example the Atlanta VE Team / Laurel VEC). The FCC $35 fee and any remote-exam fee are reimbursed after licensing. At least one cohort meets at the accessible venue.
+Two Technician cohorts of about 12 people each, four 3-hour sessions per cohort, using the July 2026–June 2030 question pool, HamStudy practice exams and the lending library of manuals (ARRL request). Each cohort ends with an exam session hosted at the venue by an accredited VE team, to be confirmed (for example the Atlanta VE Team / Laurel VEC). The FCC $35 fee and any remote-exam fee are reimbursed after licensing. Both cohorts meet at Sandbox.

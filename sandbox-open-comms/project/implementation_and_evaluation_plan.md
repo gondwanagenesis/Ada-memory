@@ -26,7 +26,7 @@
 |---|---|---|---|---|
 | **Set-up** | M1–M2 | Restricted ledger and Open Collective project; payroll set-up; contractor agreements; procurement; furniture build; station installation with adviser and electrician; bench v0 assembled; workshop calendar published | **MS1 (end M2):** station passes the adviser's installation checklist (grounding, surge protection, RF-exposure evaluation filed, station manual v1); bench v0 runs experiment E1; 12-workshop calendar public | Coordinator; Adviser; Fabrication lead |
 | **Launch** | M3–M5 | Workshops 1–5; supervised operating sessions twice a month begin; metrics baseline; curriculum modules 1–5 published | **MS2 (end M5):** ≥ 5 workshops delivered; ≥ 40 attendances; modules 1–5 public under CC BY-SA; ≥ 4 operating sessions logged | Lead Instructor |
-| **Expand** | M6–M8 | Workshops 6–9, including the first at an accessible venue; bench v0.5 with closed-loop optimizer; experiments E1–E2 complete; replicator receives the bench B kit; interim report to ARDC | **MS3 (end M8):** ≥ 9 workshops; first dataset published with DOI; replicator has a bench B parts list and a build date | Coordinator |
+| **Expand** | M6–M8 | Workshops 6–9; bench v0.5 with closed-loop optimizer; experiments E1–E2 complete; replicator receives the bench B kit; interim report to ARDC | **MS3 (end M8):** ≥ 9 workshops; first dataset published with DOI; replicator has a bench B parts list and a build date | Coordinator |
 | **Advance** | M9–M10 | Advanced labs 11–12; bench v1.0 release; independent replication run; licensing study jam and exam referrals | **MS4 (end M10):** bench v1.0 tagged; replication results in; ≥ 8 learners complete an advanced lab | Coordinator; Replicator |
 | **Consolidate** | M11–M12 | Evaluation analysis; technical report; maintainer training; operations handover; final report; Year 2 plan | **MS5 (end M12):** final report submitted; ≥ 2 trained maintainers each for the station, bench and curriculum; all outputs public | Coordinator; Treasurer |
 
@@ -56,7 +56,7 @@ These prevent inflated numbers.
 
 | Outcome | Year 1 target | Data source |
 |---|---|---|
-| Workshops delivered | 12 (≥ 3 at an accessible venue) | Calendar plus sign-in sheets |
+| Workshops delivered | 12, all at Sandbox | Calendar plus sign-in sheets |
 | Places offered / attendances | 116 / ≥ 85 | Sign-ins |
 | Distinct learners (de-duplicated across all activities) | ≥ 50 | Persistent learner code |
 | Repeat learners | ≥ 15 | Register |

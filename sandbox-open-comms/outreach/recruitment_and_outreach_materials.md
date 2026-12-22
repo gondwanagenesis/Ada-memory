@@ -158,7 +158,7 @@ ARDC favors letters with *specific* commitments over general endorsements.
 >
 > Thank you for considering it, [name]
 
-### 6.5 Joan P. Garner Library at Ponce de Leon (accessible venue)
+### 6.5 Joan P. Garner Library at Ponce de Leon (co-promotion only; all sessions are at Sandbox, decision D24)
 
 *980 Ponce de Leon Ave NE. Phone 404-612-8700. The meeting-room booking process is on the Fulton County Library System site; check its rules on fees, free admission and nonprofit eligibility.*
 
@@ -198,7 +198,7 @@ ARDC favors letters with *specific* commitments over general endorsements.
 >
 > Hi [treasurer / board],
 >
-> I'm preparing an ARDC grant application for the Sandbox Open Communications Lab: a workshop series, a community ham station and an open research bench, about $66,450 over 12 months. The deadline is **January 15**. I need three things from the board:
+> I'm preparing an ARDC grant application for the Sandbox Open Communications Lab: a workshop series, a community ham station and an open research bench, about $65,650 over 12 months. The deadline is **January 15**. I need three things from the board:
 >
 > 1. **IRS status.** Did TEL receive its 501(c)(3) determination letter? If yes, please send a PDF. If not, please send the Form 1023 filing date and Pay.gov receipt; the ledger shows the $600 fee on 7 Nov 2025. ARDC requires 501(c)(3) status or a fiscal sponsor, so this decides our path.
 > 2. **A board vote** on the attached resolution. I'm recused from the item on my own compensation.

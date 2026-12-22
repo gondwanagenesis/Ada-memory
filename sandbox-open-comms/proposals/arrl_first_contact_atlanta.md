@@ -35,7 +35,7 @@ First Contact Atlanta helps adults who are new to radio get licensed and get on 
 - borrow a handheld radio kit for 4–8 weeks after licensing, so they can join local nets and repeaters with a mentor;
 - build and measure their own 2 m/70 cm antennas with reusable antenna and measurement kits.
 
-Sessions take place at Sandbox, and some are held at an accessible public venue, because our third-floor space has no elevator. All kits are reused by every later cohort.
+All sessions take place at Sandbox. All kits are reused by every later cohort.
 
 ### Project Impact (≈ 150 words; limit 250)
 
@@ -61,7 +61,7 @@ For amateur radio, it brings in a technically skilled, younger audience who arri
 - **Atlanta Radio Club (W4DOC):** volunteer Elmers and net welcome for new licensees [■ letter].
 - **Georgia Tech Amateur Radio Club (W4AQL):** student mentors and Open Shack visits [■ letter].
 - **Atlanta VE Team:** free monthly exam sessions at PDK Airport (public schedule; no formal partnership claimed).
-- **Fulton County Library System:** accessible meeting room [■ confirmation].
+- **Fulton County Library System:** co-promotion [■ confirmation].
 
 Non-ham stakeholders are Sandbox's member community and the technology groups that already meet at Sandbox (OWASP Atlanta, ATL2600, Atlanta Women in Cyber). They provide recruitment channels and volunteer hosts. Licensed volunteers supervise all transmissions by unlicensed participants.
 
@@ -83,7 +83,7 @@ Non-ham stakeholders are Sandbox's member community and the technology groups th
 
 Preference is given to organizations conducting local fundraising.
 
-[■ Must be real and dated before submission.] Target: $600 from a "First Contact" open-house fundraiser in [■ month 2027], to cover transit cards for accessible-venue participants and a kit replacement reserve.
+[■ Must be real and dated before submission.] Target: $600 from a "First Contact" open-house fundraiser in [■ month 2027], to cover a kit replacement reserve and printed outreach.
 
 In-kind: about 60 volunteer hours of instruction and supervision. Related: an ARDC application (pending) for station equipment and curriculum. No item in this request is requested from ARDC.
 

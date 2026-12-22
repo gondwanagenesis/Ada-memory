@@ -33,7 +33,7 @@ Dedicated area is about 200–300 sq ft, plus about 6 hours a week of main-room 
 - **VHF/UHF** FM and APRS (Atlanta repeaters, APRS digipeaters, local nets).
 - **Digital and networked:** FT8 and Winlink via software; APRS built into the mobile rig; AX.25 packet through a sound-card interface. All open and unencrypted.
 - **Receive-only SDR displays** for demonstrations, using existing or low-cost RTL-SDRs.
-- **Remote/accessible operating:** remote control via the open-source *wfview* or Hamlib `rigctld` running on a small station server. This lets a licensed control operator run supervised sessions for participants at an accessible venue. It must comply with the remote-control rules in 97.109 and 97.213; the adviser reviews the setup.
+- **Remote operating:** remote control via the open-source *wfview* or Hamlib `rigctld` running on a small station server. This lets a licensed control operator run supervised sessions for participants at an accessible venue. It must comply with the remote-control rules in 97.109 and 97.213; the adviser reviews the setup.
 
 ### 3.2 Equipment (Recommended scope; prices are planning estimates and need quotes)
 
@@ -45,7 +45,7 @@ Dedicated area is about 200–300 sq ft, plus about 6 hours a week of main-room 
 | HF antenna (permanent) | Multiband end-fed half-wave with 49:1 transformer, or a vertical (adviser's choice once the roof plan is known) | $300 | Plan A; plus rope and insulators |
 | VHF/UHF base antenna | Diamond X50A | $100 | $94.95 (2025 Diamond price sheet) to $99.99 |
 | Non-penetrating roof mount and mast | — | $250 | Plan A only, subject to landlord approval |
-| Portable HF antenna kit | Portable vertical or EFHW field kit | $250 | Plan B base case, plus accessible-venue demos |
+| Portable HF antenna kit | Portable vertical or EFHW field kit | $250 | Plan B base case, plus park and Field Day outings |
 | Coax | LMR-400, 2 × 100 ft | $390 | About $1.72–1.94/ft |
 | Connectors and crimp tool | N/PL-259 crimp set | $150 | — |
 | Coax surge protectors ×2 | Alpha Delta ATT3G50U | $140 | $69.95–69.99 each |
@@ -118,7 +118,7 @@ See `research/research_plan.md` §5 for the full bill of materials, the measurem
 | Assembly benches ×2 | 96 × 30 × 36 in (stool height) | 3/4 in plywood top (full sheet ripped to 30 in); 2×4 frame; 96 × 18 in lower shelf; front edge banded for durability |
 | Lab bench | 72 × 30 × 30 in | As station desk; ESD mat and ground point; rear power strip; overhead 12 in instrument shelf; **lockable cabinet** below for SDR storage |
 | Wall storage | 8 ft run | French cleat rail (plywood rips at 45°), cleat-mounted shelf and bin rails; labeled kit bins with a check-out log |
-| Mobile kit cart | 24 × 36 in | Plywood box on 4 locking casters; carries portable kits to the accessible venue |
+| Mobile kit cart | 24 × 36 in | Plywood box on 4 locking casters; mobile demo cart for open-house Signals Lab |
 
 ### 6.2 Cut and material list (planning)
 

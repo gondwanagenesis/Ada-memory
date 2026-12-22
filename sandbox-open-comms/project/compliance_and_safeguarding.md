@@ -48,7 +48,7 @@ The teacher exception is §97.113(a)(3)(iii). It allows compensation "as an inci
 |---|---|
 | Station identification | At the end of each communication and at least every 10 minutes (§97.119) |
 | Control operator | Present for every guest or unlicensed operator. Unlicensed participants may speak or type only under the direct supervision of a licensed control operator, within that operator's privileges; third-party rules apply to international contacts (§97.115) |
-| Remote control | Remote control from an accessible venue is allowed under §97.109(c) with a control operator at the control point. The adviser documents the control link and its fail-safe |
+| Remote control | Remote control is allowed under §97.109(c) with a control operator at the control point. The adviser documents the control link and its fail-safe |
 | Automatic control | Not used in Year 1 |
 | Symbol rate and bandwidth (§97.307) | HF data: 2.8 kHz bandwidth limit (FCC 23-93, effective 2024-01-08). 6 m and 2 m: 19.6 kbaud / 20 kHz. 70 cm: 56 kbaud / 100 kHz. No symbol-rate cap at 33 cm and above |
 | RF exposure | Routine evaluation for each antenna, power and frequency combination before operation (47 CFR 1.1307(b)), filed in the station manual |
@@ -97,14 +97,9 @@ See `research/research_plan.md` §7. In summary:
 - Lightning protocol: disconnect feed lines at the entry panel when the station is unattended or storms are forecast.
 - Soldering only with fume extraction; lithium-battery charging only in fire-resistant containers; extinguisher by the station and benches; exits never obstructed (a lease requirement).
 
-## 6. Accessibility
+## 6. Location
 
-Sandbox's third-floor space is **not wheelchair accessible**. The program commits to:
-
-- at least 3 of 12 workshops (sessions 1, 7 and 10) held at an accessible venue (target: Fulton County Library meeting room or a partner space), using the mobile kit cart;
-- a remote station position: a licensed control operator at the venue supervises participants operating the station over the remote link;
-- all curriculum available online, with captioned recorded demos where feasible;
-- the participant form asks about access needs, and accommodations are arranged before each session.
+All program activities take place at Sandbox (decision D24). Curriculum materials are published online. License exams are also available at the Atlanta VE Team's free monthly session at PDK Airport, for anyone who prefers another location. VE teams handle exam accommodations under §97.509(k).
 
 ## 7. Participant privacy
 
