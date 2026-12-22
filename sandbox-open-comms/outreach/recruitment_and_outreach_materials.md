@@ -71,7 +71,7 @@ ARDC favors letters with *specific* commitments over general endorsements.
 >
 > [Organization] supports the Sandbox Open Communications Lab proposed by Technology Empowerment Lab, Inc. Specifically, during [period] we will:
 > - [e.g., provide two experienced licensed members to serve as volunteer control operators at four supervised sessions]
-> - [e.g., host up to three workshops in our accessible meeting room at no charge]
+> - [e.g., co-promote the workshop series to library patrons]
 > - [e.g., build a second copy of the experimental bench from the published documentation and report our results]
 >
 > Contact: [name, role, email]. Signature.
@@ -160,15 +160,11 @@ ARDC favors letters with *specific* commitments over general endorsements.
 
 ### 6.5 Joan P. Garner Library at Ponce de Leon (co-promotion only; all sessions are at Sandbox, decision D24)
 
-*980 Ponce de Leon Ave NE. Phone 404-612-8700. The meeting-room booking process is on the Fulton County Library System site; check its rules on fees, free admission and nonprofit eligibility.*
-
-> **Subject:** Free public workshops: "Networks without the Internet" and "Intro to ham radio"
+> **Subject:** Free public workshops at Sandbox: would the library help spread the word?
 >
 > Hello,
 >
-> Sandbox, a nonprofit hackerspace in Little Five Points, offers free hands-on technology workshops. Our own space is on a third floor without elevator access, so we'd like to hold three sessions a year in an accessible public venue. Each is a 2–3 hour, free, hands-on session for up to 12 adults: building simple radio-network nodes, introductory antennas, and how to get an amateur radio license. We bring all equipment; nothing transmits beyond the room.
->
-> Could you tell us how to request a meeting room, and whether the library would like to co-promote the sessions?
+> Sandbox, a nonprofit hackerspace in Little Five Points, is starting a free hands-on series this year: building simple radio-network nodes, antennas, and how to get an amateur radio license. Sessions are held at Sandbox (483 Moreland Ave NE). Would the library be willing to post our flyer or list the series in its events channels? We'd be glad to offer a short demo for library patrons too.
 >
 > Thank you, [name]
 

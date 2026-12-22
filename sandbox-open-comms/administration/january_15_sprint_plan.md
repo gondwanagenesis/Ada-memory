@@ -75,7 +75,7 @@ These are typical timelines, not guarantees.
 | 3 | Members (Signal plus general channel) | Announcement, interest form, objection clock | Mon 21 Dec |
 | 4 | Atlanta Radio Club | Adviser candidates, volunteer control operators, letter; fiscal-sponsor question only if needed | Mon 21 Dec |
 | 5 | GT ARC (president@ / exec-board@w4aql.org) | Mentors, replication, letter (students are on break; expect a slower reply) | Mon 21 Dec |
-| 6 | Fulton County Library (Ponce) | Accessible meeting room for 3 sessions | Mon 21 Dec |
+| 6 | Fulton County Library (Ponce) | Co-promotion of the series | Mon 21 Dec |
 | 7 | Freeside / Decatur Makers | Curriculum reuse and bench replication partner | Tue 22 Dec |
 | 8 | 1–2 GT/GTRI researchers | 30-minute protocol review or a student replicator | Tue 22 Dec |
 | 9 | Landlord (sent by an officer) | Antenna, cable route and roof access permission | Tue 22 Dec |
