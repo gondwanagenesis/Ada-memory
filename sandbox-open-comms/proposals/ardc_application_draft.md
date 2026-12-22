@@ -296,7 +296,7 @@ Sandbox's board [FILL IN: will vote on / adopted on ___] a **$1,000 board-design
 - **[FILL IN: name], Treasurer / Grant Administrator.**
 - **Fabrication volunteers** from Sandbox's Fabrication Initiative. They build the workbenches, enclosures and motorized stage with Sandbox's CNC and 3D printers.
 
-Paid work is spread across several people. The coordinator's base share is about a third of the budget, and at most about 40% if he takes on all of the flexible staffing hours. Operating, mentoring, fabrication and hosting stay volunteer-led.
+Paid work is spread across several people. Operating, mentoring, fabrication and hosting stay volunteer-led.
 
 ## 7. How does your project fulfill ARDC's open access goal?
 
@@ -351,7 +351,7 @@ Members bear the shared-use share of space.
 - move hours between roles and people;
 - take on additional hours himself.
 
-His total pay will not exceed the coordinator line plus the flexible staffing line (about 575 hours). The treasurer approves all payments to the coordinator. Larger changes are reported to ARDC in advance, per ARDC's policy.
+The treasurer approves all payments to the coordinator. Larger changes are reported to ARDC in advance, per ARDC's policy.
 
 ### 8.2 Other support
 
