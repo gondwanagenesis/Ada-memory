@@ -290,17 +290,13 @@ Sandbox's board [FILL IN: will vote on / adopted on ___] a **$1,000 board-design
 - **[FILL IN: name, call sign], Station Technical Adviser.** Paid a modest stipend for design review, grounding and RF-exposure review, and mentoring; never for operating.
 - **[FILL IN: name], Lead Networking Instructor and Curriculum Author.** [FILL IN: for example, "maintains Sandbox's automated MeshChat build pipeline and wrote Sandbox's Reticulum tutorial."]
 - **[FILL IN: names], Instructors.** A lead and an assistant instructor for each workshop; assistants train to lead. [FILL IN: experience.]
-- **Technical contributors, hourly by task.** Defined tasks are assigned by written task order at $30–40 an hour. [FILL IN: names, if known.]
-  - bench software engineering (40 h);
-  - station installation and documentation (20 h);
-  - outreach coordination (40 h);
-  - evaluation data (25 h).
+- **Flexible staffing: additional coordinators and technical help.** $30–40 an hour, about 125 hours. Planned uses: bench software (40 h), station installation and documentation (20 h), outreach coordination (40 h) and evaluation data (25 h). The coordinator can reassign these hours to other people, or take them on himself, as needs arise. [FILL IN: names, if known.]
 - **[FILL IN: name, affiliation], Independent replicator** ($500 honorarium). Builds bench B from the documentation alone and reports defects.
 - **[FILL IN: names, call signs], Volunteer control operators** (at least three).
 - **[FILL IN: name], Treasurer / Grant Administrator.**
 - **Fabrication volunteers** from Sandbox's Fabrication Initiative. They build the workbenches, enclosures and motorized stage with Sandbox's CNC and 3D printers.
 
-Paid work is spread across six to ten people, and the coordinator's base share is about a third of the budget. Operating, mentoring, fabrication and hosting stay volunteer-led.
+Paid work is spread across several people. The coordinator's base share is about a third of the budget, and at most about 40% if he takes on all of the flexible staffing hours. Operating, mentoring, fabrication and hosting stay volunteer-led.
 
 ## 7. How does your project fulfill ARDC's open access goal?
 
@@ -328,7 +324,7 @@ Pre-registrations are public before the main experiments, and negative results a
 | Curriculum authoring | 60 h at $40 | $2,400 |
 | Station adviser | Stipend | $1,200 |
 | Independent replicator | Honorarium | $500 |
-| Technical contributors | 125 h at $30–40 | $4,250 |
+| Flexible staffing (additional coordinators, technical help, or added coordinator hours) | About 125 h at $30–40 | $4,250 |
 | Licensed electrician | Re-quote after a site walk | $1,500 |
 | Station equipment | Incl. RFI chokes, remote-safe grounding relay, keyed lockout and portable HF power; rooftop items bought only with landlord approval | $5,906 |
 | Networking and receive-only SDR teaching hardware | | $4,475 |
@@ -349,12 +345,13 @@ The indirect costs cover:
 
 Members bear the shared-use share of space.
 
-*Coordinator fallback, disclosed.* The treasurer posts each technical task publicly for 14 days. If no qualified contributor accepts, disinterested directors may assign the task to the coordinator.
+*Flexible staffing.* The personnel lines are planning estimates. Within the personnel total, the coordinator may:
 
-- **Pay:** through payroll, at the lower of $40 an hour or the posted task rate.
-- **Sign-off:** someone else accepts the deliverable.
-- **Cap:** 160 extra hours, or 640 hours in total.
-- **Notice:** ARDC is told before any such shift exceeds $3,280 (5% of the grant), or the clause is pre-approved in the grant agreement.
+- engage additional part-time coordinators, instructors or technical helpers at the board-approved rates ($30–40 an hour; instructors per session);
+- move hours between roles and people;
+- take on additional hours himself.
+
+His total pay will not exceed the coordinator line plus the flexible staffing line (about 575 hours). The treasurer approves all payments to the coordinator. Larger changes are reported to ARDC in advance, per ARDC's policy.
 
 ### 8.2 Other support
 
@@ -396,5 +393,5 @@ Members bear the shared-use share of space.
 - Remote operation that meets §97.213.
 - A club call sign through a Club Station Call Sign Administrator.
 - RF-exposure evaluation and electrician verification before any transmission.
-- Restricted-fund and task-order controls, and a conflict-of-interest policy with recusal.
+- Grant funds tracked separately; receipts and hours logs kept; the coordinator's pay set by the board with him recused and approved by the treasurer.
 - Participant privacy; under-18s attend with a guardian.

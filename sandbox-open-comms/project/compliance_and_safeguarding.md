@@ -74,21 +74,19 @@ See `research/research_plan.md` §7. In summary:
 
 ⚖ Whether a fully conducted bench needs any licence is unresolved. Operating on amateur frequencies with a licensed supervisor present is the conservative position.
 
-## 4. Financial controls (restricted grant funds)
+## 4. Financial controls
 
-| Control | Procedure |
-|---|---|
-| Restricted fund | Dedicated Open Collective project ("Open Communications Lab – ARDC") or a bank sub-account. All ARDC receipts and expenses are tagged; no commingling with general funds |
-| Separate funder accounting | The ARRL award gets its own project or tag. Each purchase is coded to exactly one funder; no item is funded twice |
-| Approvals | Purchases under $500: program coordinator plus treasurer. $500–2,500: plus one board member. Over $2,500, or any personnel commitment: board vote. No one approves a payment to themselves |
-| Procurement | Three price checks (saved carts or quotes) for items over $250; receipts uploaded to the ledger; preference for vendors that provide itemized invoices |
-| Equipment inventory | Asset tag, serial number, funder, cost, location and custodian recorded at receipt; physical audit at M6 and M12; equipment remains communal property of TEL |
-| Payroll | Payroll provider for W-2 wages, withholding, GA filings and W-2s. Contractors get written agreements, W-9s and 1099-NEC forms |
-| Time tracking | Coordinator logs hours weekly by work package; treasurer approves monthly; board reviews quarterly |
-| Budget versus actual | Monthly report to the board; ARDC notified in advance of changes over $5,000 or 5% |
-| Conflicts of interest | Written policy; annual disclosures; the interested person is recused from compensation and vendor decisions, with recusal minuted |
-| Public-support test | CPA review of the impact of a large private-foundation grant on 501(c)(3) public-support status (ARDC recommends this) |
-| Records retention | At least 7 years for grant records |
+These are kept to what ARDC, the IRS and wage law actually require: `administration/light_touch_financial_procedures.md` (decision D25).
+
+- Grant money tracked as its own Open Collective project.
+- Receipts uploaded with each expense.
+- Simple hours logs.
+- The treasurer approves the coordinator's pay.
+- One upfront board resolution sets rates, the coordinator's ceiling and his authority to hire.
+- W-9s and a standard one-page contractor agreement.
+- ARDC notified in advance of large changes.
+- One equipment list.
+- Interim and final reports.
 
 ## 5. Facility and electrical safety
 

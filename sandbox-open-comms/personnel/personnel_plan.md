@@ -5,10 +5,10 @@
 ## 1. Design principles
 
 1. **The program must not depend on one person.** Every critical function has a primary and a backup holder (§5).
-2. **Pay is spread across the people doing the work.** The coordinator leads; defined technical, outreach and fabrication tasks are **delegated by task order** to other contributors from a separate pool. The coordinator may take pool work only under the disclosed fallback rule in §4.
+2. **Pay can be spread across the people doing the work.** The coordinator leads, and can hire additional coordinators and helpers, or take on more himself, within the flexible staffing line (§4).
 3. **Pay for work volunteers cannot reliably sustain:** program management, curriculum authoring, scheduled instruction, research analysis and software engineering. Mentoring, open-house hosting and operating stay volunteer-led.
 4. **Pay never buys amateur radio operation.** No paid person acts as control operator of an amateur station during paid time (47 CFR 97.113(a)(3); see `project/compliance_and_safeguarding.md`).
-5. **Independent oversight of compensation.** The board approves rates with interested persons recused, minutes the decision, approves task orders above a threshold, and reviews timesheets quarterly.
+5. **Independent oversight, kept simple.** The board sets rates once, with the coordinator recused. The treasurer approves payments.
 
 ## 2. Who is paid, and how much (Recommended scope v1.2, $65,650)
 
@@ -24,7 +24,7 @@
 | **Technical contributors, hourly by task** (§4) | 1099 task orders at $30–40/h | $4,250 | Assigned during the grant |
 | **Total personnel** | | **$37,837** | |
 
-- **Austin's share:** about **33%** of the request including employer costs (about 57% of personnel spending). If the fallback in §4 is used to its limit, the maximum is about **42%** (640 h, $25,600 wages).
+- **Austin's share:** about **33%** of the request including employer costs at base hours. The ceiling, with all flexible staffing hours, is about 40%.
 - **Others' share:** about $16,600 goes to roughly 6–10 other paid contributors, in addition to the volunteers.
 
 Volunteer roles stay unpaid:
@@ -48,7 +48,7 @@ Volunteer roles stay unpaid:
 
 **Rate: $40/h.** This is near the BLS May 2025 median for social and community service managers ($38.65 national, $37.92 Atlanta). It is below project management specialists ($49.19 national, $49.71 Atlanta), so it reads as a modest nonprofit rate for a role that combines program leadership and research design.
 
-## 4. Technical contributors, hourly by task ($4,250)
+## 4. Flexible staffing: additional coordinators and technical help ($4,250)
 
 **Purpose.** Lets the coordinator hand defined work to people with the right skills or time, so delivery does not bottleneck on one person.
 
@@ -62,25 +62,14 @@ Volunteer roles stay unpaid:
 
 Fabrication (workbenches, stage, enclosures) is volunteer work by the Fabrication Initiative and is valued in kind (decision D21).
 
-### Rules (written into the program's financial procedures)
+### How it works (light touch, decision D25)
 
-1. **Task orders.** Each assignment is a one-page task order: scope, deliverable, hour cap, rate, due date and acceptance criterion. Payment follows delivery and an invoice with an hours log.
-2. **Approval.** The coordinator proposes and the treasurer approves. A board member must also approve any task order over $1,500, and any cumulative total over $3,000 for one person.
-3. **Coordinator fallback (disclosed in the application).** The coordinator may be assigned pool work only if every one of these holds:
-   - (a) the task was offered openly to members and partner communities for at least **14 days** and no qualified, available contributor accepted;
-   - (b) the board approves the assignment with the coordinator recused, and minutes it;
-   - (c) the hours are paid as **additional W-2 hours at the same $40/h**, with employer costs charged to the pool, never as contractor invoices and never at a higher rate;
-   - (d) the coordinator takes no more than **160 extra hours** in the year, so **640 hours ($25,600 wages) is the maximum**;
-   - (e) if the total moved to the coordinator exceeds 5% of the grant ($3,440 at the current request), ARDC is told in advance, as its post-award rules require for budget changes of that size. Current threshold: $3,280, which is 5% of $65,650. Pay on fallback tasks is the lower of $40 or the posted task rate; the treasurer runs the open call; someone else accepts the deliverable (v1.2).
+See `administration/light_touch_financial_procedures.md`.
 
-   Every fallback assignment is listed in the interim and final reports. Disclosed range: the coordinator's share is **32% base, about 42% maximum**, including employer costs.
-
-   *Planning note:* the pool is for work we genuinely expect to delegate. If Austin already expects to do a task himself, for example most of the bench software, those hours belong in his base line, raising it openly, not in the pool.
-4. **Conflicts.** No task orders to the coordinator's relatives or household members, or to board members, without board approval and recusal.
-5. **Flexibility.** Hours may move between task areas inside the pool total as needs change. Changes over $5,000 or 5% of the project are notified to ARDC in advance, per ARDC policy.
-6. **Classification.** Contributors are paid as independent contractors for defined deliverables with their own methods and schedule. If the treasurer's payroll adviser judges a recurring role to be employment, it moves to payroll and its employer costs come from the pool.
-7. **Openness.** Task-order opportunities are announced to Sandbox members and partner communities first, so the pool also builds skills and draws in new contributors.
-8. **Reporting.** The final report lists task areas, hours and deliverables, not personal details.
+- **Planning estimates.** These hours are planning estimates. The coordinator may hire additional coordinators, instructors or helpers, reassign hours between roles and people, or take hours himself, at the board-approved rates, without further board votes.
+- **Ceiling.** The coordinator's pay ceiling is base hours plus this line (about 575 hours in total). The ceiling is stated in the application, so ARDC pre-approves it.
+- **Payment.** Contractors sign one standard one-page agreement, provide a W-9 and invoice by email. If the coordinator takes the hours himself, they go through payroll, and the employer taxes come out of this line.
+- **Approval and notice.** The treasurer approves payments, including the coordinator's. The board is told only about hires of board members or of the coordinator's relatives.
 
 ## 5. Continuity matrix (bus factor ≥ 2)
 
@@ -102,7 +91,7 @@ Fabrication (workbenches, stage, enclosures) is volunteer work by the Fabricatio
   - the task-order approval thresholds;
   - the adviser stipend.
 - **Written conflict-of-interest policy**, with annual disclosures. The IRS sample policy in the Form 1023 instructions is a suitable base.
-- **Timesheets.** The coordinator logs hours weekly by work package. Contractors invoice against task orders. The treasurer approves monthly and the board reviews quarterly.
+- **Hours.** Simple hours log (date, hours, one line), as wage law requires for hourly employees. Contractors invoice by email. The treasurer approves.
 - **Reasonable-compensation file.** Keep the BLS comparison, the board minutes, the task-order log and the timesheets together.
 
 ## 7. Is paying the coordinator normal at ARDC? (evidence, checked 2026-12-20)
