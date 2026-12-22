@@ -1,6 +1,6 @@
-# ARDC Grant Application: Draft v1.1
+# ARDC Grant Application: Draft v1.2
 
-**Status: draft for internal review and for ARDC staff feedback. Not submitted.** Fields follow the published ARDC application questions as shown in ARDC's example proposals. Re-check field names in the live grants.ardc.net form, which requires login. **[■ …]** marks applicant facts still needed; resolve or delete every one before submission. v1.1 applies the expert panel's consensus corrections (`strategy/expert_panel/00_synthesis.md`). Scope and budget changes await Austin's choice of option A, B or C. *Delete this status header before submission.*
+**Status: draft for internal review and for ARDC staff feedback. Not submitted.** Fields follow the published ARDC application questions as shown in ARDC's example proposals. Re-check field names in the live grants.ardc.net form, which requires login. **[■ …]** marks applicant facts still needed; resolve or delete every one before submission. v1.1 applies the expert panel's consensus corrections (`strategy/expert_panel/00_synthesis.md`). v1.2 integrates the Physical Channels Kit into the education pathway, and rebuilds the budget at $66,450. *Delete this status header before submission.*
 
 ---
 
@@ -13,16 +13,16 @@
 | **Tax status** | [■ 501(c)(3) public charity, determination dated ___ / Form 1023 pending since ___ (award may be conditional) / fiscal sponsor: ___] |
 | **Category** | Education (with research deliverables) |
 | **Priority area** | Open Source Education |
-| **Amount requested** | **$68,800** |
+| **Amount requested** | **$66,450** |
 | **Duration** | 12 months |
 | **Contacts** | [■ Austin full name, call sign], Program Coordinator & Research Lead; [■ board officer], authorized signatory |
 
 **Short summary.** Sandbox, a member-run hackerspace in Atlanta, already attracts programmers, sysadmins and makers who run mesh networks and servers but have never touched amateur radio. This 12-month project turns that audience into new licensed operators and experimenters. It has four parts:
 
-- a free, openly licensed 12-workshop curriculum, running from Reticulum and LoRa mesh nodes to antennas, IP networking with 44Net, and Part 97;
+- a free, openly licensed 12-workshop curriculum. It runs from hearing real signals on day one, and seeing how information travels by radio, light, sound and magnetism, to mesh nodes, antennas, Part 97, on-air operating and 44Net;
 - two Technician license cohorts that end in on-site exam sessions;
 - a community HF/VHF/UHF station run by licensed volunteers;
-- a low-cost, openly published "self-driving" experiment bench, where software designs and runs communication experiments and a second copy is built independently to test reproducibility.
+- a low-cost, openly published experiment bench, where software designs and runs communication experiments, and a second copy is built independently to test reproducibility.
 
 Targets: at least 50 distinct learners, at least 12 new licenses (stretch 15), 12 open modules and 3 open datasets.
 
@@ -78,7 +78,7 @@ ARDC funds would provide exactly these. They would not pay Sandbox's general ope
 |---|---|
 | Distinct workshop and license-class learners | At least 50, of whom 15 or more attend three or more sessions |
 | Distinct people operating under supervision at the station | 25 or more |
-| Open-house visitors seeing live station and bench demonstrations | Weekly |
+| Open-house and library visitors seeing live "Signals Lab" demonstrations (station, radio bench, Physical Channels Kit) | ≥ 100, counted separately |
 | Other makerspaces, clubs and classrooms | Can reuse the open curriculum, bench designs and datasets |
 
 All activities are free. At least three workshops and one license cohort are held at an accessible venue.
@@ -90,7 +90,7 @@ All activities are free. At least three workshops and one license cohort are hel
 | Step | Activity | Target |
 |---|---|---|
 | Discover | 12 hands-on workshops (about 116 places, over-registered to allow for no-shows) | ≥ 85 attendances; ≥ 50 distinct learners, de-duplicated across all activities |
-| Build | Learners build or configure a LoRa / Reticulum node | ≥ 40 nodes |
+| Build | Learners build or configure a LoRa / Reticulum node | ≥ 30 nodes |
 | License | 2 Technician cohorts with on-site VE exam sessions | ≥ 32 cohort enrollments, ≥ 16 exam attempts, **≥ 12 new licenses (stretch 15)**, verified in FCC ULS with consent; upgrades reported separately |
 | Operate | Supervised operating sessions twice a month | ≥ 18 sessions; ≥ 25 distinct operators |
 | Investigate | Advanced bench labs; open datasets | ≥ 8 advanced-lab completers; ≥ 3 datasets |
@@ -98,24 +98,26 @@ All activities are free. At least three workshops and one license cohort are hel
 
 ### 3.2 Component A: open curriculum and license cohorts
 
-**Workshops.** Each workshop is three hours long, with 10 seats (8 for lab sessions) and two instructors, and is free. First-time builders keep their node. The sessions are:
+**Workshops.** Each workshop is three hours long and free. It has 10 seats (8 for lab sessions), plus a lead and an assistant instructor. Builders keep their node after passing the build and antenna checks. The order is radio first:
 
-1. Networks without the Internet: Reticulum fundamentals
-2. Build a LoRa node
-3. Electronics and soldering
-4. Antennas and RF measurement
-5. Linux gateways, IP networking and **44Net**
-6. A community mesh, measured
-7. From mesh to ham: Part 97 essentials
-8. Digital modes on the air (supervised)
-9. Contributing to open source
-10. License study jam
-11. Advanced lab I: SDR fundamentals on the bench
-12. Advanced lab II: automated experimentation
+1. **What's in the air?** Hear ADS-B, APRS, repeaters and FT8 on a receive-only SDR.
+2. **How information travels.** Send a message by light, sound, magnetism and radio, and see why radio wins at a distance.
+3. **Off-grid messaging.** Build a LoRa node running Reticulum.
+4. **From mesh to ham.** Part 97, the license and the station; learners book their exam here, feeding license cohort 1.
+5. **Antennas you can measure.** A 915 MHz antenna on the NanoVNA, plus basic soldering.
+6. **Reticulum networks.** Transport, paths and a planted fault.
+7. **On the air.** Supervised FT8, APRS and logging.
+8. **A community mesh, measured.**
+9. **Packet and APRS on a Pi** (Direwolf), with an open-source contribution.
+10. **Your first 44Net tunnel.** Licensed learners pair with unlicensed ones.
+11. **Advanced lab I.** The radio bench: noise, errors and theory.
+12. **Advanced lab II.** Automated experiments: rediscover how a link weakens with distance, using the Physical Channels Kit.
 
-**44Net.** In session 5, participants connect a Raspberry Pi gateway to ARDC's 44Net through the club's 44Net Connect account, which requires a verified call sign. Licensed participants pair with unlicensed ones, and learn how IP networking and amateur radio fit together.
+Workshop 1 is repeated at the accessible venue, which makes 13 deliveries. A monthly volunteer study hall replaces a paid study session.
 
-**Regulatory line.** Encrypted Reticulum traffic stays on wired, Wi-Fi and unlicensed Part 15 LoRa links. LoRa settings are checked against Part 15 limits: either 500 kHz bandwidth under §15.247, or low power under §15.249. On-air work uses open, documented modes (FT8, APRS, AX.25 packet and voice), with station identification and a licensed control operator. Session 7 teaches *why*: 47 CFR 97.113(a)(4).
+**44Net.** In session 10, participants connect a Raspberry Pi gateway to ARDC's 44Net through the club's 44Net Connect account, which requires a verified call sign. Licensed participants pair with unlicensed ones, and learn how IP networking and amateur radio fit together.
+
+**Regulatory line.** Encrypted Reticulum traffic stays on wired, Wi-Fi and unlicensed Part 15 LoRa links. LoRa settings are checked against Part 15 limits: either 500 kHz bandwidth under §15.247, or low power under §15.249. On-air work uses open, documented modes (FT8, APRS, AX.25 packet and voice), with station identification and a licensed control operator. Workshop 4 teaches *why*: 47 CFR 97.113(a)(4).
 
 **License cohorts.** Two cohorts of about 12 people each follow a four-session Technician course using the 2026–2030 question pool, practice exams and borrowed study manuals; the manuals are requested separately from the ARRL Foundation. Each cohort ends with an exam session held at the accessible venue by an independent, unpaid VE team [■ confirm team]. The Atlanta VE Team's free monthly session at PDK is the fallback. The FCC's $35 application fee and any remote-exam fee are reimbursed.
 
@@ -161,13 +163,17 @@ All activities are free. At least three workshops and one license cohort are hel
 - **RQ1.** How much airtime does each strategy need before its recommended setting reaches ≥ 95% of the best measured goodput at ≤ 1% packet error? Conditions are set by calibrated carrier-to-noise ratio. Strategies compared: random search, a theory model with one-point calibration, a fixed table with outer-loop link adaptation, Thompson sampling, and Bayesian optimization with and without a theory prior. Shannon and finite-blocklength bounds are reference ceilings.
 - **RQ2.** Does a second bench, built independently from our documentation by someone outside the core team, match the first within an equivalence margin set by a measured uncertainty budget? Checks include a radio swap between benches and a test–retest run.
 
-**Phase B, a contained extension (months 6–12).**
+**The Physical Channels Kit (months 6–12).**
 
-- **Hardware.** Two separately powered, GPS-time-stamped nodes (about $1,200 per node, built around a $470 Red Pitaya board) add near-field magnetic, optical and acoustic channels. A motorized stage built in-house lets the system change distance and orientation itself.
+- **Hardware.** Two portable, separately powered nodes (about $1,200 per node, built around a $470 Red Pitaya board) that send data by radio, near-field magnetism, light and sound. A member-built motorized stage lets the system change distance and orientation itself.
+- **Uses.** The same kit serves four purposes:
+  - the "How information travels" workshop;
+  - open-house and library demonstrations;
+  - advanced lab 12;
+  - the bench's automated experiments, which include controlled comparisons across channels and open-ended exploration of how they can be combined.
 - **RQ3.** Choosing its own measurements, can the system estimate known channel scaling laws more efficiently than a fixed sweep? At what sensitivity and false-alarm rate does it detect measurement artifacts planted secretly by a second person, using a pre-registered artifact library? A system that might one day find something unexpected must first be shown to rediscover what is known and to not fool itself.
-- **RQ4 (exploratory).** Do combined channels outperform the best single channel chosen by an expert? An optional arm compares a language-model experiment proposer with Bayesian optimization at an equal trial budget.
 
-**Why several physical channels belong in an amateur radio project.** Amateurs have long experimented with low-frequency magnetic links on the 2200 m and 630 m bands, and with optical links (light-beam communication, which is unlicensed and governed by laser safety). Acoustic links are a cheap teaching analogue. They are also a classic source of artifacts that an automated system must learn to recognize.
+**Why light, sound and magnetism belong in an amateur radio project.** Comparing physical carriers is the clearest way to teach *why* radio matters: bandwidth, noise, range and the trade-offs between them. Amateurs have long experimented with low-frequency magnetic links on the 2200 m and 630 m bands, and with optical links (light-beam communication, which is unlicensed and governed by laser safety). Acoustic links are a cheap teaching analogue. They are also a classic source of artifacts that an automated system must learn to recognize.
 
 **Rigor.**
 
@@ -183,7 +189,7 @@ All activities are free. At least three workshops and one license cohort are hel
 - There are no interception, jamming or encryption experiments.
 - Reticulum is not used in the bench or its datasets.
 
-**Roadmap.** Year 1 produces Bench v1.0, three datasets, a replication result and two teaching labs. A later proposal, decided on Year 1 results, could build a multi-site replication network across Atlanta makerspaces and add on-air experiments under amateur rules.
+**Roadmap.** Year 1 produces Bench v1.0, the Physical Channels Kit design, three datasets, a replication result and two teaching labs. A later proposal, decided on Year 1 results, could build a multi-site replication network across Atlanta makerspaces and add on-air experiments under amateur rules.
 
 **Why it matters to amateurs.**
 
@@ -270,15 +276,15 @@ Equipment stays communal and inventoried, with trained maintainers. All material
 - **[■ Name, call sign], Station Manager (volunteer).** [■ License class, years licensed.] Leads station operations and the control-operator roster.
 - **[■ Name, call sign], Station Technical Adviser.** Paid a modest stipend for design review, grounding and RF-exposure review, and mentoring, never for operating.
 - **[■ Name], Lead Networking Instructor and Curriculum Author.** [■ e.g., "maintains Sandbox's automated MeshChat build pipeline and wrote Sandbox's Reticulum tutorial."]
-- **[■ Names], Instructors.** Paid per workshop or class session, two per workshop. [■ Experience.]
+- **[■ Names], Instructors.** A lead instructor and an assistant instructor per workshop; assistants train to lead. [■ Experience.]
 - **Technical contributors, hourly by task.** Defined tasks are assigned by written task order at $30–40/hour:
-  - bench software engineering (100 h);
-  - station installation and documentation (40 h);
-  - outreach and accessibility coordination (50 h);
+  - bench software engineering (40 h);
+  - station installation and documentation (20 h);
+  - outreach and accessibility coordination (40 h);
   - evaluation data (25 h).
 
   [■ Names, if known.]
-- **[■ Name, affiliation], Independent replicator** (volunteer). Builds bench B from the documentation.
+- **[■ Name, affiliation], Independent replicator** ($500 honorarium). Builds bench B from the documentation only, and reports defects.
 - **[■ Names, call signs], Volunteer control operators** (at least three).
 - **[■ Name], Treasurer / Grant Administrator.**
 - **Fabrication volunteers** from Sandbox's Fabrication Initiative. They build the workbenches, enclosures and motorized stage with Sandbox's CNC and 3D printers.
@@ -298,30 +304,41 @@ Pre-registrations are published before the main experiments, and negative result
 
 ## 8. Supporting information
 
-### 8.1 Budget (attached spreadsheet): $68,800
+### 8.1 Budget (attached spreadsheet): $66,450
 
 | Line | Basis | Amount |
 |---|---|---:|
-| **Personnel, total** | | **$42,537** |
+| **Personnel, total** | | **$38,287** |
 | Coordinator wages | 480 h at $40 | $19,200 |
 | Coordinator employer costs | | $2,487 |
-| Workshop instructors | 24 slots at $300 | $7,200 |
+| Lead instructors | 13 sessions at $300 | $3,900 |
+| Assistant instructors | 13 sessions at $150 | $1,950 |
 | License-class instructor | 8 sessions at $300 | $2,400 |
 | Curriculum authoring | 60 h at $40 | $2,400 |
 | Station adviser | Stipend | $1,200 |
-| Technical contributors | 215 h at $30–40 | $7,650 |
-| Licensed electrician | | $800 |
-| Station equipment | | $5,416 |
-| Networking teaching hardware | | $4,314 |
-| Experimental bench (Phases A and B) | | $5,723 |
-| Workbenches and storage materials | | $1,416 |
+| Independent replicator | Honorarium | $500 |
+| Technical contributors | 125 h at $30–40 | $4,250 |
+| Licensed electrician | Re-quote after site walk | $1,500 |
+| Station equipment | Incl. RFI chokes, remote-safe grounding relay, keyed lockout, portable HF power; rooftop items bought only if the landlord approves | $5,906 |
+| Networking and receive-only SDR teaching hardware | | $4,475 |
+| Experimental radio bench | Two benches, noise injection, shielding, spare radio | $3,848 |
+| Physical Channels Kit | Two nodes, stage, workshop group kits | $2,652 |
+| Workbenches and storage materials | Volunteer labor | $1,416 |
 | Outreach and participant support | Incl. license and exam fee reimbursement | $2,018 |
 | Local and regional dissemination | | $300 |
-| Indirect costs | 10% of direct costs | $6,252 |
+| **Indirect costs** | 10% of direct | **$6,040** |
 
-The indirect line includes about $4,500 toward the program's share of space; members bear the remainder, roughly $4,000 a year.
+The indirect costs break down as:
 
-*Coordinator fallback, disclosed.* The treasurer posts each technical task publicly for 14 days. If no qualified contributor accepts, disinterested directors may assign it to the coordinator. It is paid through payroll at the lower of $40/hour or the posted task rate, with someone else accepting the deliverable. It is capped at 160 extra hours (640 total, a maximum share of about 42%). ARDC is told before any such shift exceeds $3,440 (5% of the grant), or the clause is pre-approved in the grant agreement.
+- the program's dedicated-space share, $4,463;
+- CPA review, the 990-EZ and payroll year-end, $1,000;
+- an insurance increment, $450;
+- bank fees, $50;
+- contingency, about $85, which includes rounding.
+
+Members bear the shared-use share of space, about $1,300 a year.
+
+*Coordinator fallback, disclosed.* The treasurer posts each technical task publicly for 14 days. If no qualified contributor accepts, disinterested directors may assign it to the coordinator. It is paid through payroll at the lower of $40/hour or the posted task rate, with someone else accepting the deliverable. It is capped at 160 extra hours (640 total, a maximum share of about 42%). ARDC is told before any such shift exceeds $3,320 (5% of the grant), or the clause is pre-approved in the grant agreement.
 
 ### 8.2 Other support
 

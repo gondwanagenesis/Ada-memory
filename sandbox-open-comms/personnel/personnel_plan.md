@@ -10,20 +10,22 @@
 4. **Pay never buys amateur radio operation.** No paid person acts as control operator of an amateur station during paid time (47 CFR 97.113(a)(3); see `project/compliance_and_safeguarding.md`).
 5. **Independent oversight of compensation.** The board approves rates with interested persons recused, minutes the decision, approves task orders above a threshold, and reviews timesheets quarterly.
 
-## 2. Who is paid, and how much (Recommended scope, $68,800)
+## 2. Who is paid, and how much (Recommended scope v1.2, $66,450)
 
 | Role | Basis | Amount | Status |
 |---|---|---:|---|
 | **Program Coordinator & Research Lead** (Austin) | W-2, 480 h × $40 (≈ 9 h/week) | $19,200 wages + $2,487 employer costs | Proposed |
-| **Workshop instructors** (pool of 2–4) | 1099, 24 instructor-slots × $300 (12 workshops × 2) | $7,200 | To recruit |
+| **Lead workshop instructors** | 1099, 13 sessions × $300 | $3,900 | To recruit |
+| **Assistant instructors** (train to lead) | 1099, 13 sessions × $150 | $1,950 | To recruit |
+| **Independent replicator** | 1099 honorarium | $500 | To recruit |
 | **License-class instructor** | 1099, 8 sessions × $300 (2 Technician cohorts × 4) | $2,400 | To recruit (ideally an experienced ham or VE) |
 | **Curriculum author** (lead networking instructor) | 1099, 60 h × $40 | $2,400 | To recruit (natural candidate: the member who wrote the Reticulum tutorial and maintains the MeshChat pipeline) |
 | **Station technical adviser** (General/Extra) | 1099 stipend; advising, **not** operating | $1,200 | To recruit (ARC or GT ARC) |
-| **Technical contributors, hourly by task** (§4) | 1099 task orders at $30–40/h | $7,650 | Assigned during the grant |
-| **Total personnel** | | **$42,537** | |
+| **Technical contributors, hourly by task** (§4) | 1099 task orders at $30–40/h | $4,250 | Assigned during the grant |
+| **Total personnel** | | **$38,287** | |
 
-- **Austin's share:** about **31.5%** of the request including employer costs (about 51% of personnel spending). If the fallback in §4 is used to its limit, the maximum is about **42%** (640 h, $25,600 wages).
-- **Others' share:** about $20,850 goes to at least 7–10 other paid contributors, in addition to the volunteers.
+- **Austin's share:** about **32.6%** of the request including employer costs (about 57% of personnel spending). If the fallback in §4 is used to its limit, the maximum is about **42%** (640 h, $25,600 wages).
+- **Others' share:** about $16,600 goes to roughly 6–10 other paid contributors, in addition to the volunteers.
 
 Volunteer roles stay unpaid:
 
@@ -46,17 +48,17 @@ Volunteer roles stay unpaid:
 
 **Rate: $40/h.** This is near the BLS May 2025 median for social and community service managers ($38.65 national, $37.92 Atlanta). It is below project management specialists ($49.19 national, $49.71 Atlanta), so it reads as a modest nonprofit rate for a role that combines program leadership and research design.
 
-## 4. Technical contributors, hourly by task ($7,650)
+## 4. Technical contributors, hourly by task ($4,250)
 
 **Purpose.** Lets the coordinator hand defined work to people with the right skills or time, so delivery does not bottleneck on one person.
 
 | Task area | Planned hours | Rate | Amount | Typical deliverables |
 |---|---:|---:|---:|---|
-| Research software engineering | 100 | $40 | $4,000 | Bench automation, channel drivers, attenuator control, CI tests, data schema |
-| Station installation and documentation technician | 40 | $35 | $1,400 | Cable runs, connectors, station manual, wiring diagrams (under adviser and electrician supervision) |
-| Outreach and access coordination | 50 | $30 | $1,500 | Venue bookings, recruitment campaigns, accessibility logistics, partner liaison |
+| Research software engineering | 40 | $40 | $1,600 | Bench automation, channel drivers, attenuator control, CI tests, data schema |
+| Station installation and documentation technician | 20 | $35 | $700 | Cable runs, connectors, station manual, wiring diagrams (under adviser and electrician supervision) |
+| Outreach and access coordination | 40 | $30 | $1,200 | Venue bookings, recruitment campaigns, accessibility logistics, partner liaison |
 | Evaluation and data assistant | 25 | $30 | $750 | Sign-in records, follow-up surveys, consented ULS license checks, metrics tables |
-| **Total** | **215** | | **$7,650** | |
+| **Total** | **125** | | **$4,250** | |
 
 Fabrication (workbenches, stage, enclosures) is volunteer work by the Fabrication Initiative and is valued in kind (decision D21).
 
@@ -69,7 +71,7 @@ Fabrication (workbenches, stage, enclosures) is volunteer work by the Fabricatio
    - (b) the board approves the assignment with the coordinator recused, and minutes it;
    - (c) the hours are paid as **additional W-2 hours at the same $40/h**, with employer costs charged to the pool, never as contractor invoices and never at a higher rate;
    - (d) the coordinator takes no more than **160 extra hours** in the year, so **640 hours ($25,600 wages) is the maximum**;
-   - (e) if the total moved to the coordinator exceeds 5% of the grant ($3,440 at the current request), ARDC is told in advance, as its post-award rules require for budget changes of that size. Current threshold: $3,440, which is 5% of $68,800.
+   - (e) if the total moved to the coordinator exceeds 5% of the grant ($3,440 at the current request), ARDC is told in advance, as its post-award rules require for budget changes of that size. Current threshold: $3,320, which is 5% of $66,450. Pay on fallback tasks is the lower of $40 or the posted task rate; the treasurer runs the open call; someone else accepts the deliverable (v1.2).
 
    Every fallback assignment is listed in the interim and final reports. Disclosed range: the coordinator's share is **32% base, about 42% maximum**, including employer costs.
 

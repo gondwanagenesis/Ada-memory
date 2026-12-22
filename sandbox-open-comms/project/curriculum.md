@@ -21,22 +21,25 @@
 - **Sessions 7, 8 and 10** cover amateur radio. Amateur transmissions use only open, publicly documented, unencrypted modes (FT8, APRS, AX.25 packet, voice), with station identification and a licensed control operator present. Participants are taught *why*: 47 CFR 97.113(a)(4) prohibits messages encoded to obscure their meaning.
 - **Sessions 11–12** use the cabled, shielded experimental bench. Nothing is radiated.
 
-## Session plan
+## Session plan (v1.2, radio first; revised after the expert panel)
 
-| # | Title | Learning outcomes | Hands-on activity and practical check | Kit / equipment | Builds on |
-|---|---|---|---|---|---|
-| 1 | **Networks without the Internet: Reticulum fundamentals** | Explain identities, destinations, announces, transport nodes and paths; contrast with IP routing | Install RNS and MeshChat; join the Sandbox LAN interface; reach Sandbox's Nomad Network page; send an LXMF message. *Check: message delivered and path shown.* | Loaner laptops, workshop LAN, Pi transport node | Sandbox tutorial and interfaces file |
-| 2 | **Build a LoRa node** | Flash RNode firmware; configure an RNode interface; know Part 15 limits | Flash a LoRa board; configure the frequency plan; two-node link across the room. *Check: node-to-node announce received.* | Lab LoRa kits; take-home kit | Reticulum manual (RNode chapter) |
-| 3 | **Electronics and soldering fundamentals** | Safe soldering; Ohm's law; battery safety; multimeter use | Solder headers and battery connector; assemble a 3D-printed enclosure; measure voltage and current draw. *Check: node runs on battery and the measured draw is logged.* | Soldering stations, multimeters, fume extraction | Repair-day culture, Fabrication Initiative |
-| 4 | **Antennas and RF fundamentals** | Wavelength, impedance, SWR, gain; read a VNA sweep | Build a quarter-wave ground-plane antenna for 915 MHz; sweep it on a NanoVNA; compare RSSI and SNR against the stock antenna. *Check: SWR plot plus a before/after link measurement.* | NanoVNA, coax jumpers, wire and connectors | — |
-| 5 | **Linux gateways, IP networking and 44Net** | Run a Reticulum transport node on Linux; use `rnstatus`, `rnpath`, `rnprobe`; IP addressing and routing; connect a gateway to ARDC's 44Net via 44Net Connect (WireGuard); network hygiene | Configure a Raspberry Pi gateway bridging LoRa to the LAN; diagnose an injected fault. *Check: fault found and fixed.* | Pi gateway kits, isolated workshop switch and APs | Sysop meetups; Ops Initiative |
-| 6 | **A community mesh, measured** | Formulate a testable question; control variables; record data | Multi-hop mesh across the floor and building: measure hop count, latency and delivery ratio versus placement. *Check: a group dataset and a one-paragraph finding.* | All node kits | Bridges to the research track |
-| 7 | **From mesh to ham radio** | What amateur radio offers (bands, modes, community); license classes; Part 97 essentials (ID, control operator, no encryption, no business use) | Station tour; receive-only SDR exploration of local repeaters, APRS and FT8; licensing-pathway walkthrough. *Check: decode an APRS or FT8 signal.* | Station, RTL-SDR receivers | — |
-| 8 | **Digital modes on the air (supervised)** | Operate FT8, APRS or packet legally; logging; third-party and guest operation | Licensed control operator supervises guest operation; log contacts; send an APRS position from the station. *Check: logged contact or APRS packet visible on a public map.* | HF/VHF station | Requires the station adviser or a volunteer control operator |
-| 9 | **Contributing to open source** | Git basics; licenses; reproducible builds; documentation as contribution | Fork the curriculum repository on Sandbox Forgejo and fix or improve a page; case study of the MeshChat build workflow. *Check: merged pull request.* | Forgejo | MeshChat pipeline |
-| 10 | **License study jam and exam referral** | Navigate the 2026–2030 Technician question pool; study strategy | HamStudy practice exams; borrow a manual; register for the Atlanta VE Team session (free, second Sunday monthly). *Check: practice-exam score recorded; exam date chosen.* | Lending library (ARRL-funded, if awarded) | — |
-| 11 | **Advanced lab I: SDR fundamentals on the bench** | IQ samples, modulation, noise, BER versus SNR; compare against theory | Scripted BPSK/QPSK sweep through a step attenuator; plot BER against Eb/N0 alongside theory. *Check: a reproduced curve within the stated tolerance.* | Experimental bench | Research plan, experiment E1 |
-| 12 | **Advanced lab II: automated experimentation and reproducibility** | How a closed-loop optimizer chooses experiments; baselines; reproducibility | Run the optimizer against the fixed-table baseline; on the optical or acoustic channel, let the motorized stage "rediscover" the inverse-square law; independently re-run a published dataset's protocol. *Check: results posted to the shared dataset with metadata.* | Experimental bench (×2) | Research plan, E2–E3 |
+| # | Module | Month | Practical check | Kit / equipment |
+|---|---|---|---|---|
+| 1 | **What's in the air?** ADS-B, APRS, repeaters, FT8 on a receive-only SDR | M3; repeated at the accessible venue in M7 | Decode an APRS or FT8 signal | 6 RTL-SDR receive kits |
+| 2 | **How information travels:** send a message by light, sound, magnetism and radio, and see why radio wins at distance | M3 | Group measures how its link weakens with distance; one-paragraph finding | Physical Channels Kit (demo nodes) plus 5 group kits |
+| 3 | **Off-grid messaging:** build an RNode running Reticulum | M3–M4 | Two-node announce received | Lab LoRa kits; pre-imaged laptops; pre-flashed spare boards |
+| 4 | **From mesh to ham:** Part 97, the license, the station (no encryption on ham bands; why) | M4, at the accessible venue | Learner books an exam date | Station tour |
+| 5 | **Antennas you can measure:** 915 MHz antenna, NanoVNA, basic soldering | M4 | SWR plot plus a before/after link measurement | NanoVNAs (≥ 1 per 3 learners; ARRL kits if awarded), pre-cut parts |
+| 6 | **Reticulum networks:** transport, paths, a planted fault | M5 | Fault found and fixed | Pi gateways, isolated LAN |
+| 7 | **On the air (supervised):** FT8 / APRS / logging rotation, with an unpaid volunteer control operator | M5–M6 | Logged contact or APRS packet | Station; contacts pre-arranged with a radio club |
+| 8 | **A community mesh, measured** | M6 | Group dataset plus a finding | Node kits |
+| 9 | **Packet and APRS on a Pi** (Direwolf), plus an open-source fix | M7 | Merged pull request | Pi kits, station VHF |
+| 10 | **Your first 44Net tunnel** (club 44Net Connect account; licensed learners pair with unlicensed) | M8 | Gateway reachable on 44Net | Pi kits |
+| 11 | **Advanced lab I:** the radio bench (noise, errors, theory) | M9 | Reproduced curve within the stated tolerance | Radio bench |
+| 12 | **Advanced lab II:** automated experiments; rediscover how a link weakens with distance | M10 | Results posted to the shared dataset | Physical Channels Kit plus the bench |
+| — | **Monthly volunteer study hall** (license prep) | M3–M12 | Practice-exam score logged | HamStudy, lending manuals |
+
+Licensing: two Technician cohorts (about 16 enrolled each, 4 sessions). Cohort 1 runs M4–M5 and cohort 2 at the accessible venue around M9. Each ends with an exam session held by an independent, unpaid VE team; the Atlanta VE Team at PDK is the fallback.
 
 ## Kit standard (per first-time builder)
 

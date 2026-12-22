@@ -198,7 +198,7 @@ ARDC favors letters with *specific* commitments over general endorsements.
 >
 > Hi [treasurer / board],
 >
-> I'm preparing an ARDC grant application for the Sandbox Open Communications Lab: a workshop series, a community ham station and an open research bench, about $68,800 over 12 months. The deadline is **January 15**. I need three things from the board:
+> I'm preparing an ARDC grant application for the Sandbox Open Communications Lab: a workshop series, a community ham station and an open research bench, about $66,450 over 12 months. The deadline is **January 15**. I need three things from the board:
 >
 > 1. **IRS status.** Did TEL receive its 501(c)(3) determination letter? If yes, please send a PDF. If not, please send the Form 1023 filing date and Pay.gov receipt; the ledger shows the $600 fee on 7 Nov 2025. ARDC requires 501(c)(3) status or a fiscal sponsor, so this decides our path.
 > 2. **A board vote** on the attached resolution. I'm recused from the item on my own compensation.
@@ -213,7 +213,7 @@ ARDC favors letters with *specific* commitments over general endorsements.
 > **Resolution of the Board of Directors of Technology Empowerment Lab, Inc.**
 > Adopted on [date] by [meeting / unanimous written consent, per bylaws].
 >
-> RESOLVED, that the Corporation is authorized to apply to Amateur Radio Digital Communications (ARDC) for a grant of up to $[68,800], and to the ARRL Foundation for a grant of up to $[3,000], for the Sandbox Open Communications Lab initiative as described in the attached application drafts;
+> RESOLVED, that the Corporation is authorized to apply to Amateur Radio Digital Communications (ARDC) for a grant of up to $[66,450], and to the ARRL Foundation for a grant of up to $[3,000], for the Sandbox Open Communications Lab initiative as described in the attached application drafts;
 >
 > RESOLVED, that [name, title] is authorized to sign and submit the applications and, if awarded, to execute the grant agreements on behalf of the Corporation;
 >

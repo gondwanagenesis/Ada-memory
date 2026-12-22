@@ -1,5 +1,15 @@
 # Research Plan: Open Experimental Communications Bench
 
+> **v1.2 changes (after the expert panel, 2026-12-22).** These supersede conflicting text below.
+>
+> - **Phase A RF design.** Hold the signal near −60 dBm and set C/N0 with calibrated analog noise injection, with the step attenuator on the noise path. Remove TX gain from the search space. Give each radio its own shielded enclosure. Measure the full configuration table once per condition and compare search strategies by replay, then confirm with a few live runs. Reuse an existing modem (liquid-dsp flexframe or GNU Radio packet blocks).
+> - **Baselines.** Random search; a theory model with one-point calibration; a fixed table with outer-loop link adaptation; Thompson sampling; Bayesian optimization with and without a theory prior. Cost is counted in airtime, not trials.
+> - **RQ2.** Uses an equivalence margin from a measured uncertainty budget, plus a 2×2 radio swap and a test–retest run.
+> - **Physical Channels Kit.** Replaces "Phase B". It is two nodes plus a non-metallic motorized stage, and is used for teaching (workshop 2, advanced lab 12, demonstrations) and for automated experiments. RQ3 (formerly RQ4) covers scaling-law estimation and blinded planted-artifact detection, with a pre-registered artifact library (including one held-out type), at least 30 planted and 30 clean trials, and receiver decisions hashed before the truth is revealed. Open-ended exploration of channel combinations continues as exploratory work; the LLM arm is optional and internal.
+> - **Framing.** The bench is a shielded, non-radiating fixture with leakage verified below §15.209 limits, not a control-operated amateur station.
+> - **Corrections.** r⁻⁶ magnetic coupling holds only well beyond the coil radius. Collimated light does not fall as r⁻². Copper mesh does not block kHz magnetic fields. GNSS PPS aligns events; it does not resolve nanosecond latency. The NanoVNA cannot span 60–91 dB, so each element is measured separately.
+
+
 *Component C of the Sandbox Open Communications Lab. Draft v0.2, 2026-12-20. Bracketed numbers such as [2.13] refer to entries in `research/literature_and_tooling_review.md`, where every citation was checked against its DOI, arXiv page or official source.*
 
 ## 1. Summary

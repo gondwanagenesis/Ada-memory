@@ -58,13 +58,13 @@ These prevent inflated numbers.
 |---|---|---|
 | Workshops delivered | 12 (≥ 3 at an accessible venue) | Calendar plus sign-in sheets |
 | Places offered / attendances | 116 / ≥ 85 | Sign-ins |
-| Distinct learners | 55–70 | Pseudonymous register |
-| Repeat learners | ≥ 20 | Register |
+| Distinct learners (de-duplicated across all activities) | ≥ 50 | Persistent learner code |
+| Repeat learners | ≥ 15 | Register |
 | Practical checks completed | ≥ 70% of attendances | Instructor checklists |
-| Nodes assembled or configured | ≥ 40 (30 take-home and ≥ 10 lab builds) | Kit log |
+| Nodes assembled or configured | ≥ 30 | Kit log |
 | Supervised operating sessions | ≥ 18 (twice monthly, M3–M12) | Station log |
 | Station participant-sessions | ≥ 60, from ≥ 25 distinct people | Station log |
-| Licensing referrals / exam attempts / confirmed licenses | ≥ 30 / ≥ 22 / ≥ 15 (2 cohorts with on-site exam sessions) | Follow-up survey; ULS with consent |
+| Cohort enrollments / exam attempts / confirmed licenses | ≥ 32 / ≥ 16 / ≥ 12, stretch 15 (attempts from VE rosters, with consent) | Rosters; ULS with consent |
 | New volunteer control operators or session assistants | ≥ 3 | Roster |
 | New instructors trained (co-taught, then led) | ≥ 2 | Roster |
 | Curriculum modules published (CC BY-SA 4.0) | 12 | Forgejo |

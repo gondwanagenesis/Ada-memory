@@ -7,12 +7,12 @@
 | Decision | Recommendation | Confidence |
 |---|---|---|
 | **Submission cycle** | **15 January 2027** (submit on the 14th). Austin decided this on 20 Dec, replacing my earlier April recommendation. Run it as a sprint (`administration/january_15_sprint_plan.md`) and state any item not ready as pending. | Decided |
-| **ARDC request** | **$68,800 for 12 months**, the bottom-up "Recommended" scope, including the multi-channel research extension (see `budgets/ardc_budget.xlsx`). The $75,000 scope is held in reserve and should be used only if the "stretch conditions" in §4 are met before submission. | Medium–high |
-| **Personnel structure** | Austin as part-time **Program Coordinator & Research Lead at $40/hr for 480 hours** ($19,200; ≈31.5% of the request with employer costs). Paid work is spread across instructors, a curriculum author, a station adviser and **$7,650 for technical contributors paid hourly by task order**. The coordinator can draw on it only through a disclosed fallback rule: open call first, board approval, same rate, cap of 640 total hours (decisions D19, D20). | Decided |
+| **ARDC request** | **$66,450 for 12 months** (v1.2, after the expert panel), the bottom-up "Recommended" scope, including the multi-channel research extension (see `budgets/ardc_budget.xlsx`). The $75,000 scope is held in reserve and should be used only if the "stretch conditions" in §4 are met before submission. | Medium–high |
+| **Personnel structure** | Austin as part-time **Program Coordinator & Research Lead at $40/hr for 480 hours** ($19,200; ≈32.6% of the request with employer costs). Paid work is spread across instructors, a curriculum author, a station adviser and **$7,650 for technical contributors paid hourly by task order**. The coordinator can draw on it only through a disclosed fallback rule: open call first, board approval, same rate, cap of 640 total hours (decisions D19, D20). | Decided |
 | **Name** | **Sandbox Open Communications Lab** ("the Lab"). Avoid "Radio" in the name because Sandbox Radio, an internet music stream, already exists. | High |
 | **ARDC category** | **Education**, explicitly mapped to ARDC's *Open Source Education* priority, with a bounded research component reported as R&D deliverables. | High |
 | **ARRL Foundation** | **"First Contact Atlanta"**: $3,000 for beginner lending kits and study materials. Target the **June 1–30, 2027** cycle, or February if local fundraising and club support are documented by mid-February. | Medium |
-| **Combined target** | ≈ **$71,800** in Year 1 grants, with a credible path to a Year 2 ARDC scale-up and replication proposal | — |
+| **Combined target** | ≈ **$69,450** in Year 1 grants, with a credible path to a Year 2 ARDC scale-up and replication proposal | — |
 | **Single biggest blocker** | Proof of 501(c)(3) status for Technology Empowerment Lab, Inc., or a fiscal sponsor | — |
 
 ## 2. Why not $75,000 now?
@@ -121,22 +121,22 @@ Submit on 15 January only if **all** of the following are true on 8 January:
 
 *Superseded on 20 Dec: Austin chose 15 January. These criteria become the "must have" list in the sprint plan; items that fail are disclosed as pending rather than delaying submission.* My original advice was that if any criterion failed, January–March should be used to close the gaps. **Do not sacrifice quality for the earlier date.** The cost of waiting is about two and a half months of start date, so a mid-August rather than early-June 2027 start.
 
-## 7. What the money buys (Recommended, $68,800; v1.0 after the expert revision)
+## 7. What the money buys (Recommended v1.2, $66,450)
 
 | Bucket | Amount | Share |
 |---|---:|---:|
-| Program Coordinator & Research Lead (480 h at $40 = $19,200) plus employer costs ($2,487) | $21,687 | 31.5% |
-| Instruction: workshops (24 slots at $300), license cohorts (8 sessions at $300), curriculum authoring (60 h at $40) | $12,000 | 17.4% |
-| Technical contributors, hourly by task (software engineering, station technician, outreach/access, evaluation; 215 h) | $7,650 | 11.1% |
-| Station technical adviser stipend | $1,200 | 1.7% |
-| Licensed electrician | $800 | 1.2% |
-| Amateur radio station equipment and safety | $5,416 | 7.9% |
-| Networking education hardware | $4,314 | 6.3% |
-| Experimental lab (2 RF benches, shared instruments, 2-node multi-channel extension) | $5,723 | 8.3% |
-| Workbenches, storage, ESD (materials; volunteer labor) | $1,416 | 2.1% |
-| Outreach, accessible venue, FCC license and exam fee reimbursement, media kit | $2,018 | 2.9% |
-| Local and regional dissemination | $300 | 0.4% |
-| Indirect costs at 10% of direct | $6,252 | 9.1% |
-| **Total (rounded up to the nearest $50)** | **$68,800** | |
+| Coordinator (480 h at $40) plus employer costs | $21,687 | 32.6% |
+| Instruction: lead and assistant instructors (13 sessions), license cohorts (8 sessions), curriculum (60 h) | $10,650 | 16.0% |
+| Technical contributors (125 h), station adviser, replicator honorarium | $5,950 | 9.0% |
+| Licensed electrician | $1,500 | 2.3% |
+| Station (with RFI, remote-safety and portable-HF fixes; rooftop items only if approved) | $5,906 | 8.9% |
+| Networking and receive-only SDR teaching hardware | $4,475 | 6.7% |
+| Radio bench (two benches, noise injection, shielding, spare) | $3,848 | 5.8% |
+| **Physical Channels Kit** (2 nodes, stage, group kits) | $2,652 | 4.0% |
+| Workbenches and storage materials | $1,416 | 2.1% |
+| Outreach, license and exam fees, media kit | $2,018 | 3.0% |
+| Dissemination | $300 | 0.5% |
+| Indirect (10%: space $4,463, CPA/990-EZ $1,000, insurance $450, bank $50, contingency) | $6,040 | 9.1% |
+| **Total** | **$66,450** | |
 
-**Alternatives in the workbook:** Foundation **$45,900**; Full **$75,450**. See `strategy/expert_revision_memo.md` for why v1.0 changed.
+See `strategy/expert_panel/00_synthesis.md`.

@@ -28,7 +28,7 @@
 
 ### Project Summary (≈ 175 words; limit 250; include audience, duration, location)
 
-First Contact Atlanta helps adults who are new to radio get licensed and get on the air in their first months, when most new licensees drift away for lack of equipment and mentoring. Our audience is programmers, network administrators, students and makers who come to Sandbox, a member-run hackerspace in Little Five Points, Atlanta, for mesh-networking and electronics workshops. Over 12 months, about 24 participants in two cohorts will:
+First Contact Atlanta helps adults who are new to radio get licensed and get on the air in their first months, when most new licensees drift away for lack of equipment and mentoring. Our audience is programmers, network administrators, students and makers who come to Sandbox, a member-run hackerspace in Little Five Points, Atlanta, for mesh-networking and electronics workshops. Over 12 months, about 32 participants in two cohorts will:
 
 - study using a lending library of current Technician manuals;
 - sit the free monthly Atlanta VE Team exams;
@@ -42,8 +42,8 @@ Sessions take place at Sandbox, and some are held at an accessible public venue,
 | Outcome | Target |
 |---|---|
 | Participants using study materials | 24 |
-| Exam attempts | ≥ 15 |
-| New licenses | ≥ 10 |
+| Exam attempts | ≥ 16 |
+| New licenses | ≥ 12 |
 | Kit loans | ≥ 18 |
 | Antennas built and measured | ≥ 24 |
 | Licensees reporting a first on-air contact within 60 days of licensing | ≥ 60% |
@@ -121,7 +121,7 @@ None. [■ confirm]
 
 Unit costs include estimated tax and shipping.
 
-All equipment is tagged, inventoried and lent under a signed agreement. Lending radios go only to licensed participants, or are used under a control operator's supervision. No funds go to personnel, rent, operations or emergency-communications equipment.
+All equipment is tagged, inventoried and lent under a signed agreement. Radios leave Sandbox only with licensees verified in FCC ULS, with the call sign recorded on the loan form. Unlicensed use is on site only, with a control operator at the radio. No funds go to personnel, rent, operations or emergency-communications equipment.
 
 ---
 
