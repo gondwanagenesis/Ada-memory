@@ -1,6 +1,6 @@
-# ARDC Grant Application: Draft v1.0
+# ARDC Grant Application: Draft v1.1
 
-**Status: draft for internal review and for ARDC staff feedback. Not submitted.** Fields follow the published ARDC application questions as shown in ARDC's example proposals. Re-check field names in the live grants.ardc.net form, which requires login. **[■ …]** marks applicant facts still needed; resolve or delete every one before submission. Changes since v0.9 are explained in `strategy/expert_revision_memo.md`.
+**Status: draft for internal review and for ARDC staff feedback. Not submitted.** Fields follow the published ARDC application questions as shown in ARDC's example proposals. Re-check field names in the live grants.ardc.net form, which requires login. **[■ …]** marks applicant facts still needed; resolve or delete every one before submission. v1.1 applies the expert panel's consensus corrections (`strategy/expert_panel/00_synthesis.md`). Scope and budget changes await Austin's choice of option A, B or C. *Delete this status header before submission.*
 
 ---
 
@@ -24,7 +24,7 @@
 - a community HF/VHF/UHF station run by licensed volunteers;
 - a low-cost, openly published "self-driving" experiment bench, where software designs and runs communication experiments and a second copy is built independently to test reproducibility.
 
-Targets: about 60 distinct learners, at least 15 new licenses, 12 open modules and 3 open datasets.
+Targets: at least 50 distinct learners, at least 12 new licenses (stretch 15), 12 open modules and 3 open datasets.
 
 ---
 
@@ -35,14 +35,14 @@ Sandbox is a member-run hackerspace on the third floor of the Hartz building in 
 **What we already do.** Sandbox is open to the public **every Friday at 6 PM**. In 2026 its public calendar listed **about 30 one-off technical workshops, clinics and meetups**, plus **about 20 biweekly sysop meetups** on self-hosting and network infrastructure. These include:
 
 - monthly digital-security clinics;
-- repair days with soldering;
+- repair days with soldering (five in 2025, continuing in 2026);
 - Linux, 3D-printing and live-coding workshops;
 - capture-the-flag events with OWASP Atlanta;
 - monthly ATL2600 meetups;
 - a beginner soldering workshop hosted by Atlanta Women in Cyber;
 - CounterSpy, a two-day security conference, in April 2025.
 
-[■ If documented: "Members have taught ___ Reticulum / mesh-networking workshops since ___, for ___ participants." / circuit-board workshop attendance.]
+[■ If records exist: "Members have taught ___ mesh-networking workshops since ___, for ___ participants." Otherwise delete, and report the January pilot instead: "On __ January 2027, __ people attended a free pilot of workshop 1; __ were new to Sandbox; __ joined the license-class list. A survey of __ members and visitors found __ wanted a node-building session and __ wanted a license class."]
 
 **Who sustains it.** Sandbox is community-funded. Monthly contributors on Open Collective grew from about 23 in early 2025 to 40–46 in late 2026. Dues are $80/month, or $40 at the low-income rate, which nearly half of 2026 dues payments used. The finances are public.
 
@@ -55,11 +55,13 @@ Sandbox is a member-run hackerspace on the third floor of the Hartz building in 
 
 Sandbox also published a beginner tutorial, *Using Reticulum with MeshChat*.
 
+[■ About 100 words in Austin's own voice: why he is doing this, what he has seen at Sandbox, and what he hopes participants will do. Then two or three sentences from the Station Manager. Reviewers want to hear the people, not polished prose.]
+
 ## 2. Why do you want to do this project?
 
-**The opportunity.** The people best placed to push digital amateur radio forward are often outside it: software developers, network engineers, security researchers and makers. Many already come to Sandbox, and many already run mesh networks, LoRa devices and Linux servers. What they lack is a bridge. Nobody shows them that amateur radio offers far more spectrum, range and room for experiment than unlicensed bands. Nobody explains why the encrypted mesh tools they use, such as Reticulum, belong on unlicensed links and not ham bands, or how to get licensed and on the air.
+**The opportunity.** The people best placed to push digital amateur radio forward are often outside it: software developers, network engineers, security researchers and makers. Sandbox's sysop meetups, about 20 in 2026, already draw people who run their own servers and networks. What they lack is a bridge. Few have seen what a license adds: more spectrum, HF range, and amateur networks such as AREDN, APRS and 44Net. Few know why encrypted tools such as Reticulum stay on unlicensed links, or how to get licensed and on the air.
 
-**The gap for experimenters.** "Self-driving" laboratories, where software proposes an experiment, runs it and learns from the result, have changed chemistry and materials science. In communications they remain mostly inside well-funded labs; the best-known agentic radio testbed needs roughly $8,000–10,000 or more of 5G hardware. There is no low-cost, openly documented version that amateurs, clubs and classrooms can build.
+**The gap for experimenters.** "Self-driving" laboratories, where software proposes an experiment, runs it and learns from the result, have changed chemistry and materials science. In communications they remain mostly inside well-funded labs; the best-known agentic radio testbed needs roughly $8,000–10,000 or more of 5G hardware. We found no maintained, openly documented low-cost version that amateurs, clubs and classrooms can build and check against an independent copy.
 
 **What the grant changes.** Sandbox has the audience, the infrastructure skills and the start of a curriculum. It lacks four things:
 
@@ -68,13 +70,13 @@ Sandbox also published a beginner tutorial, *Using Reticulum with MeshChat*.
 - instruction that does not depend on one volunteer's spare evenings;
 - the equipment to build an open experimental platform.
 
-ARDC funds would provide exactly these. They would not pay Sandbox's general operating costs, which members' dues and a sublease cover. The 10% indirect rate includes only a proportional share of the space the program uses.
+ARDC funds would provide exactly these. They would not pay Sandbox's general operating costs. Those are carried by members' dues, a sublease and reserves, and the board is working to close a recurring gap (see the attached 2027–28 organizational budget [■]). The 10% indirect rate includes only the program's measured share of space, plus administration.
 
 **People reached.**
 
 | Group | Number |
 |---|---|
-| Distinct workshop and license-class learners | About 60, of whom 20 or more attend three or more sessions |
+| Distinct workshop and license-class learners | At least 50, of whom 15 or more attend three or more sessions |
 | Distinct people operating under supervision at the station | 25 or more |
 | Open-house visitors seeing live station and bench demonstrations | Weekly |
 | Other makerspaces, clubs and classrooms | Can reuse the open curriculum, bench designs and datasets |
@@ -87,9 +89,9 @@ All activities are free. At least three workshops and one license cohort are hel
 
 | Step | Activity | Target |
 |---|---|---|
-| Discover | 12 hands-on workshops (116 places) | ≥ 85 attendances; 55–70 distinct learners |
+| Discover | 12 hands-on workshops (about 116 places, over-registered to allow for no-shows) | ≥ 85 attendances; ≥ 50 distinct learners, de-duplicated across all activities |
 | Build | Learners build or configure a LoRa / Reticulum node | ≥ 40 nodes |
-| License | 2 Technician cohorts with on-site VE exam sessions | ≥ 30 referrals, ≥ 22 exam attempts, **≥ 15 new licenses** (verified in FCC ULS with consent) |
+| License | 2 Technician cohorts with on-site VE exam sessions | ≥ 32 cohort enrollments, ≥ 16 exam attempts, **≥ 12 new licenses (stretch 15)**, verified in FCC ULS with consent; upgrades reported separately |
 | Operate | Supervised operating sessions twice a month | ≥ 18 sessions; ≥ 25 distinct operators |
 | Investigate | Advanced bench labs; open datasets | ≥ 8 advanced-lab completers; ≥ 3 datasets |
 | Lead | Graduates become co-instructors or volunteer control operators | ≥ 2 instructors; ≥ 3 control operators |
@@ -111,11 +113,11 @@ All activities are free. At least three workshops and one license cohort are hel
 11. Advanced lab I: SDR fundamentals on the bench
 12. Advanced lab II: automated experimentation
 
-**44Net.** In session 5, participants connect a Raspberry Pi gateway to ARDC's 44Net through 44Net Connect and learn how IP networking and amateur radio fit together.
+**44Net.** In session 5, participants connect a Raspberry Pi gateway to ARDC's 44Net through the club's 44Net Connect account, which requires a verified call sign. Licensed participants pair with unlicensed ones, and learn how IP networking and amateur radio fit together.
 
-**Regulatory line.** Encrypted Reticulum traffic stays on wired, Wi-Fi and unlicensed (Part 15) LoRa links. On-air work uses open, documented modes (FT8, APRS, AX.25 packet and voice), with station identification and a licensed control operator. Session 7 teaches *why*: 47 CFR 97.113(a)(4).
+**Regulatory line.** Encrypted Reticulum traffic stays on wired, Wi-Fi and unlicensed Part 15 LoRa links. LoRa settings are checked against Part 15 limits: either 500 kHz bandwidth under §15.247, or low power under §15.249. On-air work uses open, documented modes (FT8, APRS, AX.25 packet and voice), with station identification and a licensed control operator. Session 7 teaches *why*: 47 CFR 97.113(a)(4).
 
-**License cohorts.** Two cohorts of about 12 people each follow a four-session Technician course using the 2026–2030 question pool, practice exams and borrowed study manuals; the manuals are requested separately from the ARRL Foundation. Each cohort ends with an exam session held at the venue by an accredited VE team [■ confirm team]. The FCC's $35 application fee and any remote-exam fee are reimbursed.
+**License cohorts.** Two cohorts of about 12 people each follow a four-session Technician course using the 2026–2030 question pool, practice exams and borrowed study manuals; the manuals are requested separately from the ARRL Foundation. Each cohort ends with an exam session held at the accessible venue by an independent, unpaid VE team [■ confirm team]. The Atlanta VE Team's free monthly session at PDK is the fallback. The FCC's $35 application fee and any remote-exam fee are reimbursed.
 
 **Materials.** 12 modules under CC BY-SA 4.0, each with instructor notes, a bill of materials and a practical skills check, building on Sandbox's existing Reticulum tutorial.
 
@@ -142,29 +144,30 @@ All activities are free. At least three workshops and one license cohort are hel
 
 **Antennas.** [■ Landlord status: rooftop permission granted ___ / requested ___. The portable base case is budgeted either way.]
 
-**Operation.** Volunteer control operators run supervised public sessions twice a month from month 3. In month 1, a dedicated club with at least four members applies for a club call sign through a Club Station Call Sign Administrator. **No grant-paid person acts as control operator during paid time.**
+**Operation.**
+
+- Volunteer control operators run supervised public sessions twice a month from month 3.
+- In month 1, a dedicated club with at least four members applies for a club call sign through a Club Station Call Sign Administrator.
+- **The trustee is the volunteer Station Manager.** No grant-paid person is trustee or acts as control operator during paid time.
+- Remote operation meets §97.213: an authenticated link, a tested 3-minute transmit shutdown, and the license and contact posted. A keyed power lockout prevents unlicensed use.
+- RF exposure is evaluated for members and neighboring tenants before operation, and the plan includes common-mode chokes and a noise and RFI survey.
 
 ### 3.4 Component C: Open Experimental Communications Bench
 
 **Phase A, the core deliverable (months 1–8).**
 
-- **Hardware.** Two ADALM-Pluto software-defined radios, linked through at least 60 dB of fixed attenuation and a programmable step attenuator, with an independent RTL-SDR monitor. Nothing radiates. Parts cost about $880 per bench.
-- **Method.** Software proposes link settings (modulation, coding rate, symbol rate, frame length and transmit power), runs them, and measures errors and throughput. It then chooses the next experiment using Bayesian optimization or a bandit method.
-- **RQ1.** How many measured trials does closed-loop search need to reach 95% of the best achievable throughput? It is compared with random search, a conventional fixed adaptive-modulation table and an exhaustive sweep, with Shannon and finite-blocklength bounds as reference ceilings.
-- **RQ2.** Does a second bench, built independently from our documentation by someone outside the core team, reproduce the curves and rankings within pre-stated tolerances?
+- **Hardware.** Two ADALM-Pluto software-defined radios, cabled through fixed attenuators, with calibrated analog noise injection set by a programmable step attenuator. An independent RTL-SDR monitor is added, and each radio sits in its own shielded enclosure. Nothing radiates. The RF chain costs about $880 per bench before tax.
+- **Method.** Software proposes link settings (modulation, coding rate, symbol rate and frame length), runs them, and measures errors and throughput. It then chooses the next experiment using Bayesian optimization or a bandit method. The full table is measured once per condition, so search strategies can be compared fairly by replay and then confirmed with live runs. An existing open modem (liquid-dsp or GNU Radio packet blocks) is reused, not rewritten.
+- **RQ1.** How much airtime does each strategy need before its recommended setting reaches ≥ 95% of the best measured goodput at ≤ 1% packet error? Conditions are set by calibrated carrier-to-noise ratio. Strategies compared: random search, a theory model with one-point calibration, a fixed table with outer-loop link adaptation, Thompson sampling, and Bayesian optimization with and without a theory prior. Shannon and finite-blocklength bounds are reference ceilings.
+- **RQ2.** Does a second bench, built independently from our documentation by someone outside the core team, match the first within an equivalence margin set by a measured uncertainty budget? Checks include a radio swap between benches and a test–retest run.
 
 **Phase B, a contained extension (months 6–12).**
 
-- **Hardware.** Two separately powered, GPS-time-stamped nodes, built around Red Pitaya measurement boards at about $1,200 each, add near-field magnetic, optical and acoustic channels. A motorized stage built in-house lets the system change distance and orientation itself.
-- **RQ4.** Can the system rediscover known physical channel laws from its own experiments? Can it also catch measurement artifacts planted secretly by a second person, without raising false alarms on clean runs? A system that might one day find something unexpected must first be shown to rediscover what is known and to not fool itself.
-- **Exploratory.** Do combined channels outperform the best single channel chosen by an expert? An optional arm compares a language-model experiment proposer with Bayesian optimization at an equal trial budget.
+- **Hardware.** Two separately powered, GPS-time-stamped nodes (about $1,200 per node, built around a $470 Red Pitaya board) add near-field magnetic, optical and acoustic channels. A motorized stage built in-house lets the system change distance and orientation itself.
+- **RQ3.** Choosing its own measurements, can the system estimate known channel scaling laws more efficiently than a fixed sweep? At what sensitivity and false-alarm rate does it detect measurement artifacts planted secretly by a second person, using a pre-registered artifact library? A system that might one day find something unexpected must first be shown to rediscover what is known and to not fool itself.
+- **RQ4 (exploratory).** Do combined channels outperform the best single channel chosen by an expert? An optional arm compares a language-model experiment proposer with Bayesian optimization at an equal trial budget.
 
-**Why several physical channels belong in an amateur radio project.** Amateur allocations include:
-
-- low frequencies (2200 m and 630 m), where magnetic induction dominates at short range;
-- frequencies above 275 GHz, where amateurs experiment with optical links [■ verify 47 CFR 97.301 wording].
-
-Acoustic links are a cheap teaching analogue. They are also a classic source of artifacts that an automated system must learn to recognize.
+**Why several physical channels belong in an amateur radio project.** Amateurs have long experimented with low-frequency magnetic links on the 2200 m and 630 m bands, and with optical links (light-beam communication, which is unlicensed and governed by laser safety). Acoustic links are a cheap teaching analogue. They are also a classic source of artifacts that an automated system must learn to recognize.
 
 **Rigor.**
 
@@ -174,8 +177,8 @@ Acoustic links are a cheap teaching analogue. They are also a classic source of 
 
 **Boundaries.**
 
-- Phase A is conducted only, behind a physical transmit-enable switch held by a licensed supervisor.
-- Phase B uses low-level Part 15 signals and lasers of Class 2 or lower.
+- Phase A is a shielded, non-radiating fixture. Leakage is verified below the Part 15 §15.209 limits, and a hardware transmit interlock gates every campaign.
+- Phase B uses low-level Part 15 signals: visible lasers of Class 2 or lower with measured output, Class 1 for any infrared. Coil voltages and ultrasound levels are capped in hardware.
 - The bench has no link to the community station.
 - There are no interception, jamming or encryption experiments.
 - Reticulum is not used in the bench or its datasets.
@@ -186,7 +189,6 @@ Acoustic links are a cheap teaching analogue. They are also a classic source of 
 
 - Experimenters get a reproducible, low-cost way to test modes and settings against theory before going on the air.
 - The project produces openly licensed datasets captured on real hardware; common public RF datasets carry known errata and non-commercial licenses.
-- It provides measurement infrastructure that complements ARDC-funded learned-waveform work such as FreeDV's RADE.
 
 ### 3.5 Schedule and milestones
 
@@ -195,7 +197,7 @@ Acoustic links are a cheap teaching analogue. They are also a classic source of 
 | 1–2 | Restricted ledger; payroll; procurement; volunteer-built workbenches; station installation; bench A characterized; calendar published | **MS1:** station passes the adviser's checklist; bench calibration published; calendar public |
 | 3–5 | Workshops 1–5; license cohort 1 and its exam session; operating sessions begin; modules 1–5 | **MS2:** ≥ 5 workshops; first exam session held; ≥ 4 operating sessions; Dataset 1 (DOI) |
 | 6–8 | Workshops 6–9; optimizer experiments; pre-registration; Phase B nodes built; bench B to the replicator; interim report | **MS3:** ≥ 9 workshops; Dataset 2; replication date fixed |
-| 9–10 | Advanced labs; license cohort 2 and its exam session; replication run; Bench v1.0 | **MS4:** v1.0 tagged; replication results; progress toward ≥ 15 licenses reported |
+| 9–10 | Advanced labs; license cohort 2 and its exam session; replication run; Bench v1.0 | **MS4:** v1.0 tagged; replication results; license funnel reported (target ≥ 12) |
 | 11–12 | Evaluation; technical report; local talks; maintainer training; final report | **MS5:** all outputs public; ≥ 2 trained maintainers each for the station, bench and curriculum |
 
 ### 3.6 Measurement
@@ -222,7 +224,7 @@ Each target in §3.1 is defined and counted separately: places offered versus at
 - kit fees at cost;
 - open bench nights.
 
-Sandbox's board has committed **$1,000 of member funds** to consumables and kit replacement in the year after the grant [■ insert resolution date once adopted].
+Sandbox's board [■ will vote on / adopted on ___] a **$1,000 board-designated Sustainment Fund** for consumables and kit replacement in the year after the grant.
 
 Equipment stays communal and inventoried, with trained maintainers. All materials carry open licenses and DOIs.
 
@@ -242,7 +244,7 @@ Equipment stays communal and inventoried, with trained maintainers. All material
 **Access.**
 
 - Everything is free, including kits, loaner laptops, study manuals (ARRL request), and license and exam fees.
-- Sandbox's space has no elevator. Three workshops and one license cohort meet at an accessible venue, with a mobile kit cart and supervised remote access to the station.
+- Sandbox's space has no elevator, so **every stage of the pathway is offered at [■ accessible venue]**: each entry workshop, the Part 97 session, a full license cohort with its exam, and remote operating sessions over a link tested by month 2.
 
 **Volunteer growth.** Graduates co-teach, then lead. Licensed graduates join the control-operator roster.
 
@@ -256,7 +258,7 @@ Equipment stays communal and inventoried, with trained maintainers. All material
 ## 5. How does your project align with ARDC's mission and granting goals?
 
 - **Learning.** A 12-module open curriculum and two license cohorts bring a new audience into amateur radio. This matches ARDC's Open Source Education priority almost word for word: "incorporating amateur radio into computer networking and computer programming, ideally integrating the utilization of 44Net address space". It is also a "scalable, hands-on project to help… maker organizations engage their communities."
-- **Experimenting.** An open bench costing under $1,000 per copy, with pre-registered research questions and an independent replication. It connects to ARDC's R&D interest in low-cost, hackable SDR and improved link performance.
+- **Experimenting.** An open bench whose RF chain costs under $1,000, with pre-registered research questions and an independent replication. It connects to ARDC's R&D interest in low-cost, hackable SDR and improved link performance.
 - **Doing.** A community station where newcomers operate digital modes on HF and VHF/UHF under supervision.
 - **Vision.** The project is open source, reproducible by other maker communities, avoids gatekeeper technology and is unlikely to be funded elsewhere.
 - **New audiences.** Makers, software and security communities, and younger technologists new to amateur radio.
@@ -281,7 +283,7 @@ Equipment stays communal and inventoried, with trained maintainers. All material
 - **[■ Name], Treasurer / Grant Administrator.**
 - **Fabrication volunteers** from Sandbox's Fabrication Initiative. They build the workbenches, enclosures and motorized stage with Sandbox's CNC and 3D printers.
 
-Paid work is spread across at least eight people, and the coordinator's base share is about a third of the budget. Operating, mentoring, fabrication and hosting stay volunteer-led.
+Paid work is spread across six to ten people (to be named), and the coordinator's base share is about a third of the budget. Operating, mentoring, fabrication and hosting stay volunteer-led.
 
 ## 7. How does your project fulfill ARDC's open access goal?
 
@@ -319,11 +321,11 @@ Pre-registrations are published before the main experiments, and negative result
 
 The indirect line includes about $4,500 toward the program's share of space; members bear the remainder, roughly $4,000 a year.
 
-*Coordinator fallback, disclosed.* If a technical task finds no qualified contributor after a 14-day open call, the board, with the coordinator recused, may assign it to the coordinator. The work is paid at the same $40/hour as payroll hours and capped at 160 extra hours (640 total, a maximum share of about 42%). ARDC is told in advance of any such shift above 5% of the grant.
+*Coordinator fallback, disclosed.* The treasurer posts each technical task publicly for 14 days. If no qualified contributor accepts, disinterested directors may assign it to the coordinator. It is paid through payroll at the lower of $40/hour or the posted task rate, with someone else accepting the deliverable. It is capped at 160 extra hours (640 total, a maximum share of about 42%). ARDC is told before any such shift exceeds $3,440 (5% of the grant), or the clause is pre-approved in the grant agreement.
 
 ### 8.2 Other support
 
-- **$1,000 cash commitment from Sandbox member funds** for post-grant consumables and kit replacement [■ resolution date].
+- **$1,000 board-designated Sustainment Fund** for post-grant consumables and kit replacement [■ resolution date].
 - Member-funded share of facility costs.
 - Volunteer operating, mentoring and fabrication time, tracked and valued in kind.
 - Existing computers, monitors, server infrastructure and fabrication tools [■ inventory summary].

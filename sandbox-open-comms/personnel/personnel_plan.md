@@ -69,7 +69,7 @@ Fabrication (workbenches, stage, enclosures) is volunteer work by the Fabricatio
    - (b) the board approves the assignment with the coordinator recused, and minutes it;
    - (c) the hours are paid as **additional W-2 hours at the same $40/h**, with employer costs charged to the pool, never as contractor invoices and never at a higher rate;
    - (d) the coordinator takes no more than **160 extra hours** in the year, so **640 hours ($25,600 wages) is the maximum**;
-   - (e) if the total moved to the coordinator exceeds 5% of the grant (about $3,390), ARDC is told in advance, as its post-award rules require for budget changes of that size.
+   - (e) if the total moved to the coordinator exceeds 5% of the grant ($3,440 at the current request), ARDC is told in advance, as its post-award rules require for budget changes of that size. Current threshold: $3,440, which is 5% of $68,800.
 
    Every fallback assignment is listed in the interim and final reports. Disclosed range: the coordinator's share is **32% base, about 42% maximum**, including employer costs.
 
